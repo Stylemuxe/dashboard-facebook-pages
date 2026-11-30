@@ -1,5 +1,5 @@
 window.ALERTAS_DATA = {
- "generado": "2026-11-30 12:37",
+ "generado": "2026-11-30 13:14",
  "ventanas": {
   "comentarios_dias": 90,
   "mensajes_dias": 90,
@@ -15,14 +15,14 @@ window.ALERTAS_DATA = {
   {
    "clave": "fb_comentarios",
    "nombre": "Comentarios de Facebook",
-   "revisados": 12900,
+   "revisados": 12899,
    "estado": "parcial",
    "nota": "Faltó tiempo para 12 publicaciones con comentarios nuevos: se leen en la siguiente actualización"
   },
   {
    "clave": "ig_comentarios",
    "nombre": "Comentarios de Instagram",
-   "revisados": 274,
+   "revisados": 273,
    "estado": "ok",
    "nota": null
   },
@@ -36,7 +36,7 @@ window.ALERTAS_DATA = {
   {
    "clave": "messenger",
    "nombre": "Mensajes de Messenger",
-   "revisados": 200,
+   "revisados": 186,
    "estado": "ok",
    "nota": null
   },
@@ -49,22 +49,6 @@ window.ALERTAS_DATA = {
   }
  ],
  "alertas": [
-  {
-   "id": "fbc_1128766329969547_1473837278192463",
-   "tipo": "comentario",
-   "red": "facebook",
-   "pagina_key": "edomex",
-   "pagina": "Equilibrio Total Edomex",
-   "pagina_id": "110427318472531",
-   "fecha": "2026-11-30T18:17:02+0000",
-   "texto": "Pues sí acudan para que se desengañe la verdad es que nada más te van a quitar tu dinero porque tampoco es nada barato te van incluso inyectar ozono y no sé qué tantas terapias con cannabis también y cuando te retiras de ahí vuelves a lo mismo..\nNo lo recomiendo",
-   "categoria": "Trato / atención",
-   "nivel": "media",
-   "origen": "publicacion",
-   "url": "https://www.facebook.com/reel/1160029220038751/?comment_id=1473837278192463",
-   "respondida": false,
-   "oculto": false
-  },
   {
    "id": "msg_c4bd4f6f9fc0",
    "tipo": "mensaje",
@@ -1251,31 +1235,31 @@ window.ALERTAS_DATA = {
  "atendidas": {
   "7": {
    "respondidas": 2,
-   "ocultas": 28
+   "ocultas": 29
   },
   "30": {
    "respondidas": 9,
-   "ocultas": 170
+   "ocultas": 171
   },
   "60": {
    "respondidas": 30,
-   "ocultas": 320
+   "ocultas": 321
   },
   "90": {
    "respondidas": 46,
-   "ocultas": 374
+   "ocultas": 375
   }
  },
  "atendidas_30d": {
   "respondidas": 9,
-  "ocultas": 170
+  "ocultas": 171
  },
  "chats_sin_leer": [
   {
    "pagina_key": "beth",
    "pagina": "Ser Humano Beth",
-   "no_leidos": 1,
-   "no_leidos_24h": 0,
+   "no_leidos": 2,
+   "no_leidos_24h": 1,
    "mas_antiguo": "2026-11-08T07:18:50+0000",
    "url": "https://business.facebook.com/latest/inbox/all?asset_id=101140822565542"
   },
@@ -1286,14 +1270,6 @@ window.ALERTAS_DATA = {
    "no_leidos_24h": 0,
    "mas_antiguo": "2026-11-24T22:06:11+0000",
    "url": "https://business.facebook.com/latest/inbox/all?asset_id=180328660730418"
-  },
-  {
-   "pagina_key": "equilibrio_total",
-   "pagina": "Equilibrio Total",
-   "no_leidos": 4,
-   "no_leidos_24h": 0,
-   "mas_antiguo": "2026-11-29T05:06:32+0000",
-   "url": "https://business.facebook.com/latest/inbox/all?asset_id=103426168998997"
   }
  ]
 };
