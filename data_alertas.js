@@ -1,5 +1,5 @@
 window.ALERTAS_DATA = {
- "generado": "2026-11-30 12:14",
+ "generado": "2026-11-30 12:37",
  "ventanas": {
   "comentarios_dias": 90,
   "mensajes_dias": 90,
@@ -15,7 +15,7 @@ window.ALERTAS_DATA = {
   {
    "clave": "fb_comentarios",
    "nombre": "Comentarios de Facebook",
-   "revisados": 12898,
+   "revisados": 12900,
    "estado": "parcial",
    "nota": "Faltó tiempo para 12 publicaciones con comentarios nuevos: se leen en la siguiente actualización"
   },
@@ -36,7 +36,7 @@ window.ALERTAS_DATA = {
   {
    "clave": "messenger",
    "nombre": "Mensajes de Messenger",
-   "revisados": 199,
+   "revisados": 200,
    "estado": "ok",
    "nota": null
   },
@@ -49,6 +49,22 @@ window.ALERTAS_DATA = {
   }
  ],
  "alertas": [
+  {
+   "id": "fbc_1128766329969547_1473837278192463",
+   "tipo": "comentario",
+   "red": "facebook",
+   "pagina_key": "edomex",
+   "pagina": "Equilibrio Total Edomex",
+   "pagina_id": "110427318472531",
+   "fecha": "2026-11-30T18:17:02+0000",
+   "texto": "Pues sí acudan para que se desengañe la verdad es que nada más te van a quitar tu dinero porque tampoco es nada barato te van incluso inyectar ozono y no sé qué tantas terapias con cannabis también y cuando te retiras de ahí vuelves a lo mismo..\nNo lo recomiendo",
+   "categoria": "Trato / atención",
+   "nivel": "media",
+   "origen": "publicacion",
+   "url": "https://www.facebook.com/reel/1160029220038751/?comment_id=1473837278192463",
+   "respondida": false,
+   "oculto": false
+  },
   {
    "id": "msg_c4bd4f6f9fc0",
    "tipo": "mensaje",
@@ -1272,28 +1288,12 @@ window.ALERTAS_DATA = {
    "url": "https://business.facebook.com/latest/inbox/all?asset_id=180328660730418"
   },
   {
-   "pagina_key": "pachuca",
-   "pagina": "Equilibrio Total Pachuca",
-   "no_leidos": 3,
-   "no_leidos_24h": 2,
-   "mas_antiguo": "2026-11-28T19:17:12+0000",
-   "url": "https://business.facebook.com/latest/inbox/all?asset_id=340314712498666"
-  },
-  {
    "pagina_key": "equilibrio_total",
    "pagina": "Equilibrio Total",
    "no_leidos": 4,
    "no_leidos_24h": 0,
    "mas_antiguo": "2026-11-29T05:06:32+0000",
    "url": "https://business.facebook.com/latest/inbox/all?asset_id=103426168998997"
-  },
-  {
-   "pagina_key": "cuautla",
-   "pagina": "Equilibrio Total Cuautla",
-   "no_leidos": 2,
-   "no_leidos_24h": 2,
-   "mas_antiguo": "2026-11-30T15:30:51+0000",
-   "url": "https://business.facebook.com/latest/inbox/all?asset_id=372206735965326"
   }
  ]
 };
