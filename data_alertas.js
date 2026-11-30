@@ -1,5 +1,5 @@
 window.ALERTAS_DATA = {
- "generado": "2026-11-30 15:16",
+ "generado": "2026-11-30 16:13",
  "ventanas": {
   "comentarios_dias": 90,
   "mensajes_dias": 90,
@@ -15,7 +15,7 @@ window.ALERTAS_DATA = {
   {
    "clave": "fb_comentarios",
    "nombre": "Comentarios de Facebook",
-   "revisados": 12892,
+   "revisados": 12891,
    "estado": "parcial",
    "nota": "Faltó tiempo para 13 publicaciones con comentarios nuevos: se leen en la siguiente actualización"
   },
@@ -36,7 +36,7 @@ window.ALERTAS_DATA = {
   {
    "clave": "messenger",
    "nombre": "Mensajes de Messenger",
-   "revisados": 185,
+   "revisados": 187,
    "estado": "ok",
    "nota": null
   },
@@ -49,22 +49,6 @@ window.ALERTAS_DATA = {
   }
  ],
  "alertas": [
-  {
-   "id": "fbc_122217622538369965_1807292477244371",
-   "tipo": "comentario",
-   "red": "facebook",
-   "pagina_key": "queretaro",
-   "pagina": "Equilibrio Total Querétaro",
-   "pagina_id": "327573150445283",
-   "fecha": "2026-11-30T20:52:04+0000",
-   "texto": "Los tratamientos salen muy caros",
-   "categoria": "Precio",
-   "nivel": "baja",
-   "origen": "anuncio",
-   "url": "https://www.facebook.com/reel/1053096983856767/?comment_id=1807292477244371",
-   "respondida": false,
-   "oculto": false
-  },
   {
    "id": "msg_c4bd4f6f9fc0",
    "tipo": "mensaje",
@@ -1251,24 +1235,24 @@ window.ALERTAS_DATA = {
  "atendidas": {
   "7": {
    "respondidas": 2,
-   "ocultas": 29
+   "ocultas": 30
   },
   "30": {
    "respondidas": 9,
-   "ocultas": 169
+   "ocultas": 170
   },
   "60": {
    "respondidas": 30,
-   "ocultas": 321
+   "ocultas": 322
   },
   "90": {
    "respondidas": 46,
-   "ocultas": 375
+   "ocultas": 376
   }
  },
  "atendidas_30d": {
   "respondidas": 9,
-  "ocultas": 169
+  "ocultas": 170
  },
  "chats_sin_leer": [
   {
@@ -1286,14 +1270,6 @@ window.ALERTAS_DATA = {
    "no_leidos_24h": 0,
    "mas_antiguo": "2026-11-24T22:06:11+0000",
    "url": "https://business.facebook.com/latest/inbox/all?asset_id=180328660730418"
-  },
-  {
-   "pagina_key": "equilibrio_total",
-   "pagina": "Equilibrio Total",
-   "no_leidos": 1,
-   "no_leidos_24h": 1,
-   "mas_antiguo": "2026-11-30T21:00:07+0000",
-   "url": "https://business.facebook.com/latest/inbox/all?asset_id=103426168998997"
   }
  ]
 };
