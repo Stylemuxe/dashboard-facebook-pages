@@ -1,5 +1,5 @@
 window.ALERTAS_DATA = {
- "generado": "2026-11-30 11:14",
+ "generado": "2026-11-30 12:14",
  "ventanas": {
   "comentarios_dias": 90,
   "mensajes_dias": 90,
@@ -15,14 +15,14 @@ window.ALERTAS_DATA = {
   {
    "clave": "fb_comentarios",
    "nombre": "Comentarios de Facebook",
-   "revisados": 12859,
+   "revisados": 12898,
    "estado": "parcial",
-   "nota": "Faltó tiempo para 29 publicaciones con comentarios nuevos: se leen en la siguiente actualización"
+   "nota": "Faltó tiempo para 12 publicaciones con comentarios nuevos: se leen en la siguiente actualización"
   },
   {
    "clave": "ig_comentarios",
    "nombre": "Comentarios de Instagram",
-   "revisados": 273,
+   "revisados": 274,
    "estado": "ok",
    "nota": null
   },
@@ -36,7 +36,7 @@ window.ALERTAS_DATA = {
   {
    "clave": "messenger",
    "nombre": "Mensajes de Messenger",
-   "revisados": 198,
+   "revisados": 199,
    "estado": "ok",
    "nota": null
   },
@@ -1235,11 +1235,11 @@ window.ALERTAS_DATA = {
  "atendidas": {
   "7": {
    "respondidas": 2,
-   "ocultas": 27
+   "ocultas": 28
   },
   "30": {
    "respondidas": 9,
-   "ocultas": 169
+   "ocultas": 170
   },
   "60": {
    "respondidas": 30,
@@ -1247,12 +1247,12 @@ window.ALERTAS_DATA = {
   },
   "90": {
    "respondidas": 46,
-   "ocultas": 373
+   "ocultas": 374
   }
  },
  "atendidas_30d": {
   "respondidas": 9,
-  "ocultas": 169
+  "ocultas": 170
  },
  "chats_sin_leer": [
   {
@@ -1272,14 +1272,6 @@ window.ALERTAS_DATA = {
    "url": "https://business.facebook.com/latest/inbox/all?asset_id=180328660730418"
   },
   {
-   "pagina_key": "edomex",
-   "pagina": "Equilibrio Total Edomex",
-   "no_leidos": 6,
-   "no_leidos_24h": 4,
-   "mas_antiguo": "2026-11-28T17:09:21+0000",
-   "url": "https://business.facebook.com/latest/inbox/all?asset_id=110427318472531"
-  },
-  {
    "pagina_key": "pachuca",
    "pagina": "Equilibrio Total Pachuca",
    "no_leidos": 3,
@@ -1291,15 +1283,15 @@ window.ALERTAS_DATA = {
    "pagina_key": "equilibrio_total",
    "pagina": "Equilibrio Total",
    "no_leidos": 4,
-   "no_leidos_24h": 1,
+   "no_leidos_24h": 0,
    "mas_antiguo": "2026-11-29T05:06:32+0000",
    "url": "https://business.facebook.com/latest/inbox/all?asset_id=103426168998997"
   },
   {
    "pagina_key": "cuautla",
    "pagina": "Equilibrio Total Cuautla",
-   "no_leidos": 1,
-   "no_leidos_24h": 1,
+   "no_leidos": 2,
+   "no_leidos_24h": 2,
    "mas_antiguo": "2026-11-30T15:30:51+0000",
    "url": "https://business.facebook.com/latest/inbox/all?asset_id=372206735965326"
   }
