@@ -1,5 +1,5 @@
 window.ALERTAS_DATA = {
- "generado": "2026-11-28 14:13",
+ "generado": "2026-11-30 09:01",
  "ventanas": {
   "comentarios_dias": 90,
   "mensajes_dias": 90,
@@ -15,14 +15,14 @@ window.ALERTAS_DATA = {
   {
    "clave": "fb_comentarios",
    "nombre": "Comentarios de Facebook",
-   "revisados": 11354,
+   "revisados": 11386,
    "estado": "parcial",
-   "nota": "Faltó tiempo para 3 publicaciones con comentarios nuevos: se leen en la siguiente actualización"
+   "nota": "Faltó tiempo para 11 publicaciones con comentarios nuevos: se leen en la siguiente actualización"
   },
   {
    "clave": "ig_comentarios",
    "nombre": "Comentarios de Instagram",
-   "revisados": 269,
+   "revisados": 273,
    "estado": "ok",
    "nota": null
   },
@@ -36,7 +36,7 @@ window.ALERTAS_DATA = {
   {
    "clave": "messenger",
    "nombre": "Mensajes de Messenger",
-   "revisados": 210,
+   "revisados": 197,
    "estado": "ok",
    "nota": null
   },
@@ -1238,20 +1238,20 @@ window.ALERTAS_DATA = {
    "ocultas": 26
   },
   "30": {
-   "respondidas": 10,
+   "respondidas": 9,
    "ocultas": 168
   },
   "60": {
-   "respondidas": 31,
-   "ocultas": 312
+   "respondidas": 30,
+   "ocultas": 316
   },
   "90": {
    "respondidas": 46,
-   "ocultas": 364
+   "ocultas": 368
   }
  },
  "atendidas_30d": {
-  "respondidas": 10,
+  "respondidas": 9,
   "ocultas": 168
  },
  "chats_sin_leer": [
@@ -1266,34 +1266,42 @@ window.ALERTAS_DATA = {
   {
    "pagina_key": "reclutamiento",
    "pagina": "Reclutamiento Equilibrio Total",
-   "no_leidos": 9,
-   "no_leidos_24h": 0,
+   "no_leidos": 11,
+   "no_leidos_24h": 1,
    "mas_antiguo": "2026-11-24T22:06:11+0000",
    "url": "https://business.facebook.com/latest/inbox/all?asset_id=180328660730418"
   },
   {
-   "pagina_key": "tepeyac",
-   "pagina": "Equilibrio Total Tepeyac",
-   "no_leidos": 2,
-   "no_leidos_24h": 2,
-   "mas_antiguo": "2026-11-28T01:21:28+0000",
-   "url": "https://business.facebook.com/latest/inbox/all?asset_id=369505499570832"
-  },
-  {
    "pagina_key": "edomex",
    "pagina": "Equilibrio Total Edomex",
-   "no_leidos": 2,
-   "no_leidos_24h": 2,
+   "no_leidos": 6,
+   "no_leidos_24h": 4,
    "mas_antiguo": "2026-11-28T17:09:21+0000",
    "url": "https://business.facebook.com/latest/inbox/all?asset_id=110427318472531"
   },
   {
    "pagina_key": "pachuca",
    "pagina": "Equilibrio Total Pachuca",
-   "no_leidos": 1,
+   "no_leidos": 2,
    "no_leidos_24h": 1,
    "mas_antiguo": "2026-11-28T19:17:12+0000",
    "url": "https://business.facebook.com/latest/inbox/all?asset_id=340314712498666"
+  },
+  {
+   "pagina_key": "tepeyac",
+   "pagina": "Equilibrio Total Tepeyac",
+   "no_leidos": 5,
+   "no_leidos_24h": 3,
+   "mas_antiguo": "2026-11-29T03:21:42+0000",
+   "url": "https://business.facebook.com/latest/inbox/all?asset_id=369505499570832"
+  },
+  {
+   "pagina_key": "equilibrio_total",
+   "pagina": "Equilibrio Total",
+   "no_leidos": 4,
+   "no_leidos_24h": 2,
+   "mas_antiguo": "2026-11-29T05:06:32+0000",
+   "url": "https://business.facebook.com/latest/inbox/all?asset_id=103426168998997"
   }
  ]
 };
