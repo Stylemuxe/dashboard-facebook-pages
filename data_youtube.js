@@ -1,14 +1,14 @@
 window.YOUTUBE_DATA = {
- "generado": "2026-11-30 12:37",
+ "generado": "2026-11-30 13:14",
  "canales": {
   "equilibrio_total": {
    "nombre": "Equilibrio Total MX",
    "handle": "EquilibrioTotalmx",
    "channel_id": "UCn6XCXHFXnr5-UqiH4s9QMA",
    "thumbnail": "https://yt3.ggpht.com/29LSxcHJOorUyrR0Aoz5TW4C_sUrwI6iLarJTG_f2pzFMhl2mrBxlhw91EY-MYKP0n5yi1Ip=s240-c-k-c0x00ffffff-no-rj",
-   "seguidores": 8320,
+   "seguidores": 8330,
    "vistas_totales": 1970648,
-   "video_count": 99,
+   "video_count": 100,
    "historial_seguidores": [
     {
      "fecha": "2026-08-17",
@@ -532,11 +532,21 @@ window.YOUTUBE_DATA = {
     },
     {
      "fecha": "2026-11-30",
-     "seguidores": 8320,
+     "seguidores": 8330,
      "vistas_totales": 1970648
     }
    ],
    "videos": [
+    {
+     "id": "D9ZkLZCCOcI",
+     "titulo": "Alejandra, otra vez la cadera…🎸",
+     "fecha": "2026-11-30T19:06:05Z",
+     "miniatura": "https://i.ytimg.com/vi/D9ZkLZCCOcI/mqdefault.jpg",
+     "url": "https://www.youtube.com/watch?v=D9ZkLZCCOcI",
+     "vistas": 106,
+     "likes": 2,
+     "comentarios": 0
+    },
     {
      "id": "JfbteJOvUHg",
      "titulo": "¿Te duele la espalda y crees que necesitas un ajuste? 👀",
@@ -553,8 +563,8 @@ window.YOUTUBE_DATA = {
      "fecha": "2026-11-25T01:40:46Z",
      "miniatura": "https://i.ytimg.com/vi/tPoZoRFFUdc/mqdefault.jpg",
      "url": "https://www.youtube.com/watch?v=tPoZoRFFUdc",
-     "vistas": 99057,
-     "likes": 1628,
+     "vistas": 99765,
+     "likes": 1632,
      "comentarios": 12
     },
     {
@@ -725,16 +735,6 @@ window.YOUTUBE_DATA = {
      "url": "https://www.youtube.com/watch?v=LMC_tk0I2fM",
      "vistas": 299,
      "likes": 2,
-     "comentarios": 0
-    },
-    {
-     "id": "L6z50ET7Bp0",
-     "titulo": "Vivir con dolor NO es normal 🚫",
-     "fecha": "2026-04-26T23:00:15Z",
-     "miniatura": "https://i.ytimg.com/vi/L6z50ET7Bp0/mqdefault.jpg",
-     "url": "https://www.youtube.com/watch?v=L6z50ET7Bp0",
-     "vistas": 410,
-     "likes": 5,
      "comentarios": 0
     }
    ]
