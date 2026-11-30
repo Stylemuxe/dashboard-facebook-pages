@@ -1,5 +1,5 @@
 window.ALERTAS_DATA = {
- "generado": "2026-11-30 09:01",
+ "generado": "2026-11-30 09:27",
  "ventanas": {
   "comentarios_dias": 90,
   "mensajes_dias": 90,
@@ -15,9 +15,9 @@ window.ALERTAS_DATA = {
   {
    "clave": "fb_comentarios",
    "nombre": "Comentarios de Facebook",
-   "revisados": 11386,
+   "revisados": 11391,
    "estado": "parcial",
-   "nota": "Faltó tiempo para 11 publicaciones con comentarios nuevos: se leen en la siguiente actualización"
+   "nota": "Faltó tiempo para 1 publicaciones con comentarios nuevos: se leen en la siguiente actualización"
   },
   {
    "clave": "ig_comentarios",
@@ -36,7 +36,7 @@ window.ALERTAS_DATA = {
   {
    "clave": "messenger",
    "nombre": "Mensajes de Messenger",
-   "revisados": 197,
+   "revisados": 200,
    "estado": "ok",
    "nota": null
   },
@@ -1235,11 +1235,11 @@ window.ALERTAS_DATA = {
  "atendidas": {
   "7": {
    "respondidas": 2,
-   "ocultas": 26
+   "ocultas": 25
   },
   "30": {
    "respondidas": 9,
-   "ocultas": 168
+   "ocultas": 167
   },
   "60": {
    "respondidas": 30,
@@ -1252,7 +1252,7 @@ window.ALERTAS_DATA = {
  },
  "atendidas_30d": {
   "respondidas": 9,
-  "ocultas": 168
+  "ocultas": 167
  },
  "chats_sin_leer": [
   {
@@ -1282,8 +1282,8 @@ window.ALERTAS_DATA = {
   {
    "pagina_key": "pachuca",
    "pagina": "Equilibrio Total Pachuca",
-   "no_leidos": 2,
-   "no_leidos_24h": 1,
+   "no_leidos": 3,
+   "no_leidos_24h": 2,
    "mas_antiguo": "2026-11-28T19:17:12+0000",
    "url": "https://business.facebook.com/latest/inbox/all?asset_id=340314712498666"
   },
@@ -1299,7 +1299,7 @@ window.ALERTAS_DATA = {
    "pagina_key": "equilibrio_total",
    "pagina": "Equilibrio Total",
    "no_leidos": 4,
-   "no_leidos_24h": 2,
+   "no_leidos_24h": 1,
    "mas_antiguo": "2026-11-29T05:06:32+0000",
    "url": "https://business.facebook.com/latest/inbox/all?asset_id=103426168998997"
   }
