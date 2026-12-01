@@ -1,14 +1,14 @@
 window.YOUTUBE_DATA = {
- "generado": "2026-11-30 16:13",
+ "generado": "2026-12-01 07:56",
  "canales": {
   "equilibrio_total": {
    "nombre": "Equilibrio Total MX",
    "handle": "EquilibrioTotalmx",
    "channel_id": "UCn6XCXHFXnr5-UqiH4s9QMA",
    "thumbnail": "https://yt3.ggpht.com/29LSxcHJOorUyrR0Aoz5TW4C_sUrwI6iLarJTG_f2pzFMhl2mrBxlhw91EY-MYKP0n5yi1Ip=s240-c-k-c0x00ffffff-no-rj",
-   "seguidores": 8330,
-   "vistas_totales": 1970648,
-   "video_count": 100,
+   "seguidores": 8350,
+   "vistas_totales": 1981373,
+   "video_count": 101,
    "historial_seguidores": [
     {
      "fecha": "2026-08-17",
@@ -534,16 +534,31 @@ window.YOUTUBE_DATA = {
      "fecha": "2026-11-30",
      "seguidores": 8330,
      "vistas_totales": 1970648
+    },
+    {
+     "fecha": "2026-12-01",
+     "seguidores": 8350,
+     "vistas_totales": 1981373
     }
    ],
    "videos": [
+    {
+     "id": "ilid13VFZAM",
+     "titulo": "Me quitaron un dolor de cuello que no sabía que tenía | Testimonio de Laura · Equilibrio Total",
+     "fecha": "2026-11-30T22:33:18Z",
+     "miniatura": "https://i.ytimg.com/vi/ilid13VFZAM/mqdefault.jpg",
+     "url": "https://www.youtube.com/watch?v=ilid13VFZAM",
+     "vistas": 23,
+     "likes": 0,
+     "comentarios": 0
+    },
     {
      "id": "D9ZkLZCCOcI",
      "titulo": "Alejandra, otra vez la cadera…🎸",
      "fecha": "2026-11-30T19:06:05Z",
      "miniatura": "https://i.ytimg.com/vi/D9ZkLZCCOcI/mqdefault.jpg",
      "url": "https://www.youtube.com/watch?v=D9ZkLZCCOcI",
-     "vistas": 891,
+     "vistas": 1071,
      "likes": 11,
      "comentarios": 0
     },
@@ -553,8 +568,8 @@ window.YOUTUBE_DATA = {
      "fecha": "2026-11-27T00:16:40Z",
      "miniatura": "https://i.ytimg.com/vi/JfbteJOvUHg/mqdefault.jpg",
      "url": "https://www.youtube.com/watch?v=JfbteJOvUHg",
-     "vistas": 1341,
-     "likes": 24,
+     "vistas": 1364,
+     "likes": 25,
      "comentarios": 0
     },
     {
@@ -563,8 +578,8 @@ window.YOUTUBE_DATA = {
      "fecha": "2026-11-25T01:40:46Z",
      "miniatura": "https://i.ytimg.com/vi/tPoZoRFFUdc/mqdefault.jpg",
      "url": "https://www.youtube.com/watch?v=tPoZoRFFUdc",
-     "vistas": 103715,
-     "likes": 1686,
+     "vistas": 122954,
+     "likes": 1806,
      "comentarios": 14
     },
     {
@@ -573,7 +588,7 @@ window.YOUTUBE_DATA = {
      "fecha": "2026-11-24T00:57:18Z",
      "miniatura": "https://i.ytimg.com/vi/F-ceIUqtf8s/mqdefault.jpg",
      "url": "https://www.youtube.com/watch?v=F-ceIUqtf8s",
-     "vistas": 2242,
+     "vistas": 2255,
      "likes": 20,
      "comentarios": 0
     },
@@ -583,7 +598,7 @@ window.YOUTUBE_DATA = {
      "fecha": "2026-11-18T04:00:02Z",
      "miniatura": "https://i.ytimg.com/vi/9CRXUB3XTNY/mqdefault.jpg",
      "url": "https://www.youtube.com/watch?v=9CRXUB3XTNY",
-     "vistas": 1282,
+     "vistas": 1299,
      "likes": 14,
      "comentarios": 0
     },
@@ -593,7 +608,7 @@ window.YOUTUBE_DATA = {
      "fecha": "2026-11-14T20:23:17Z",
      "miniatura": "https://i.ytimg.com/vi/VGG3L3txVSk/mqdefault.jpg",
      "url": "https://www.youtube.com/watch?v=VGG3L3txVSk",
-     "vistas": 624,
+     "vistas": 631,
      "likes": 2,
      "comentarios": 0
     },
@@ -603,7 +618,7 @@ window.YOUTUBE_DATA = {
      "fecha": "2026-11-13T23:02:19Z",
      "miniatura": "https://i.ytimg.com/vi/1HLp9gBeyjU/mqdefault.jpg",
      "url": "https://www.youtube.com/watch?v=1HLp9gBeyjU",
-     "vistas": 1425,
+     "vistas": 1437,
      "likes": 58,
      "comentarios": 0
     },
@@ -613,7 +628,7 @@ window.YOUTUBE_DATA = {
      "fecha": "2026-11-12T20:10:12Z",
      "miniatura": "https://i.ytimg.com/vi/3K1fuhTHfnY/mqdefault.jpg",
      "url": "https://www.youtube.com/watch?v=3K1fuhTHfnY",
-     "vistas": 246,
+     "vistas": 249,
      "likes": 3,
      "comentarios": 0
     },
@@ -623,7 +638,7 @@ window.YOUTUBE_DATA = {
      "fecha": "2026-11-11T00:43:58Z",
      "miniatura": "https://i.ytimg.com/vi/zQsZR3Kz8BM/mqdefault.jpg",
      "url": "https://www.youtube.com/watch?v=zQsZR3Kz8BM",
-     "vistas": 654,
+     "vistas": 656,
      "likes": 3,
      "comentarios": 0
     },
@@ -633,7 +648,7 @@ window.YOUTUBE_DATA = {
      "fecha": "2026-11-11T00:40:49Z",
      "miniatura": "https://i.ytimg.com/vi/6voM94ThUFg/mqdefault.jpg",
      "url": "https://www.youtube.com/watch?v=6voM94ThUFg",
-     "vistas": 84,
+     "vistas": 89,
      "likes": 3,
      "comentarios": 0
     },
@@ -643,7 +658,7 @@ window.YOUTUBE_DATA = {
      "fecha": "2026-11-01T15:00:12Z",
      "miniatura": "https://i.ytimg.com/vi/clqy_gtFdRw/mqdefault.jpg",
      "url": "https://www.youtube.com/watch?v=clqy_gtFdRw",
-     "vistas": 2190,
+     "vistas": 2193,
      "likes": 27,
      "comentarios": 2
     },
@@ -653,7 +668,7 @@ window.YOUTUBE_DATA = {
      "fecha": "2026-10-03T19:05:19Z",
      "miniatura": "https://i.ytimg.com/vi/9SHDI0qSN7Y/mqdefault.jpg",
      "url": "https://www.youtube.com/watch?v=9SHDI0qSN7Y",
-     "vistas": 172,
+     "vistas": 173,
      "likes": 3,
      "comentarios": 0
     },
@@ -663,7 +678,7 @@ window.YOUTUBE_DATA = {
      "fecha": "2026-07-24T06:00:06Z",
      "miniatura": "https://i.ytimg.com/vi/Gz1N9w7lcAI/mqdefault.jpg",
      "url": "https://www.youtube.com/watch?v=Gz1N9w7lcAI",
-     "vistas": 377,
+     "vistas": 378,
      "likes": 4,
      "comentarios": 0
     },
@@ -673,7 +688,7 @@ window.YOUTUBE_DATA = {
      "fecha": "2026-07-11T15:51:28Z",
      "miniatura": "https://i.ytimg.com/vi/f6euhUlrGE8/mqdefault.jpg",
      "url": "https://www.youtube.com/watch?v=f6euhUlrGE8",
-     "vistas": 1901,
+     "vistas": 1903,
      "likes": 30,
      "comentarios": 1
     },
@@ -693,7 +708,7 @@ window.YOUTUBE_DATA = {
      "fecha": "2026-06-08T23:09:35Z",
      "miniatura": "https://i.ytimg.com/vi/MCcWxjoepeI/mqdefault.jpg",
      "url": "https://www.youtube.com/watch?v=MCcWxjoepeI",
-     "vistas": 1077,
+     "vistas": 1079,
      "likes": 15,
      "comentarios": 13
     },
@@ -703,7 +718,7 @@ window.YOUTUBE_DATA = {
      "fecha": "2026-04-30T21:45:02Z",
      "miniatura": "https://i.ytimg.com/vi/Xufj_Xp8liI/mqdefault.jpg",
      "url": "https://www.youtube.com/watch?v=Xufj_Xp8liI",
-     "vistas": 405,
+     "vistas": 408,
      "likes": 11,
      "comentarios": 0
     },
@@ -713,7 +728,7 @@ window.YOUTUBE_DATA = {
      "fecha": "2026-04-29T21:45:02Z",
      "miniatura": "https://i.ytimg.com/vi/OhKv1VJzarI/mqdefault.jpg",
      "url": "https://www.youtube.com/watch?v=OhKv1VJzarI",
-     "vistas": 325,
+     "vistas": 327,
      "likes": 4,
      "comentarios": 0
     },
@@ -723,18 +738,8 @@ window.YOUTUBE_DATA = {
      "fecha": "2026-04-28T19:45:05Z",
      "miniatura": "https://i.ytimg.com/vi/qTNYZDArfHI/mqdefault.jpg",
      "url": "https://www.youtube.com/watch?v=qTNYZDArfHI",
-     "vistas": 394,
+     "vistas": 395,
      "likes": 5,
-     "comentarios": 0
-    },
-    {
-     "id": "LMC_tk0I2fM",
-     "titulo": "¿Operación? Mira esto antes 😱",
-     "fecha": "2026-04-27T21:00:21Z",
-     "miniatura": "https://i.ytimg.com/vi/LMC_tk0I2fM/mqdefault.jpg",
-     "url": "https://www.youtube.com/watch?v=LMC_tk0I2fM",
-     "vistas": 299,
-     "likes": 2,
      "comentarios": 0
     }
    ]
