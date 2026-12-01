@@ -1,5 +1,5 @@
 window.ALERTAS_DATA = {
- "generado": "2026-12-01 08:31",
+ "generado": "2026-12-01 09:14",
  "ventanas": {
   "comentarios_dias": 90,
   "mensajes_dias": 90,
@@ -15,9 +15,9 @@ window.ALERTAS_DATA = {
   {
    "clave": "fb_comentarios",
    "nombre": "Comentarios de Facebook",
-   "revisados": 12905,
+   "revisados": 12915,
    "estado": "parcial",
-   "nota": "Faltó tiempo para 24 publicaciones con comentarios nuevos: se leen en la siguiente actualización"
+   "nota": "Faltó tiempo para 16 publicaciones con comentarios nuevos: se leen en la siguiente actualización"
   },
   {
    "clave": "ig_comentarios",
@@ -36,7 +36,7 @@ window.ALERTAS_DATA = {
   {
    "clave": "messenger",
    "nombre": "Mensajes de Messenger",
-   "revisados": 189,
+   "revisados": 190,
    "estado": "ok",
    "nota": null
   },
@@ -49,38 +49,6 @@ window.ALERTAS_DATA = {
   }
  ],
  "alertas": [
-  {
-   "id": "fbc_1084620257657853_2533536220503579",
-   "tipo": "comentario",
-   "red": "facebook",
-   "pagina_key": "equilibrio_total",
-   "pagina": "Equilibrio Total",
-   "pagina_id": "103426168998997",
-   "fecha": "2026-12-01T03:22:39+0000",
-   "texto": "No mamen carísimo",
-   "categoria": "Precio",
-   "nivel": "baja",
-   "origen": "anuncio",
-   "url": "https://www.facebook.com/reel/1769306147622868/?comment_id=2533536220503579",
-   "respondida": false,
-   "oculto": false
-  },
-  {
-   "id": "fbc_1084640997655779_1135659842403779",
-   "tipo": "comentario",
-   "red": "facebook",
-   "pagina_key": "equilibrio_total",
-   "pagina": "Equilibrio Total",
-   "pagina_id": "103426168998997",
-   "fecha": "2026-12-01T01:09:47+0000",
-   "texto": "En esta clínica lastimaron horrible a mi hijo. Perdón pero no lo atendieron con cuidados. No dudo que haya profesionales.  Mas sin embargo, nosotros tuvimos mala suerte, pésima atención. Lo sejarln lastimado",
-   "categoria": "Trato / atención",
-   "nivel": "media",
-   "origen": "anuncio",
-   "url": "https://www.facebook.com/reel/1993305774710615/?comment_id=1135659842403779",
-   "respondida": false,
-   "oculto": false
-  },
   {
    "id": "msg_c4bd4f6f9fc0",
    "tipo": "mensaje",
@@ -1251,24 +1219,24 @@ window.ALERTAS_DATA = {
  "atendidas": {
   "7": {
    "respondidas": 2,
-   "ocultas": 27
+   "ocultas": 29
   },
   "30": {
    "respondidas": 9,
-   "ocultas": 165
+   "ocultas": 167
   },
   "60": {
-   "respondidas": 30,
-   "ocultas": 318
+   "respondidas": 29,
+   "ocultas": 320
   },
   "90": {
    "respondidas": 46,
-   "ocultas": 376
+   "ocultas": 378
   }
  },
  "atendidas_30d": {
   "respondidas": 9,
-  "ocultas": 165
+  "ocultas": 167
  },
  "chats_sin_leer": [
   {
