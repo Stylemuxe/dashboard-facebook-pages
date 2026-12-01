@@ -1,5 +1,5 @@
 window.ALERTAS_DATA = {
- "generado": "2026-12-01 13:14",
+ "generado": "2026-12-01 14:13",
  "ventanas": {
   "comentarios_dias": 90,
   "mensajes_dias": 90,
@@ -15,14 +15,14 @@ window.ALERTAS_DATA = {
   {
    "clave": "fb_comentarios",
    "nombre": "Comentarios de Facebook",
-   "revisados": 12936,
-   "estado": "parcial",
-   "nota": "Faltó tiempo para 17 publicaciones con comentarios nuevos: se leen en la siguiente actualización"
+   "revisados": 13094,
+   "estado": "ok",
+   "nota": null
   },
   {
    "clave": "ig_comentarios",
    "nombre": "Comentarios de Instagram",
-   "revisados": 273,
+   "revisados": 274,
    "estado": "ok",
    "nota": null
   },
@@ -36,7 +36,7 @@ window.ALERTAS_DATA = {
   {
    "clave": "messenger",
    "nombre": "Mensajes de Messenger",
-   "revisados": 187,
+   "revisados": 186,
    "estado": "ok",
    "nota": null
   },
@@ -49,22 +49,6 @@ window.ALERTAS_DATA = {
   }
  ],
  "alertas": [
-  {
-   "id": "fbc_1140794212100092_1414983290453351",
-   "tipo": "comentario",
-   "red": "facebook",
-   "pagina_key": "edomex",
-   "pagina": "Equilibrio Total Edomex",
-   "pagina_id": "110427318472531",
-   "fecha": "2026-12-01T16:00:26+0000",
-   "texto": "Te la pintan bonito pero cobran un chingo no recomendable \n🚫❌🚫❌🚫❌🚫❌🚫❌🚫❌🚫❌🚫❌🚫❌🛑🛑🛑",
-   "categoria": "Trato / atención",
-   "nivel": "media",
-   "origen": "anuncio",
-   "url": "https://www.facebook.com/reel/4394069050893692/?comment_id=1414983290453351",
-   "respondida": false,
-   "oculto": false
-  },
   {
    "id": "msg_c4bd4f6f9fc0",
    "tipo": "mensaje",
@@ -1184,6 +1168,22 @@ window.ALERTAS_DATA = {
    "oculto": false
   },
   {
+   "id": "fbc_122109595767335379_2456909988135127",
+   "tipo": "comentario",
+   "red": "facebook",
+   "pagina_key": "mexico",
+   "pagina": "Equilibrio Total México",
+   "pagina_id": "1090445990823612",
+   "fecha": "2026-09-10T21:17:57+0000",
+   "texto": "Charlatánes",
+   "categoria": "Fraude o engaño",
+   "nivel": "alta",
+   "origen": "anuncio",
+   "url": "https://www.facebook.com/reel/1165669303064550/?comment_id=2456909988135127",
+   "respondida": false,
+   "oculto": false
+  },
+  {
    "id": "fbc_122143872819112657_1055744770503525",
    "tipo": "comentario",
    "red": "facebook",
@@ -1219,24 +1219,24 @@ window.ALERTAS_DATA = {
  "atendidas": {
   "7": {
    "respondidas": 2,
-   "ocultas": 28
+   "ocultas": 30
   },
   "30": {
    "respondidas": 9,
-   "ocultas": 164
+   "ocultas": 168
   },
   "60": {
-   "respondidas": 29,
-   "ocultas": 320
+   "respondidas": 28,
+   "ocultas": 328
   },
   "90": {
    "respondidas": 46,
-   "ocultas": 379
+   "ocultas": 387
   }
  },
  "atendidas_30d": {
   "respondidas": 9,
-  "ocultas": 164
+  "ocultas": 168
  },
  "chats_sin_leer": [
   {
@@ -1254,22 +1254,6 @@ window.ALERTAS_DATA = {
    "no_leidos_24h": 1,
    "mas_antiguo": "2026-11-24T22:06:11+0000",
    "url": "https://business.facebook.com/latest/inbox/all?asset_id=180328660730418"
-  },
-  {
-   "pagina_key": "edomex",
-   "pagina": "Equilibrio Total Edomex",
-   "no_leidos": 3,
-   "no_leidos_24h": 3,
-   "mas_antiguo": "2026-12-01T15:44:41+0000",
-   "url": "https://business.facebook.com/latest/inbox/all?asset_id=110427318472531"
-  },
-  {
-   "pagina_key": "equilibrio_total",
-   "pagina": "Equilibrio Total",
-   "no_leidos": 2,
-   "no_leidos_24h": 2,
-   "mas_antiguo": "2026-12-01T16:55:10+0000",
-   "url": "https://business.facebook.com/latest/inbox/all?asset_id=103426168998997"
   }
  ]
 };
