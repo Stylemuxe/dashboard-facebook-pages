@@ -1,5 +1,5 @@
 window.ALERTAS_DATA = {
- "generado": "2026-12-01 11:14",
+ "generado": "2026-12-01 12:02",
  "ventanas": {
   "comentarios_dias": 90,
   "mensajes_dias": 90,
@@ -22,7 +22,7 @@ window.ALERTAS_DATA = {
   {
    "clave": "ig_comentarios",
    "nombre": "Comentarios de Instagram",
-   "revisados": 272,
+   "revisados": 273,
    "estado": "ok",
    "nota": null
   },
@@ -36,7 +36,7 @@ window.ALERTAS_DATA = {
   {
    "clave": "messenger",
    "nombre": "Mensajes de Messenger",
-   "revisados": 185,
+   "revisados": 187,
    "estado": "ok",
    "nota": null
   },
@@ -1227,7 +1227,7 @@ window.ALERTAS_DATA = {
   },
   "60": {
    "respondidas": 29,
-   "ocultas": 321
+   "ocultas": 320
   },
   "90": {
    "respondidas": 46,
@@ -1250,8 +1250,8 @@ window.ALERTAS_DATA = {
   {
    "pagina_key": "reclutamiento",
    "pagina": "Reclutamiento Equilibrio Total",
-   "no_leidos": 11,
-   "no_leidos_24h": 0,
+   "no_leidos": 12,
+   "no_leidos_24h": 1,
    "mas_antiguo": "2026-11-24T22:06:11+0000",
    "url": "https://business.facebook.com/latest/inbox/all?asset_id=180328660730418"
   },
@@ -1266,8 +1266,8 @@ window.ALERTAS_DATA = {
   {
    "pagina_key": "equilibrio_total",
    "pagina": "Equilibrio Total",
-   "no_leidos": 1,
-   "no_leidos_24h": 1,
+   "no_leidos": 2,
+   "no_leidos_24h": 2,
    "mas_antiguo": "2026-12-01T16:55:10+0000",
    "url": "https://business.facebook.com/latest/inbox/all?asset_id=103426168998997"
   }
