@@ -1,5 +1,5 @@
 window.ALERTAS_DATA = {
- "generado": "2026-12-01 15:14",
+ "generado": "2026-12-01 16:12",
  "ventanas": {
   "comentarios_dias": 90,
   "mensajes_dias": 90,
@@ -15,14 +15,14 @@ window.ALERTAS_DATA = {
   {
    "clave": "fb_comentarios",
    "nombre": "Comentarios de Facebook",
-   "revisados": 13103,
+   "revisados": 13109,
    "estado": "ok",
    "nota": null
   },
   {
    "clave": "ig_comentarios",
    "nombre": "Comentarios de Instagram",
-   "revisados": 274,
+   "revisados": 275,
    "estado": "ok",
    "nota": null
   },
@@ -36,7 +36,7 @@ window.ALERTAS_DATA = {
   {
    "clave": "messenger",
    "nombre": "Mensajes de Messenger",
-   "revisados": 186,
+   "revisados": 178,
    "estado": "ok",
    "nota": null
   },
@@ -49,6 +49,22 @@ window.ALERTAS_DATA = {
   }
  ],
  "alertas": [
+  {
+   "id": "fbc_1083069127812966_1965145347784051",
+   "tipo": "comentario",
+   "red": "facebook",
+   "pagina_key": "equilibrio_total",
+   "pagina": "Equilibrio Total",
+   "pagina_id": "103426168998997",
+   "fecha": "2026-12-01T21:34:43+0000",
+   "texto": "Tengan mucho cuidado, como dicen, lean las letras chquitas. Vas a una valoración y te dan una primer terapia incluída en su sesión de valoración. Al terminar tu sesión, te pasan con la gerente de la sucursal, la persona que está hablando en el video. Te dicenl que debes pagar un paquete de 10 o mas terapias, con un precio peomocional de casi 7000 pesos. En nuestro caso indicamos que no teníamos es",
+   "categoria": "Fraude o engaño",
+   "nivel": "alta",
+   "origen": "anuncio",
+   "url": "https://www.facebook.com/reel/2367058714141185/?comment_id=1965145347784051",
+   "respondida": false,
+   "oculto": false
+  },
   {
    "id": "fbc_1083070334479512_1149987354670913",
    "tipo": "comentario",
@@ -1302,6 +1318,14 @@ window.ALERTAS_DATA = {
    "no_leidos_24h": 1,
    "mas_antiguo": "2026-12-01T20:59:45+0000",
    "url": "https://business.facebook.com/latest/inbox/all?asset_id=110427318472531"
+  },
+  {
+   "pagina_key": "equilibrio_total",
+   "pagina": "Equilibrio Total",
+   "no_leidos": 1,
+   "no_leidos_24h": 1,
+   "mas_antiguo": "2026-12-01T21:08:11+0000",
+   "url": "https://business.facebook.com/latest/inbox/all?asset_id=103426168998997"
   }
  ]
 };
