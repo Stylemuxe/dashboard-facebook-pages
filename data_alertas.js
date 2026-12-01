@@ -1,5 +1,5 @@
 window.ALERTAS_DATA = {
- "generado": "2026-12-01 09:14",
+ "generado": "2026-12-01 10:11",
  "ventanas": {
   "comentarios_dias": 90,
   "mensajes_dias": 90,
@@ -15,14 +15,14 @@ window.ALERTAS_DATA = {
   {
    "clave": "fb_comentarios",
    "nombre": "Comentarios de Facebook",
-   "revisados": 12915,
+   "revisados": 12928,
    "estado": "parcial",
    "nota": "Faltó tiempo para 16 publicaciones con comentarios nuevos: se leen en la siguiente actualización"
   },
   {
    "clave": "ig_comentarios",
    "nombre": "Comentarios de Instagram",
-   "revisados": 271,
+   "revisados": 272,
    "estado": "ok",
    "nota": null
   },
@@ -36,7 +36,7 @@ window.ALERTAS_DATA = {
   {
    "clave": "messenger",
    "nombre": "Mensajes de Messenger",
-   "revisados": 190,
+   "revisados": 186,
    "estado": "ok",
    "nota": null
   },
@@ -49,6 +49,22 @@ window.ALERTAS_DATA = {
   }
  ],
  "alertas": [
+  {
+   "id": "fbc_1140794212100092_1414983290453351",
+   "tipo": "comentario",
+   "red": "facebook",
+   "pagina_key": "edomex",
+   "pagina": "Equilibrio Total Edomex",
+   "pagina_id": "110427318472531",
+   "fecha": "2026-12-01T16:00:26+0000",
+   "texto": "Te la pintan bonito pero cobran un chingo no recomendable \n🚫❌🚫❌🚫❌🚫❌🚫❌🚫❌🚫❌🚫❌🚫❌🛑🛑🛑",
+   "categoria": "Trato / atención",
+   "nivel": "media",
+   "origen": "anuncio",
+   "url": "https://www.facebook.com/reel/4394069050893692/?comment_id=1414983290453351",
+   "respondida": false,
+   "oculto": false
+  },
   {
    "id": "msg_c4bd4f6f9fc0",
    "tipo": "mensaje",
@@ -1198,22 +1214,6 @@ window.ALERTAS_DATA = {
    "url": "https://business.facebook.com/latest/inbox/all?asset_id=110427318472531",
    "respondida": false,
    "oculto": false
-  },
-  {
-   "id": "fbc_1031215919724589_1618546493278972",
-   "tipo": "comentario",
-   "red": "facebook",
-   "pagina_key": "edomex",
-   "pagina": "Equilibrio Total Edomex",
-   "pagina_id": "110427318472531",
-   "fecha": "2026-09-02T15:17:53+0000",
-   "texto": "Falso yo fui y pésimo servicio",
-   "categoria": "Trato / atención",
-   "nivel": "media",
-   "origen": "anuncio",
-   "url": "https://www.facebook.com/reel/2262501294521641/?comment_id=1618546493278972",
-   "respondida": false,
-   "oculto": false
   }
  ],
  "atendidas": {
@@ -1227,11 +1227,11 @@ window.ALERTAS_DATA = {
   },
   "60": {
    "respondidas": 29,
-   "ocultas": 320
+   "ocultas": 321
   },
   "90": {
    "respondidas": 46,
-   "ocultas": 378
+   "ocultas": 379
   }
  },
  "atendidas_30d": {
