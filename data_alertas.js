@@ -1,5 +1,5 @@
 window.ALERTAS_DATA = {
- "generado": "2026-12-02 14:14",
+ "generado": "2026-12-02 16:13",
  "ventanas": {
   "comentarios_dias": 90,
   "mensajes_dias": 90,
@@ -15,7 +15,7 @@ window.ALERTAS_DATA = {
   {
    "clave": "fb_comentarios",
    "nombre": "Comentarios de Facebook",
-   "revisados": 13156,
+   "revisados": 13291,
    "estado": "ok",
    "nota": null
   },
@@ -49,6 +49,22 @@ window.ALERTAS_DATA = {
   }
  ],
  "alertas": [
+  {
+   "id": "msg_b52e8b6e87b0",
+   "tipo": "mensaje",
+   "red": "messenger",
+   "pagina_key": "equilibrio_total",
+   "pagina": "Equilibrio Total",
+   "pagina_id": "103426168998997",
+   "fecha": "2026-12-02T20:29:05+0000",
+   "texto": null,
+   "categoria": "Trato / atención",
+   "nivel": "media",
+   "origen": null,
+   "url": "https://business.facebook.com/latest/inbox/all?asset_id=103426168998997",
+   "respondida": false,
+   "oculto": false
+  },
   {
    "id": "fbc_122224862894369554_1143442261605538",
    "tipo": "comentario",
@@ -1235,7 +1251,7 @@ window.ALERTAS_DATA = {
  "atendidas": {
   "7": {
    "respondidas": 2,
-   "ocultas": 35
+   "ocultas": 34
   },
   "30": {
    "respondidas": 8,
@@ -1278,6 +1294,14 @@ window.ALERTAS_DATA = {
    "no_leidos_24h": 1,
    "mas_antiguo": "2026-12-02T19:15:46+0000",
    "url": "https://business.facebook.com/latest/inbox/all?asset_id=327573150445283"
+  },
+  {
+   "pagina_key": "equilibrio_total",
+   "pagina": "Equilibrio Total",
+   "no_leidos": 2,
+   "no_leidos_24h": 2,
+   "mas_antiguo": "2026-12-02T20:07:06+0000",
+   "url": "https://business.facebook.com/latest/inbox/all?asset_id=103426168998997"
   }
  ]
 };
