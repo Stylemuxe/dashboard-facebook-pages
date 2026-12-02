@@ -1,5 +1,5 @@
 window.ALERTAS_DATA = {
- "generado": "2026-12-01 16:12",
+ "generado": "2026-12-02 09:01",
  "ventanas": {
   "comentarios_dias": 90,
   "mensajes_dias": 90,
@@ -15,14 +15,14 @@ window.ALERTAS_DATA = {
   {
    "clave": "fb_comentarios",
    "nombre": "Comentarios de Facebook",
-   "revisados": 13109,
-   "estado": "ok",
-   "nota": null
+   "revisados": 13115,
+   "estado": "parcial",
+   "nota": "Faltó tiempo para 4 publicaciones con comentarios nuevos: se leen en la siguiente actualización"
   },
   {
    "clave": "ig_comentarios",
    "nombre": "Comentarios de Instagram",
-   "revisados": 275,
+   "revisados": 278,
    "estado": "ok",
    "nota": null
   },
@@ -36,7 +36,7 @@ window.ALERTAS_DATA = {
   {
    "clave": "messenger",
    "nombre": "Mensajes de Messenger",
-   "revisados": 178,
+   "revisados": 169,
    "estado": "ok",
    "nota": null
   },
@@ -50,18 +50,18 @@ window.ALERTAS_DATA = {
  ],
  "alertas": [
   {
-   "id": "fbc_1083069127812966_1965145347784051",
+   "id": "fbc_1098634959590006_1497727805789397",
    "tipo": "comentario",
    "red": "facebook",
-   "pagina_key": "equilibrio_total",
-   "pagina": "Equilibrio Total",
-   "pagina_id": "103426168998997",
-   "fecha": "2026-12-01T21:34:43+0000",
-   "texto": "Tengan mucho cuidado, como dicen, lean las letras chquitas. Vas a una valoración y te dan una primer terapia incluída en su sesión de valoración. Al terminar tu sesión, te pasan con la gerente de la sucursal, la persona que está hablando en el video. Te dicenl que debes pagar un paquete de 10 o mas terapias, con un precio peomocional de casi 7000 pesos. En nuestro caso indicamos que no teníamos es",
-   "categoria": "Fraude o engaño",
-   "nivel": "alta",
+   "pagina_key": "beth",
+   "pagina": "Ser Humano Beth",
+   "pagina_id": "101140822565542",
+   "fecha": "2026-12-02T01:20:38+0000",
+   "texto": "Yo pagué un tratamiento Ami esposa y yebaba 5 terapias ninguna mejoría y según son especialistas a lugar de ayudarla la enperioraron",
+   "categoria": "Resultado del tratamiento",
+   "nivel": "media",
    "origen": "anuncio",
-   "url": "https://www.facebook.com/reel/2367058714141185/?comment_id=1965145347784051",
+   "url": "https://www.facebook.com/reel/2025112651532536/?comment_id=1497727805789397",
    "respondida": false,
    "oculto": false
   },
@@ -1267,24 +1267,24 @@ window.ALERTAS_DATA = {
  "atendidas": {
   "7": {
    "respondidas": 2,
-   "ocultas": 30
+   "ocultas": 36
   },
   "30": {
-   "respondidas": 9,
-   "ocultas": 168
+   "respondidas": 7,
+   "ocultas": 171
   },
   "60": {
    "respondidas": 28,
-   "ocultas": 327
+   "ocultas": 329
   },
   "90": {
    "respondidas": 46,
-   "ocultas": 387
+   "ocultas": 393
   }
  },
  "atendidas_30d": {
-  "respondidas": 9,
-  "ocultas": 168
+  "respondidas": 7,
+  "ocultas": 171
  },
  "chats_sin_leer": [
   {
@@ -1304,28 +1304,36 @@ window.ALERTAS_DATA = {
    "url": "https://business.facebook.com/latest/inbox/all?asset_id=180328660730418"
   },
   {
+   "pagina_key": "equilibrio_total",
+   "pagina": "Equilibrio Total",
+   "no_leidos": 3,
+   "no_leidos_24h": 3,
+   "mas_antiguo": "2026-12-01T21:08:11+0000",
+   "url": "https://business.facebook.com/latest/inbox/all?asset_id=103426168998997"
+  },
+  {
    "pagina_key": "tepeyac",
    "pagina": "Equilibrio Total Tepeyac",
    "no_leidos": 1,
    "no_leidos_24h": 1,
-   "mas_antiguo": "2026-12-01T20:46:24+0000",
+   "mas_antiguo": "2026-12-01T23:08:25+0000",
    "url": "https://business.facebook.com/latest/inbox/all?asset_id=369505499570832"
   },
   {
-   "pagina_key": "edomex",
-   "pagina": "Equilibrio Total Edomex",
+   "pagina_key": "pachuca",
+   "pagina": "Equilibrio Total Pachuca",
    "no_leidos": 1,
    "no_leidos_24h": 1,
-   "mas_antiguo": "2026-12-01T20:59:45+0000",
-   "url": "https://business.facebook.com/latest/inbox/all?asset_id=110427318472531"
+   "mas_antiguo": "2026-12-02T03:12:17+0000",
+   "url": "https://business.facebook.com/latest/inbox/all?asset_id=340314712498666"
   },
   {
-   "pagina_key": "equilibrio_total",
-   "pagina": "Equilibrio Total",
+   "pagina_key": "cuautla",
+   "pagina": "Equilibrio Total Cuautla",
    "no_leidos": 1,
    "no_leidos_24h": 1,
-   "mas_antiguo": "2026-12-01T21:08:11+0000",
-   "url": "https://business.facebook.com/latest/inbox/all?asset_id=103426168998997"
+   "mas_antiguo": "2026-12-02T04:02:00+0000",
+   "url": "https://business.facebook.com/latest/inbox/all?asset_id=372206735965326"
   }
  ]
 };
