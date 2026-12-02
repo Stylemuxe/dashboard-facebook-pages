@@ -1,5 +1,5 @@
 window.ALERTAS_DATA = {
- "generado": "2026-12-02 13:12",
+ "generado": "2026-12-02 14:14",
  "ventanas": {
   "comentarios_dias": 90,
   "mensajes_dias": 90,
@@ -15,14 +15,14 @@ window.ALERTAS_DATA = {
   {
    "clave": "fb_comentarios",
    "nombre": "Comentarios de Facebook",
-   "revisados": 13169,
+   "revisados": 13156,
    "estado": "ok",
    "nota": null
   },
   {
    "clave": "ig_comentarios",
    "nombre": "Comentarios de Instagram",
-   "revisados": 275,
+   "revisados": 276,
    "estado": "ok",
    "nota": null
   },
@@ -36,7 +36,7 @@ window.ALERTAS_DATA = {
   {
    "clave": "messenger",
    "nombre": "Mensajes de Messenger",
-   "revisados": 145,
+   "revisados": 146,
    "estado": "ok",
    "nota": null
   },
@@ -1235,7 +1235,7 @@ window.ALERTAS_DATA = {
  "atendidas": {
   "7": {
    "respondidas": 2,
-   "ocultas": 36
+   "ocultas": 35
   },
   "30": {
    "respondidas": 8,
@@ -1272,20 +1272,12 @@ window.ALERTAS_DATA = {
    "url": "https://business.facebook.com/latest/inbox/all?asset_id=180328660730418"
   },
   {
-   "pagina_key": "cuautla",
-   "pagina": "Equilibrio Total Cuautla",
+   "pagina_key": "queretaro",
+   "pagina": "Equilibrio Total Querétaro",
    "no_leidos": 1,
    "no_leidos_24h": 1,
-   "mas_antiguo": "2026-12-02T15:41:43+0000",
-   "url": "https://business.facebook.com/latest/inbox/all?asset_id=372206735965326"
-  },
-  {
-   "pagina_key": "equilibrio_total",
-   "pagina": "Equilibrio Total",
-   "no_leidos": 2,
-   "no_leidos_24h": 2,
-   "mas_antiguo": "2026-12-02T16:50:23+0000",
-   "url": "https://business.facebook.com/latest/inbox/all?asset_id=103426168998997"
+   "mas_antiguo": "2026-12-02T19:15:46+0000",
+   "url": "https://business.facebook.com/latest/inbox/all?asset_id=327573150445283"
   }
  ]
 };
