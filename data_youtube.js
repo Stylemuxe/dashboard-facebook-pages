@@ -1,5 +1,5 @@
 window.YOUTUBE_DATA = {
- "generado": "2026-12-01 20:00",
+ "generado": "2026-12-01 21:00",
  "canales": {
   "equilibrio_total": {
    "nombre": "Equilibrio Total MX",
@@ -7,8 +7,8 @@ window.YOUTUBE_DATA = {
    "channel_id": "UCn6XCXHFXnr5-UqiH4s9QMA",
    "thumbnail": "https://yt3.ggpht.com/29LSxcHJOorUyrR0Aoz5TW4C_sUrwI6iLarJTG_f2pzFMhl2mrBxlhw91EY-MYKP0n5yi1Ip=s240-c-k-c0x00ffffff-no-rj",
    "seguidores": 8380,
-   "vistas_totales": 1998215,
-   "video_count": 102,
+   "vistas_totales": 2004257,
+   "video_count": 103,
    "historial_seguidores": [
     {
      "fecha": "2026-08-17",
@@ -538,17 +538,27 @@ window.YOUTUBE_DATA = {
     {
      "fecha": "2026-12-01",
      "seguidores": 8380,
-     "vistas_totales": 1998215
+     "vistas_totales": 2004257
     }
    ],
    "videos": [
+    {
+     "id": "ux1LT4B6yvs",
+     "titulo": "¿Qué es la neuropatía diabética? Pies dormidos y ardor",
+     "fecha": "2026-12-02T03:00:04Z",
+     "miniatura": "https://i.ytimg.com/vi/ux1LT4B6yvs/mqdefault.jpg",
+     "url": "https://www.youtube.com/watch?v=ux1LT4B6yvs",
+     "vistas": 0,
+     "likes": 0,
+     "comentarios": 0
+    },
     {
      "id": "iGvMvcnEFpY",
      "titulo": "Si ya te acostumbraste al cuello tenso y a la espalda cargada, a lo mejor ya ni lo notas.",
      "fecha": "2026-12-01T15:33:32Z",
      "miniatura": "https://i.ytimg.com/vi/iGvMvcnEFpY/mqdefault.jpg",
      "url": "https://www.youtube.com/watch?v=iGvMvcnEFpY",
-     "vistas": 371,
+     "vistas": 373,
      "likes": 3,
      "comentarios": 0
     },
@@ -588,8 +598,8 @@ window.YOUTUBE_DATA = {
      "fecha": "2026-11-25T01:40:46Z",
      "miniatura": "https://i.ytimg.com/vi/tPoZoRFFUdc/mqdefault.jpg",
      "url": "https://www.youtube.com/watch?v=tPoZoRFFUdc",
-     "vistas": 131009,
-     "likes": 1908,
+     "vistas": 132442,
+     "likes": 1912,
      "comentarios": 15
     },
     {
@@ -608,7 +618,7 @@ window.YOUTUBE_DATA = {
      "fecha": "2026-11-18T04:00:02Z",
      "miniatura": "https://i.ytimg.com/vi/9CRXUB3XTNY/mqdefault.jpg",
      "url": "https://www.youtube.com/watch?v=9CRXUB3XTNY",
-     "vistas": 1304,
+     "vistas": 1305,
      "likes": 14,
      "comentarios": 0
     },
@@ -730,16 +740,6 @@ window.YOUTUBE_DATA = {
      "url": "https://www.youtube.com/watch?v=Xufj_Xp8liI",
      "vistas": 408,
      "likes": 11,
-     "comentarios": 0
-    },
-    {
-     "id": "OhKv1VJzarI",
-     "titulo": "Recuperar tu movilidad sin darte cuenta ✨",
-     "fecha": "2026-04-29T21:45:02Z",
-     "miniatura": "https://i.ytimg.com/vi/OhKv1VJzarI/mqdefault.jpg",
-     "url": "https://www.youtube.com/watch?v=OhKv1VJzarI",
-     "vistas": 327,
-     "likes": 4,
      "comentarios": 0
     }
    ]
