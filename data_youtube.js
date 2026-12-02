@@ -1,5 +1,5 @@
 window.YOUTUBE_DATA = {
- "generado": "2026-12-01 21:00",
+ "generado": "2026-12-02 09:10",
  "canales": {
   "equilibrio_total": {
    "nombre": "Equilibrio Total MX",
@@ -8,7 +8,7 @@ window.YOUTUBE_DATA = {
    "thumbnail": "https://yt3.ggpht.com/29LSxcHJOorUyrR0Aoz5TW4C_sUrwI6iLarJTG_f2pzFMhl2mrBxlhw91EY-MYKP0n5yi1Ip=s240-c-k-c0x00ffffff-no-rj",
    "seguidores": 8380,
    "vistas_totales": 2004257,
-   "video_count": 103,
+   "video_count": 104,
    "historial_seguidores": [
     {
      "fecha": "2026-08-17",
@@ -539,17 +539,32 @@ window.YOUTUBE_DATA = {
      "fecha": "2026-12-01",
      "seguidores": 8380,
      "vistas_totales": 2004257
+    },
+    {
+     "fecha": "2026-12-02",
+     "seguidores": 8380,
+     "vistas_totales": 2004257
     }
    ],
    "videos": [
+    {
+     "id": "_SkhIlvHYuk",
+     "titulo": "¿Sabías que no todas las molestias se tratan de la misma manera?",
+     "fecha": "2026-12-02T14:00:09Z",
+     "miniatura": "https://i.ytimg.com/vi/_SkhIlvHYuk/mqdefault.jpg",
+     "url": "https://www.youtube.com/watch?v=_SkhIlvHYuk",
+     "vistas": 14,
+     "likes": 2,
+     "comentarios": 1
+    },
     {
      "id": "ux1LT4B6yvs",
      "titulo": "¿Qué es la neuropatía diabética? Pies dormidos y ardor",
      "fecha": "2026-12-02T03:00:04Z",
      "miniatura": "https://i.ytimg.com/vi/ux1LT4B6yvs/mqdefault.jpg",
      "url": "https://www.youtube.com/watch?v=ux1LT4B6yvs",
-     "vistas": 0,
-     "likes": 0,
+     "vistas": 1621,
+     "likes": 50,
      "comentarios": 0
     },
     {
@@ -558,7 +573,7 @@ window.YOUTUBE_DATA = {
      "fecha": "2026-12-01T15:33:32Z",
      "miniatura": "https://i.ytimg.com/vi/iGvMvcnEFpY/mqdefault.jpg",
      "url": "https://www.youtube.com/watch?v=iGvMvcnEFpY",
-     "vistas": 373,
+     "vistas": 397,
      "likes": 3,
      "comentarios": 0
     },
@@ -568,7 +583,7 @@ window.YOUTUBE_DATA = {
      "fecha": "2026-11-30T22:33:18Z",
      "miniatura": "https://i.ytimg.com/vi/ilid13VFZAM/mqdefault.jpg",
      "url": "https://www.youtube.com/watch?v=ilid13VFZAM",
-     "vistas": 34,
+     "vistas": 42,
      "likes": 1,
      "comentarios": 0
     },
@@ -578,7 +593,7 @@ window.YOUTUBE_DATA = {
      "fecha": "2026-11-30T19:06:05Z",
      "miniatura": "https://i.ytimg.com/vi/D9ZkLZCCOcI/mqdefault.jpg",
      "url": "https://www.youtube.com/watch?v=D9ZkLZCCOcI",
-     "vistas": 1078,
+     "vistas": 1080,
      "likes": 11,
      "comentarios": 0
     },
@@ -598,8 +613,8 @@ window.YOUTUBE_DATA = {
      "fecha": "2026-11-25T01:40:46Z",
      "miniatura": "https://i.ytimg.com/vi/tPoZoRFFUdc/mqdefault.jpg",
      "url": "https://www.youtube.com/watch?v=tPoZoRFFUdc",
-     "vistas": 132442,
-     "likes": 1912,
+     "vistas": 134928,
+     "likes": 1920,
      "comentarios": 15
     },
     {
@@ -608,7 +623,7 @@ window.YOUTUBE_DATA = {
      "fecha": "2026-11-24T00:57:18Z",
      "miniatura": "https://i.ytimg.com/vi/F-ceIUqtf8s/mqdefault.jpg",
      "url": "https://www.youtube.com/watch?v=F-ceIUqtf8s",
-     "vistas": 2262,
+     "vistas": 2263,
      "likes": 20,
      "comentarios": 0
     },
@@ -618,7 +633,7 @@ window.YOUTUBE_DATA = {
      "fecha": "2026-11-18T04:00:02Z",
      "miniatura": "https://i.ytimg.com/vi/9CRXUB3XTNY/mqdefault.jpg",
      "url": "https://www.youtube.com/watch?v=9CRXUB3XTNY",
-     "vistas": 1305,
+     "vistas": 1307,
      "likes": 14,
      "comentarios": 0
     },
@@ -638,7 +653,7 @@ window.YOUTUBE_DATA = {
      "fecha": "2026-11-13T23:02:19Z",
      "miniatura": "https://i.ytimg.com/vi/1HLp9gBeyjU/mqdefault.jpg",
      "url": "https://www.youtube.com/watch?v=1HLp9gBeyjU",
-     "vistas": 1444,
+     "vistas": 1454,
      "likes": 58,
      "comentarios": 0
     },
@@ -678,7 +693,7 @@ window.YOUTUBE_DATA = {
      "fecha": "2026-11-01T15:00:12Z",
      "miniatura": "https://i.ytimg.com/vi/clqy_gtFdRw/mqdefault.jpg",
      "url": "https://www.youtube.com/watch?v=clqy_gtFdRw",
-     "vistas": 2193,
+     "vistas": 2195,
      "likes": 27,
      "comentarios": 2
     },
@@ -718,7 +733,7 @@ window.YOUTUBE_DATA = {
      "fecha": "2026-06-10T16:00:09Z",
      "miniatura": "https://i.ytimg.com/vi/koNKV9O2q_M/mqdefault.jpg",
      "url": "https://www.youtube.com/watch?v=koNKV9O2q_M",
-     "vistas": 652,
+     "vistas": 654,
      "likes": 9,
      "comentarios": 0
     },
@@ -728,19 +743,9 @@ window.YOUTUBE_DATA = {
      "fecha": "2026-06-08T23:09:35Z",
      "miniatura": "https://i.ytimg.com/vi/MCcWxjoepeI/mqdefault.jpg",
      "url": "https://www.youtube.com/watch?v=MCcWxjoepeI",
-     "vistas": 1080,
+     "vistas": 1082,
      "likes": 15,
      "comentarios": 13
-    },
-    {
-     "id": "Xufj_Xp8liI",
-     "titulo": "Adiós al dolor con Acupuntura Clínica 💉✨",
-     "fecha": "2026-04-30T21:45:02Z",
-     "miniatura": "https://i.ytimg.com/vi/Xufj_Xp8liI/mqdefault.jpg",
-     "url": "https://www.youtube.com/watch?v=Xufj_Xp8liI",
-     "vistas": 408,
-     "likes": 11,
-     "comentarios": 0
     }
    ]
   }
