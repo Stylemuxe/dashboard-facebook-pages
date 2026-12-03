@@ -1,5 +1,5 @@
 window.ALERTAS_DATA = {
- "generado": "2026-12-03 09:01",
+ "generado": "2026-12-03 10:12",
  "ventanas": {
   "comentarios_dias": 90,
   "mensajes_dias": 90,
@@ -15,7 +15,7 @@ window.ALERTAS_DATA = {
   {
    "clave": "fb_comentarios",
    "nombre": "Comentarios de Facebook",
-   "revisados": 13360,
+   "revisados": 13370,
    "estado": "ok",
    "nota": null
   },
@@ -49,102 +49,6 @@ window.ALERTAS_DATA = {
   }
  ],
  "alertas": [
-  {
-   "id": "fbc_122159350935112657_1473449978306271",
-   "tipo": "comentario",
-   "red": "facebook",
-   "pagina_key": "autonomia",
-   "pagina": "Autonomía con Sentido",
-   "pagina_id": "930200630167541",
-   "fecha": "2026-12-03T05:52:41+0000",
-   "texto": "Pinche plaza gacha, carisimooooo el estacionamiento!!!!! Nooooo gracias",
-   "categoria": "Precio",
-   "nivel": "baja",
-   "origen": "anuncio",
-   "url": "https://www.facebook.com/122144789121112657/posts/122159350935112657?comment_id=1473449978306271",
-   "respondida": false,
-   "oculto": false
-  },
-  {
-   "id": "fbc_1131894112990102_1052887331159731",
-   "tipo": "comentario",
-   "red": "facebook",
-   "pagina_key": "edomex",
-   "pagina": "Equilibrio Total Edomex",
-   "pagina_id": "110427318472531",
-   "fecha": "2026-12-03T04:40:04+0000",
-   "texto": "Cobran mucho no solo son los 690 pesos el tratamiento es carisimo",
-   "categoria": "Precio",
-   "nivel": "baja",
-   "origen": "anuncio",
-   "url": "https://www.facebook.com/reel/1457568173249074/?comment_id=1052887331159731",
-   "respondida": false,
-   "oculto": false
-  },
-  {
-   "id": "fbc_122228801786373437_1165053739221631",
-   "tipo": "comentario",
-   "red": "facebook",
-   "pagina_key": "tepeyac",
-   "pagina": "Equilibrio Total Tepeyac",
-   "pagina_id": "369505499570832",
-   "fecha": "2026-12-03T02:36:23+0000",
-   "texto": "Muy mala atención. \nNo tienen lo que ofrecen",
-   "categoria": "Trato / atención",
-   "nivel": "media",
-   "origen": "anuncio",
-   "url": "https://www.facebook.com/reel/1739137840460702/?comment_id=1165053739221631",
-   "respondida": false,
-   "oculto": false
-  },
-  {
-   "id": "fbc_1020799640766217_1456681009923246",
-   "tipo": "comentario",
-   "red": "facebook",
-   "pagina_key": "edomex",
-   "pagina": "Equilibrio Total Edomex",
-   "pagina_id": "110427318472531",
-   "fecha": "2026-12-03T02:30:46+0000",
-   "texto": "Con unas pastillass k valen 45 pesos o 50 ase 4 años medio y gaste más en terapias y no me hicieron nada y con dos pastillass me compuse",
-   "categoria": "Resultado del tratamiento",
-   "nivel": "media",
-   "origen": "anuncio",
-   "url": "https://www.facebook.com/reel/1420653799890486/?comment_id=1456681009923246",
-   "respondida": false,
-   "oculto": false
-  },
-  {
-   "id": "fbc_1098634959590006_4292486791052152",
-   "tipo": "comentario",
-   "red": "facebook",
-   "pagina_key": "beth",
-   "pagina": "Ser Humano Beth",
-   "pagina_id": "101140822565542",
-   "fecha": "2026-12-03T01:06:05+0000",
-   "texto": "No crean nada,es un robo total ,te cobran desde el inicio para obligarte a ir a todas las que disque  terapias",
-   "categoria": "Fraude o engaño",
-   "nivel": "alta",
-   "origen": "anuncio",
-   "url": "https://www.facebook.com/reel/2025112651532536/?comment_id=4292486791052152",
-   "respondida": false,
-   "oculto": false
-  },
-  {
-   "id": "fbc_1097873019666200_1515302850499484",
-   "tipo": "comentario",
-   "red": "facebook",
-   "pagina_key": "beth",
-   "pagina": "Ser Humano Beth",
-   "pagina_id": "101140822565542",
-   "fecha": "2026-12-03T01:01:11+0000",
-   "texto": "Noooo,no es cierto, solo te roban y es carisimo",
-   "categoria": "Fraude o engaño",
-   "nivel": "alta",
-   "origen": "anuncio",
-   "url": "https://www.facebook.com/reel/1628960832354541/?comment_id=1515302850499484",
-   "respondida": false,
-   "oculto": false
-  },
   {
    "id": "msg_b52e8b6e87b0",
    "tipo": "mensaje",
@@ -1347,24 +1251,24 @@ window.ALERTAS_DATA = {
  "atendidas": {
   "7": {
    "respondidas": 1,
-   "ocultas": 35
+   "ocultas": 40
   },
   "30": {
    "respondidas": 8,
-   "ocultas": 171
+   "ocultas": 175
   },
   "60": {
    "respondidas": 28,
-   "ocultas": 331
+   "ocultas": 334
   },
   "90": {
    "respondidas": 47,
-   "ocultas": 397
+   "ocultas": 402
   }
  },
  "atendidas_30d": {
   "respondidas": 8,
-  "ocultas": 171
+  "ocultas": 175
  },
  "chats_sin_leer": [
   {
@@ -1394,34 +1298,10 @@ window.ALERTAS_DATA = {
   {
    "pagina_key": "equilibrio_total",
    "pagina": "Equilibrio Total",
-   "no_leidos": 2,
-   "no_leidos_24h": 2,
-   "mas_antiguo": "2026-12-02T20:07:06+0000",
+   "no_leidos": 3,
+   "no_leidos_24h": 3,
+   "mas_antiguo": "2026-12-03T15:32:56+0000",
    "url": "https://business.facebook.com/latest/inbox/all?asset_id=103426168998997"
-  },
-  {
-   "pagina_key": "edomex",
-   "pagina": "Equilibrio Total Edomex",
-   "no_leidos": 1,
-   "no_leidos_24h": 1,
-   "mas_antiguo": "2026-12-02T22:17:37+0000",
-   "url": "https://business.facebook.com/latest/inbox/all?asset_id=110427318472531"
-  },
-  {
-   "pagina_key": "pachuca",
-   "pagina": "Equilibrio Total Pachuca",
-   "no_leidos": 1,
-   "no_leidos_24h": 1,
-   "mas_antiguo": "2026-12-03T01:45:40+0000",
-   "url": "https://business.facebook.com/latest/inbox/all?asset_id=340314712498666"
-  },
-  {
-   "pagina_key": "tepeyac",
-   "pagina": "Equilibrio Total Tepeyac",
-   "no_leidos": 1,
-   "no_leidos_24h": 1,
-   "mas_antiguo": "2026-12-03T12:14:47+0000",
-   "url": "https://business.facebook.com/latest/inbox/all?asset_id=369505499570832"
   }
  ]
 };
