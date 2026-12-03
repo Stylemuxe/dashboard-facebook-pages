@@ -1,5 +1,5 @@
 window.ALERTAS_DATA = {
- "generado": "2026-12-03 13:14",
+ "generado": "2026-12-03 14:15",
  "ventanas": {
   "comentarios_dias": 90,
   "mensajes_dias": 90,
@@ -15,14 +15,14 @@ window.ALERTAS_DATA = {
   {
    "clave": "fb_comentarios",
    "nombre": "Comentarios de Facebook",
-   "revisados": 13363,
+   "revisados": 13368,
    "estado": "parcial",
    "nota": "Faltó tiempo para 2 publicaciones con comentarios nuevos: se leen en la siguiente actualización"
   },
   {
    "clave": "ig_comentarios",
    "nombre": "Comentarios de Instagram",
-   "revisados": 278,
+   "revisados": 277,
    "estado": "ok",
    "nota": null
   },
@@ -1251,24 +1251,24 @@ window.ALERTAS_DATA = {
  "atendidas": {
   "7": {
    "respondidas": 1,
-   "ocultas": 40
+   "ocultas": 42
   },
   "30": {
-   "respondidas": 8,
-   "ocultas": 175
+   "respondidas": 7,
+   "ocultas": 176
   },
   "60": {
    "respondidas": 28,
-   "ocultas": 333
+   "ocultas": 335
   },
   "90": {
    "respondidas": 47,
-   "ocultas": 402
+   "ocultas": 404
   }
  },
  "atendidas_30d": {
-  "respondidas": 8,
-  "ocultas": 175
+  "respondidas": 7,
+  "ocultas": 176
  },
  "chats_sin_leer": [
   {
@@ -1291,15 +1291,15 @@ window.ALERTAS_DATA = {
    "pagina_key": "queretaro",
    "pagina": "Equilibrio Total Querétaro",
    "no_leidos": 2,
-   "no_leidos_24h": 2,
+   "no_leidos_24h": 1,
    "mas_antiguo": "2026-12-02T19:15:46+0000",
    "url": "https://business.facebook.com/latest/inbox/all?asset_id=327573150445283"
   },
   {
    "pagina_key": "equilibrio_total",
    "pagina": "Equilibrio Total",
-   "no_leidos": 3,
-   "no_leidos_24h": 3,
+   "no_leidos": 5,
+   "no_leidos_24h": 5,
    "mas_antiguo": "2026-12-03T16:40:22+0000",
    "url": "https://business.facebook.com/latest/inbox/all?asset_id=103426168998997"
   },
