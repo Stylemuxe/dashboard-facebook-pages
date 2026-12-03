@@ -1,5 +1,5 @@
 window.YOUTUBE_DATA = {
- "generado": "2026-12-03 16:13",
+ "generado": "2026-12-03 17:14",
  "canales": {
   "equilibrio_total": {
    "nombre": "Equilibrio Total MX",
@@ -558,8 +558,8 @@ window.YOUTUBE_DATA = {
      "fecha": "2026-12-03T15:00:04Z",
      "miniatura": "https://i.ytimg.com/vi/IfGjCv_EnE8/mqdefault.jpg",
      "url": "https://www.youtube.com/watch?v=IfGjCv_EnE8",
-     "vistas": 1236,
-     "likes": 14,
+     "vistas": 1238,
+     "likes": 13,
      "comentarios": 1
     },
     {
@@ -568,8 +568,8 @@ window.YOUTUBE_DATA = {
      "fecha": "2026-12-02T23:44:20Z",
      "miniatura": "https://i.ytimg.com/vi/rfoqNBEyPQY/mqdefault.jpg",
      "url": "https://www.youtube.com/watch?v=rfoqNBEyPQY",
-     "vistas": 2285,
-     "likes": 54,
+     "vistas": 2316,
+     "likes": 55,
      "comentarios": 0
     },
     {
@@ -588,8 +588,8 @@ window.YOUTUBE_DATA = {
      "fecha": "2026-12-02T03:00:04Z",
      "miniatura": "https://i.ytimg.com/vi/ux1LT4B6yvs/mqdefault.jpg",
      "url": "https://www.youtube.com/watch?v=ux1LT4B6yvs",
-     "vistas": 4386,
-     "likes": 87,
+     "vistas": 4407,
+     "likes": 88,
      "comentarios": 0
     },
     {
@@ -618,7 +618,7 @@ window.YOUTUBE_DATA = {
      "fecha": "2026-11-30T19:06:05Z",
      "miniatura": "https://i.ytimg.com/vi/D9ZkLZCCOcI/mqdefault.jpg",
      "url": "https://www.youtube.com/watch?v=D9ZkLZCCOcI",
-     "vistas": 1091,
+     "vistas": 1092,
      "likes": 11,
      "comentarios": 0
     },
@@ -638,8 +638,8 @@ window.YOUTUBE_DATA = {
      "fecha": "2026-11-25T01:40:46Z",
      "miniatura": "https://i.ytimg.com/vi/tPoZoRFFUdc/mqdefault.jpg",
      "url": "https://www.youtube.com/watch?v=tPoZoRFFUdc",
-     "vistas": 142958,
-     "likes": 1984,
+     "vistas": 143387,
+     "likes": 1988,
      "comentarios": 16
     },
     {
@@ -678,7 +678,7 @@ window.YOUTUBE_DATA = {
      "fecha": "2026-11-13T23:02:19Z",
      "miniatura": "https://i.ytimg.com/vi/1HLp9gBeyjU/mqdefault.jpg",
      "url": "https://www.youtube.com/watch?v=1HLp9gBeyjU",
-     "vistas": 1480,
+     "vistas": 1482,
      "likes": 59,
      "comentarios": 0
     },
