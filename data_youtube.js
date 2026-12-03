@@ -1,5 +1,5 @@
 window.YOUTUBE_DATA = {
- "generado": "2026-12-03 08:53",
+ "generado": "2026-12-03 09:01",
  "canales": {
   "equilibrio_total": {
    "nombre": "Equilibrio Total MX",
@@ -8,7 +8,7 @@ window.YOUTUBE_DATA = {
    "thumbnail": "https://yt3.ggpht.com/29LSxcHJOorUyrR0Aoz5TW4C_sUrwI6iLarJTG_f2pzFMhl2mrBxlhw91EY-MYKP0n5yi1Ip=s240-c-k-c0x00ffffff-no-rj",
    "seguidores": 8400,
    "vistas_totales": 2016454,
-   "video_count": 105,
+   "video_count": 106,
    "historial_seguidores": [
     {
      "fecha": "2026-08-17",
@@ -553,6 +553,16 @@ window.YOUTUBE_DATA = {
    ],
    "videos": [
     {
+     "id": "IfGjCv_EnE8",
+     "titulo": "¿Te identificaste? ¿Cuántas de estas señales cumpliste? 👀",
+     "fecha": "2026-12-03T15:00:04Z",
+     "miniatura": "https://i.ytimg.com/vi/IfGjCv_EnE8/mqdefault.jpg",
+     "url": "https://www.youtube.com/watch?v=IfGjCv_EnE8",
+     "vistas": 0,
+     "likes": 0,
+     "comentarios": 0
+    },
+    {
      "id": "rfoqNBEyPQY",
      "titulo": "¿Te duele el hombro? ¡Cuidado con el manguito rotador! 🎄",
      "fecha": "2026-12-02T23:44:20Z",
@@ -588,7 +598,7 @@ window.YOUTUBE_DATA = {
      "fecha": "2026-12-01T15:33:32Z",
      "miniatura": "https://i.ytimg.com/vi/iGvMvcnEFpY/mqdefault.jpg",
      "url": "https://www.youtube.com/watch?v=iGvMvcnEFpY",
-     "vistas": 547,
+     "vistas": 548,
      "likes": 4,
      "comentarios": 0
     },
@@ -628,7 +638,7 @@ window.YOUTUBE_DATA = {
      "fecha": "2026-11-25T01:40:46Z",
      "miniatura": "https://i.ytimg.com/vi/tPoZoRFFUdc/mqdefault.jpg",
      "url": "https://www.youtube.com/watch?v=tPoZoRFFUdc",
-     "vistas": 141957,
+     "vistas": 141958,
      "likes": 1962,
      "comentarios": 16
     },
@@ -741,16 +751,6 @@ window.YOUTUBE_DATA = {
      "vistas": 1904,
      "likes": 30,
      "comentarios": 1
-    },
-    {
-     "id": "koNKV9O2q_M",
-     "titulo": "Clase de Zumba para Adultos Mayores",
-     "fecha": "2026-06-10T16:00:09Z",
-     "miniatura": "https://i.ytimg.com/vi/koNKV9O2q_M/mqdefault.jpg",
-     "url": "https://www.youtube.com/watch?v=koNKV9O2q_M",
-     "vistas": 660,
-     "likes": 9,
-     "comentarios": 0
     }
    ]
   }
