@@ -1,5 +1,5 @@
 window.ALERTAS_DATA = {
- "generado": "2026-12-02 23:13",
+ "generado": "2026-12-03 09:01",
  "ventanas": {
   "comentarios_dias": 90,
   "mensajes_dias": 90,
@@ -15,7 +15,7 @@ window.ALERTAS_DATA = {
   {
    "clave": "fb_comentarios",
    "nombre": "Comentarios de Facebook",
-   "revisados": 13330,
+   "revisados": 13360,
    "estado": "ok",
    "nota": null
   },
@@ -36,7 +36,7 @@ window.ALERTAS_DATA = {
   {
    "clave": "messenger",
    "nombre": "Mensajes de Messenger",
-   "revisados": 147,
+   "revisados": 149,
    "estado": "ok",
    "nota": null
   },
@@ -49,6 +49,22 @@ window.ALERTAS_DATA = {
   }
  ],
  "alertas": [
+  {
+   "id": "fbc_122159350935112657_1473449978306271",
+   "tipo": "comentario",
+   "red": "facebook",
+   "pagina_key": "autonomia",
+   "pagina": "Autonomía con Sentido",
+   "pagina_id": "930200630167541",
+   "fecha": "2026-12-03T05:52:41+0000",
+   "texto": "Pinche plaza gacha, carisimooooo el estacionamiento!!!!! Nooooo gracias",
+   "categoria": "Precio",
+   "nivel": "baja",
+   "origen": "anuncio",
+   "url": "https://www.facebook.com/122144789121112657/posts/122159350935112657?comment_id=1473449978306271",
+   "respondida": false,
+   "oculto": false
+  },
   {
    "id": "fbc_1131894112990102_1052887331159731",
    "tipo": "comentario",
@@ -1331,11 +1347,11 @@ window.ALERTAS_DATA = {
  "atendidas": {
   "7": {
    "respondidas": 1,
-   "ocultas": 34
+   "ocultas": 35
   },
   "30": {
    "respondidas": 8,
-   "ocultas": 170
+   "ocultas": 171
   },
   "60": {
    "respondidas": 28,
@@ -1343,12 +1359,12 @@ window.ALERTAS_DATA = {
   },
   "90": {
    "respondidas": 47,
-   "ocultas": 395
+   "ocultas": 397
   }
  },
  "atendidas_30d": {
   "respondidas": 8,
-  "ocultas": 170
+  "ocultas": 171
  },
  "chats_sin_leer": [
   {
@@ -1370,8 +1386,8 @@ window.ALERTAS_DATA = {
   {
    "pagina_key": "queretaro",
    "pagina": "Equilibrio Total Querétaro",
-   "no_leidos": 1,
-   "no_leidos_24h": 1,
+   "no_leidos": 2,
+   "no_leidos_24h": 2,
    "mas_antiguo": "2026-12-02T19:15:46+0000",
    "url": "https://business.facebook.com/latest/inbox/all?asset_id=327573150445283"
   },
@@ -1398,6 +1414,14 @@ window.ALERTAS_DATA = {
    "no_leidos_24h": 1,
    "mas_antiguo": "2026-12-03T01:45:40+0000",
    "url": "https://business.facebook.com/latest/inbox/all?asset_id=340314712498666"
+  },
+  {
+   "pagina_key": "tepeyac",
+   "pagina": "Equilibrio Total Tepeyac",
+   "no_leidos": 1,
+   "no_leidos_24h": 1,
+   "mas_antiguo": "2026-12-03T12:14:47+0000",
+   "url": "https://business.facebook.com/latest/inbox/all?asset_id=369505499570832"
   }
  ]
 };
