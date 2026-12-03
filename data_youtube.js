@@ -1,12 +1,12 @@
 window.YOUTUBE_DATA = {
- "generado": "2026-12-03 15:14",
+ "generado": "2026-12-03 16:13",
  "canales": {
   "equilibrio_total": {
    "nombre": "Equilibrio Total MX",
    "handle": "EquilibrioTotalmx",
    "channel_id": "UCn6XCXHFXnr5-UqiH4s9QMA",
    "thumbnail": "https://yt3.ggpht.com/29LSxcHJOorUyrR0Aoz5TW4C_sUrwI6iLarJTG_f2pzFMhl2mrBxlhw91EY-MYKP0n5yi1Ip=s240-c-k-c0x00ffffff-no-rj",
-   "seguidores": 8400,
+   "seguidores": 8410,
    "vistas_totales": 2026259,
    "video_count": 106,
    "historial_seguidores": [
@@ -547,7 +547,7 @@ window.YOUTUBE_DATA = {
     },
     {
      "fecha": "2026-12-03",
-     "seguidores": 8400,
+     "seguidores": 8410,
      "vistas_totales": 2026259
     }
    ],
@@ -568,7 +568,7 @@ window.YOUTUBE_DATA = {
      "fecha": "2026-12-02T23:44:20Z",
      "miniatura": "https://i.ytimg.com/vi/rfoqNBEyPQY/mqdefault.jpg",
      "url": "https://www.youtube.com/watch?v=rfoqNBEyPQY",
-     "vistas": 2264,
+     "vistas": 2285,
      "likes": 54,
      "comentarios": 0
     },
@@ -578,7 +578,7 @@ window.YOUTUBE_DATA = {
      "fecha": "2026-12-02T14:00:09Z",
      "miniatura": "https://i.ytimg.com/vi/_SkhIlvHYuk/mqdefault.jpg",
      "url": "https://www.youtube.com/watch?v=_SkhIlvHYuk",
-     "vistas": 704,
+     "vistas": 722,
      "likes": 10,
      "comentarios": 2
     },
@@ -588,8 +588,8 @@ window.YOUTUBE_DATA = {
      "fecha": "2026-12-02T03:00:04Z",
      "miniatura": "https://i.ytimg.com/vi/ux1LT4B6yvs/mqdefault.jpg",
      "url": "https://www.youtube.com/watch?v=ux1LT4B6yvs",
-     "vistas": 4364,
-     "likes": 85,
+     "vistas": 4386,
+     "likes": 87,
      "comentarios": 0
     },
     {
@@ -598,7 +598,7 @@ window.YOUTUBE_DATA = {
      "fecha": "2026-12-01T15:33:32Z",
      "miniatura": "https://i.ytimg.com/vi/iGvMvcnEFpY/mqdefault.jpg",
      "url": "https://www.youtube.com/watch?v=iGvMvcnEFpY",
-     "vistas": 545,
+     "vistas": 549,
      "likes": 4,
      "comentarios": 0
     },
@@ -638,8 +638,8 @@ window.YOUTUBE_DATA = {
      "fecha": "2026-11-25T01:40:46Z",
      "miniatura": "https://i.ytimg.com/vi/tPoZoRFFUdc/mqdefault.jpg",
      "url": "https://www.youtube.com/watch?v=tPoZoRFFUdc",
-     "vistas": 142537,
-     "likes": 1978,
+     "vistas": 142958,
+     "likes": 1984,
      "comentarios": 16
     },
     {
