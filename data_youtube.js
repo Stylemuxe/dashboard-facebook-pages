@@ -1,14 +1,14 @@
 window.YOUTUBE_DATA = {
- "generado": "2026-12-02 16:13",
+ "generado": "2026-12-02 22:31",
  "canales": {
   "equilibrio_total": {
    "nombre": "Equilibrio Total MX",
    "handle": "EquilibrioTotalmx",
    "channel_id": "UCn6XCXHFXnr5-UqiH4s9QMA",
    "thumbnail": "https://yt3.ggpht.com/29LSxcHJOorUyrR0Aoz5TW4C_sUrwI6iLarJTG_f2pzFMhl2mrBxlhw91EY-MYKP0n5yi1Ip=s240-c-k-c0x00ffffff-no-rj",
-   "seguidores": 8380,
+   "seguidores": 8390,
    "vistas_totales": 2013333,
-   "video_count": 104,
+   "video_count": 105,
    "historial_seguidores": [
     {
      "fecha": "2026-08-17",
@@ -542,19 +542,29 @@ window.YOUTUBE_DATA = {
     },
     {
      "fecha": "2026-12-02",
-     "seguidores": 8380,
+     "seguidores": 8390,
      "vistas_totales": 2013333
     }
    ],
    "videos": [
+    {
+     "id": "rfoqNBEyPQY",
+     "titulo": "¿Te duele el hombro? ¡Cuidado con el manguito rotador! 🎄",
+     "fecha": "2026-12-02T23:44:20Z",
+     "miniatura": "https://i.ytimg.com/vi/rfoqNBEyPQY/mqdefault.jpg",
+     "url": "https://www.youtube.com/watch?v=rfoqNBEyPQY",
+     "vistas": 1072,
+     "likes": 29,
+     "comentarios": 0
+    },
     {
      "id": "_SkhIlvHYuk",
      "titulo": "¿Sabías que no todas las molestias se tratan de la misma manera?",
      "fecha": "2026-12-02T14:00:09Z",
      "miniatura": "https://i.ytimg.com/vi/_SkhIlvHYuk/mqdefault.jpg",
      "url": "https://www.youtube.com/watch?v=_SkhIlvHYuk",
-     "vistas": 83,
-     "likes": 2,
+     "vistas": 455,
+     "likes": 6,
      "comentarios": 2
     },
     {
@@ -563,8 +573,8 @@ window.YOUTUBE_DATA = {
      "fecha": "2026-12-02T03:00:04Z",
      "miniatura": "https://i.ytimg.com/vi/ux1LT4B6yvs/mqdefault.jpg",
      "url": "https://www.youtube.com/watch?v=ux1LT4B6yvs",
-     "vistas": 2623,
-     "likes": 61,
+     "vistas": 3613,
+     "likes": 76,
      "comentarios": 0
     },
     {
@@ -573,8 +583,8 @@ window.YOUTUBE_DATA = {
      "fecha": "2026-12-01T15:33:32Z",
      "miniatura": "https://i.ytimg.com/vi/iGvMvcnEFpY/mqdefault.jpg",
      "url": "https://www.youtube.com/watch?v=iGvMvcnEFpY",
-     "vistas": 412,
-     "likes": 3,
+     "vistas": 496,
+     "likes": 5,
      "comentarios": 0
     },
     {
@@ -583,7 +593,7 @@ window.YOUTUBE_DATA = {
      "fecha": "2026-11-30T22:33:18Z",
      "miniatura": "https://i.ytimg.com/vi/ilid13VFZAM/mqdefault.jpg",
      "url": "https://www.youtube.com/watch?v=ilid13VFZAM",
-     "vistas": 43,
+     "vistas": 47,
      "likes": 1,
      "comentarios": 0
     },
@@ -593,7 +603,7 @@ window.YOUTUBE_DATA = {
      "fecha": "2026-11-30T19:06:05Z",
      "miniatura": "https://i.ytimg.com/vi/D9ZkLZCCOcI/mqdefault.jpg",
      "url": "https://www.youtube.com/watch?v=D9ZkLZCCOcI",
-     "vistas": 1085,
+     "vistas": 1087,
      "likes": 11,
      "comentarios": 0
     },
@@ -613,8 +623,8 @@ window.YOUTUBE_DATA = {
      "fecha": "2026-11-25T01:40:46Z",
      "miniatura": "https://i.ytimg.com/vi/tPoZoRFFUdc/mqdefault.jpg",
      "url": "https://www.youtube.com/watch?v=tPoZoRFFUdc",
-     "vistas": 135591,
-     "likes": 1927,
+     "vistas": 138533,
+     "likes": 1956,
      "comentarios": 16
     },
     {
@@ -623,7 +633,7 @@ window.YOUTUBE_DATA = {
      "fecha": "2026-11-24T00:57:18Z",
      "miniatura": "https://i.ytimg.com/vi/F-ceIUqtf8s/mqdefault.jpg",
      "url": "https://www.youtube.com/watch?v=F-ceIUqtf8s",
-     "vistas": 2263,
+     "vistas": 2268,
      "likes": 20,
      "comentarios": 0
     },
@@ -633,7 +643,7 @@ window.YOUTUBE_DATA = {
      "fecha": "2026-11-18T04:00:02Z",
      "miniatura": "https://i.ytimg.com/vi/9CRXUB3XTNY/mqdefault.jpg",
      "url": "https://www.youtube.com/watch?v=9CRXUB3XTNY",
-     "vistas": 1307,
+     "vistas": 1310,
      "likes": 14,
      "comentarios": 0
     },
@@ -643,7 +653,7 @@ window.YOUTUBE_DATA = {
      "fecha": "2026-11-14T20:23:17Z",
      "miniatura": "https://i.ytimg.com/vi/VGG3L3txVSk/mqdefault.jpg",
      "url": "https://www.youtube.com/watch?v=VGG3L3txVSk",
-     "vistas": 633,
+     "vistas": 635,
      "likes": 2,
      "comentarios": 0
     },
@@ -653,7 +663,7 @@ window.YOUTUBE_DATA = {
      "fecha": "2026-11-13T23:02:19Z",
      "miniatura": "https://i.ytimg.com/vi/1HLp9gBeyjU/mqdefault.jpg",
      "url": "https://www.youtube.com/watch?v=1HLp9gBeyjU",
-     "vistas": 1459,
+     "vistas": 1468,
      "likes": 59,
      "comentarios": 0
     },
@@ -663,7 +673,7 @@ window.YOUTUBE_DATA = {
      "fecha": "2026-11-12T20:10:12Z",
      "miniatura": "https://i.ytimg.com/vi/3K1fuhTHfnY/mqdefault.jpg",
      "url": "https://www.youtube.com/watch?v=3K1fuhTHfnY",
-     "vistas": 251,
+     "vistas": 253,
      "likes": 3,
      "comentarios": 0
     },
@@ -673,7 +683,7 @@ window.YOUTUBE_DATA = {
      "fecha": "2026-11-11T00:43:58Z",
      "miniatura": "https://i.ytimg.com/vi/zQsZR3Kz8BM/mqdefault.jpg",
      "url": "https://www.youtube.com/watch?v=zQsZR3Kz8BM",
-     "vistas": 656,
+     "vistas": 659,
      "likes": 3,
      "comentarios": 0
     },
@@ -693,7 +703,7 @@ window.YOUTUBE_DATA = {
      "fecha": "2026-11-01T15:00:12Z",
      "miniatura": "https://i.ytimg.com/vi/clqy_gtFdRw/mqdefault.jpg",
      "url": "https://www.youtube.com/watch?v=clqy_gtFdRw",
-     "vistas": 2195,
+     "vistas": 2196,
      "likes": 27,
      "comentarios": 2
     },
@@ -703,7 +713,7 @@ window.YOUTUBE_DATA = {
      "fecha": "2026-10-03T19:05:19Z",
      "miniatura": "https://i.ytimg.com/vi/9SHDI0qSN7Y/mqdefault.jpg",
      "url": "https://www.youtube.com/watch?v=9SHDI0qSN7Y",
-     "vistas": 173,
+     "vistas": 175,
      "likes": 3,
      "comentarios": 0
     },
@@ -713,7 +723,7 @@ window.YOUTUBE_DATA = {
      "fecha": "2026-07-24T06:00:06Z",
      "miniatura": "https://i.ytimg.com/vi/Gz1N9w7lcAI/mqdefault.jpg",
      "url": "https://www.youtube.com/watch?v=Gz1N9w7lcAI",
-     "vistas": 378,
+     "vistas": 383,
      "likes": 4,
      "comentarios": 0
     },
@@ -723,7 +733,7 @@ window.YOUTUBE_DATA = {
      "fecha": "2026-07-11T15:51:28Z",
      "miniatura": "https://i.ytimg.com/vi/f6euhUlrGE8/mqdefault.jpg",
      "url": "https://www.youtube.com/watch?v=f6euhUlrGE8",
-     "vistas": 1903,
+     "vistas": 1904,
      "likes": 30,
      "comentarios": 1
     },
@@ -733,19 +743,9 @@ window.YOUTUBE_DATA = {
      "fecha": "2026-06-10T16:00:09Z",
      "miniatura": "https://i.ytimg.com/vi/koNKV9O2q_M/mqdefault.jpg",
      "url": "https://www.youtube.com/watch?v=koNKV9O2q_M",
-     "vistas": 655,
+     "vistas": 659,
      "likes": 9,
      "comentarios": 0
-    },
-    {
-     "id": "MCcWxjoepeI",
-     "titulo": "No necesitas experiencia, solo ganas de moverte…🥰💃✨ No te pierdas nuestra clase completa.",
-     "fecha": "2026-06-08T23:09:35Z",
-     "miniatura": "https://i.ytimg.com/vi/MCcWxjoepeI/mqdefault.jpg",
-     "url": "https://www.youtube.com/watch?v=MCcWxjoepeI",
-     "vistas": 1082,
-     "likes": 15,
-     "comentarios": 13
     }
    ]
   }
