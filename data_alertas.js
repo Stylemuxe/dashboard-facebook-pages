@@ -1,5 +1,5 @@
 window.ALERTAS_DATA = {
- "generado": "2026-12-04 11:16",
+ "generado": "2026-12-04 12:12",
  "ventanas": {
   "comentarios_dias": 90,
   "mensajes_dias": 90,
@@ -15,14 +15,14 @@ window.ALERTAS_DATA = {
   {
    "clave": "fb_comentarios",
    "nombre": "Comentarios de Facebook",
-   "revisados": 13359,
+   "revisados": 13362,
    "estado": "ok",
    "nota": null
   },
   {
    "clave": "ig_comentarios",
    "nombre": "Comentarios de Instagram",
-   "revisados": 286,
+   "revisados": 288,
    "estado": "ok",
    "nota": null
   },
@@ -36,7 +36,7 @@ window.ALERTAS_DATA = {
   {
    "clave": "messenger",
    "nombre": "Mensajes de Messenger",
-   "revisados": 206,
+   "revisados": 856,
    "estado": "ok",
    "nota": null
   },
@@ -49,38 +49,6 @@ window.ALERTAS_DATA = {
   }
  ],
  "alertas": [
-  {
-   "id": "fbc_1108176715361842_2203832913841252",
-   "tipo": "comentario",
-   "red": "facebook",
-   "pagina_key": "edomex",
-   "pagina": "Equilibrio Total Edomex",
-   "pagina_id": "110427318472531",
-   "fecha": "2026-12-04T16:06:57+0000",
-   "texto": "No contestan ni por WhatsApp ni dos números telefónicos más .\nNo pues que buen servicio !!!!!",
-   "categoria": "No contestan / seguimiento",
-   "nivel": "media",
-   "origen": "publicacion",
-   "url": "https://www.facebook.com/reel/1608951297632707/?comment_id=2203832913841252",
-   "respondida": false,
-   "oculto": false
-  },
-  {
-   "id": "fbc_1131894112990102_980992184806271",
-   "tipo": "comentario",
-   "red": "facebook",
-   "pagina_key": "edomex",
-   "pagina": "Equilibrio Total Edomex",
-   "pagina_id": "110427318472531",
-   "fecha": "2026-12-04T04:23:10+0000",
-   "texto": "Yo tome 10 sesiones y no me quitaron  mi dolor no la recomiendo",
-   "categoria": "Trato / atención",
-   "nivel": "media",
-   "origen": "anuncio",
-   "url": "https://www.facebook.com/reel/1457568173249074/?comment_id=980992184806271",
-   "respondida": false,
-   "oculto": false
-  },
   {
    "id": "msg_b52e8b6e87b0",
    "tipo": "mensaje",
@@ -1267,24 +1235,24 @@ window.ALERTAS_DATA = {
  "atendidas": {
   "7": {
    "respondidas": 1,
-   "ocultas": 40
+   "ocultas": 42
   },
   "30": {
    "respondidas": 7,
-   "ocultas": 177
+   "ocultas": 179
   },
   "60": {
    "respondidas": 27,
-   "ocultas": 335
+   "ocultas": 337
   },
   "90": {
    "respondidas": 46,
-   "ocultas": 406
+   "ocultas": 408
   }
  },
  "atendidas_30d": {
   "respondidas": 7,
-  "ocultas": 177
+  "ocultas": 179
  },
  "chats_sin_leer": [
   {
@@ -1304,28 +1272,20 @@ window.ALERTAS_DATA = {
    "url": "https://business.facebook.com/latest/inbox/all?asset_id=180328660730418"
   },
   {
-   "pagina_key": "edomex",
-   "pagina": "Equilibrio Total Edomex",
-   "no_leidos": 4,
-   "no_leidos_24h": 4,
-   "mas_antiguo": "2026-12-03T17:52:25+0000",
-   "url": "https://business.facebook.com/latest/inbox/all?asset_id=110427318472531"
-  },
-  {
-   "pagina_key": "equilibrio_total",
-   "pagina": "Equilibrio Total",
-   "no_leidos": 1,
-   "no_leidos_24h": 1,
-   "mas_antiguo": "2026-12-03T23:11:59+0000",
-   "url": "https://business.facebook.com/latest/inbox/all?asset_id=103426168998997"
-  },
-  {
    "pagina_key": "pachuca",
    "pagina": "Equilibrio Total Pachuca",
    "no_leidos": 1,
    "no_leidos_24h": 1,
    "mas_antiguo": "2026-12-04T04:19:19+0000",
    "url": "https://business.facebook.com/latest/inbox/all?asset_id=340314712498666"
+  },
+  {
+   "pagina_key": "equilibrio_total",
+   "pagina": "Equilibrio Total",
+   "no_leidos": 1,
+   "no_leidos_24h": 1,
+   "mas_antiguo": "2026-12-04T17:30:33+0000",
+   "url": "https://business.facebook.com/latest/inbox/all?asset_id=103426168998997"
   }
  ]
 };
