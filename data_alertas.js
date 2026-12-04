@@ -1,5 +1,5 @@
 window.ALERTAS_DATA = {
- "generado": "2026-12-03 18:13",
+ "generado": "2026-12-03 19:13",
  "ventanas": {
   "comentarios_dias": 90,
   "mensajes_dias": 90,
@@ -15,7 +15,7 @@ window.ALERTAS_DATA = {
   {
    "clave": "fb_comentarios",
    "nombre": "Comentarios de Facebook",
-   "revisados": 13363,
+   "revisados": 13360,
    "estado": "parcial",
    "nota": "Faltó tiempo para 3 publicaciones con comentarios nuevos: se leen en la siguiente actualización"
   },
@@ -1243,7 +1243,7 @@ window.ALERTAS_DATA = {
   },
   "60": {
    "respondidas": 28,
-   "ocultas": 336
+   "ocultas": 334
   },
   "90": {
    "respondidas": 46,
