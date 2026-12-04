@@ -1,5 +1,5 @@
 window.YOUTUBE_DATA = {
- "generado": "2026-12-04 08:33",
+ "generado": "2026-12-04 09:12",
  "canales": {
   "equilibrio_total": {
    "nombre": "Equilibrio Total MX",
@@ -8,7 +8,7 @@ window.YOUTUBE_DATA = {
    "thumbnail": "https://yt3.ggpht.com/29LSxcHJOorUyrR0Aoz5TW4C_sUrwI6iLarJTG_f2pzFMhl2mrBxlhw91EY-MYKP0n5yi1Ip=s240-c-k-c0x00ffffff-no-rj",
    "seguidores": 8410,
    "vistas_totales": 2030714,
-   "video_count": 106,
+   "video_count": 107,
    "historial_seguidores": [
     {
      "fecha": "2026-08-17",
@@ -558,6 +558,16 @@ window.YOUTUBE_DATA = {
    ],
    "videos": [
     {
+     "id": "md2-5PZT9o4",
+     "titulo": "Así de grandes son los avances cuando no te rindes. 💪",
+     "fecha": "2026-12-04T15:00:25Z",
+     "miniatura": "https://i.ytimg.com/vi/md2-5PZT9o4/mqdefault.jpg",
+     "url": "https://www.youtube.com/watch?v=md2-5PZT9o4",
+     "vistas": 180,
+     "likes": 1,
+     "comentarios": 0
+    },
+    {
      "id": "IfGjCv_EnE8",
      "titulo": "¿Te identificaste? ¿Cuántas de estas señales cumpliste? 👀",
      "fecha": "2026-12-03T15:00:04Z",
@@ -746,16 +756,6 @@ window.YOUTUBE_DATA = {
      "vistas": 383,
      "likes": 4,
      "comentarios": 0
-    },
-    {
-     "id": "f6euhUlrGE8",
-     "titulo": "2 Ejercicios Clave para Moverte sin Dolor 💪",
-     "fecha": "2026-07-11T15:51:28Z",
-     "miniatura": "https://i.ytimg.com/vi/f6euhUlrGE8/mqdefault.jpg",
-     "url": "https://www.youtube.com/watch?v=f6euhUlrGE8",
-     "vistas": 1904,
-     "likes": 30,
-     "comentarios": 1
     }
    ]
   }
