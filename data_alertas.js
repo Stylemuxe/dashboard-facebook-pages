@@ -1,5 +1,5 @@
 window.ALERTAS_DATA = {
- "generado": "2026-12-03 17:14",
+ "generado": "2026-12-03 18:13",
  "ventanas": {
   "comentarios_dias": 90,
   "mensajes_dias": 90,
@@ -15,7 +15,7 @@ window.ALERTAS_DATA = {
   {
    "clave": "fb_comentarios",
    "nombre": "Comentarios de Facebook",
-   "revisados": 13365,
+   "revisados": 13363,
    "estado": "parcial",
    "nota": "Faltó tiempo para 3 publicaciones con comentarios nuevos: se leen en la siguiente actualización"
   },
@@ -36,7 +36,7 @@ window.ALERTAS_DATA = {
   {
    "clave": "messenger",
    "nombre": "Mensajes de Messenger",
-   "revisados": 191,
+   "revisados": 193,
    "estado": "ok",
    "nota": null
   },
@@ -110,22 +110,6 @@ window.ALERTAS_DATA = {
    "nivel": "alta",
    "origen": "publicacion",
    "url": "https://www.facebook.com/1115433417534478/posts/1138532875224532?comment_id=947783921598535",
-   "respondida": false,
-   "oculto": false
-  },
-  {
-   "id": "fbc_122217622538369965_2224299765173888",
-   "tipo": "comentario",
-   "red": "facebook",
-   "pagina_key": "queretaro",
-   "pagina": "Equilibrio Total Querétaro",
-   "pagina_id": "327573150445283",
-   "fecha": "2026-11-23T23:14:25+0000",
-   "texto": "Yo les mandé un mje y nunca me contestaron.lo que quieren es es que saquen cita ,y con dinero en mano.",
-   "categoria": "No contestan / seguimiento",
-   "nivel": "media",
-   "origen": "anuncio",
-   "url": "https://www.facebook.com/reel/1053096983856767/?comment_id=2224299765173888",
    "respondida": false,
    "oculto": false
   },
@@ -1255,20 +1239,20 @@ window.ALERTAS_DATA = {
   },
   "30": {
    "respondidas": 7,
-   "ocultas": 175
+   "ocultas": 176
   },
   "60": {
    "respondidas": 28,
-   "ocultas": 335
+   "ocultas": 336
   },
   "90": {
    "respondidas": 46,
-   "ocultas": 404
+   "ocultas": 405
   }
  },
  "atendidas_30d": {
   "respondidas": 7,
-  "ocultas": 175
+  "ocultas": 176
  },
  "chats_sin_leer": [
   {
@@ -1288,20 +1272,20 @@ window.ALERTAS_DATA = {
    "url": "https://business.facebook.com/latest/inbox/all?asset_id=180328660730418"
   },
   {
-   "pagina_key": "queretaro",
-   "pagina": "Equilibrio Total Querétaro",
-   "no_leidos": 2,
-   "no_leidos_24h": 1,
-   "mas_antiguo": "2026-12-02T19:15:46+0000",
-   "url": "https://business.facebook.com/latest/inbox/all?asset_id=327573150445283"
-  },
-  {
    "pagina_key": "edomex",
    "pagina": "Equilibrio Total Edomex",
-   "no_leidos": 2,
-   "no_leidos_24h": 2,
+   "no_leidos": 3,
+   "no_leidos_24h": 3,
    "mas_antiguo": "2026-12-03T17:52:25+0000",
    "url": "https://business.facebook.com/latest/inbox/all?asset_id=110427318472531"
+  },
+  {
+   "pagina_key": "equilibrio_total",
+   "pagina": "Equilibrio Total",
+   "no_leidos": 1,
+   "no_leidos_24h": 1,
+   "mas_antiguo": "2026-12-03T23:11:59+0000",
+   "url": "https://business.facebook.com/latest/inbox/all?asset_id=103426168998997"
   }
  ]
 };
