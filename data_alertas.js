@@ -1,5 +1,5 @@
 window.ALERTAS_DATA = {
- "generado": "2026-12-03 23:13",
+ "generado": "2026-12-04 00:13",
  "ventanas": {
   "comentarios_dias": 90,
   "mensajes_dias": 90,
@@ -15,7 +15,7 @@ window.ALERTAS_DATA = {
   {
    "clave": "fb_comentarios",
    "nombre": "Comentarios de Facebook",
-   "revisados": 13356,
+   "revisados": 13368,
    "estado": "parcial",
    "nota": "Faltó tiempo para 5 publicaciones con comentarios nuevos: se leen en la siguiente actualización"
   },
@@ -1251,24 +1251,24 @@ window.ALERTAS_DATA = {
  "atendidas": {
   "7": {
    "respondidas": 1,
-   "ocultas": 39
+   "ocultas": 40
   },
   "30": {
    "respondidas": 7,
-   "ocultas": 175
+   "ocultas": 176
   },
   "60": {
    "respondidas": 27,
-   "ocultas": 333
+   "ocultas": 334
   },
   "90": {
    "respondidas": 46,
-   "ocultas": 405
+   "ocultas": 406
   }
  },
  "atendidas_30d": {
   "respondidas": 7,
-  "ocultas": 175
+  "ocultas": 176
  },
  "chats_sin_leer": [
   {
@@ -1310,6 +1310,14 @@ window.ALERTAS_DATA = {
    "no_leidos_24h": 1,
    "mas_antiguo": "2026-12-04T04:19:19+0000",
    "url": "https://business.facebook.com/latest/inbox/all?asset_id=340314712498666"
+  },
+  {
+   "pagina_key": "tepeyac",
+   "pagina": "Equilibrio Total Tepeyac",
+   "no_leidos": 1,
+   "no_leidos_24h": 1,
+   "mas_antiguo": "2026-12-04T05:24:25+0000",
+   "url": "https://business.facebook.com/latest/inbox/all?asset_id=369505499570832"
   }
  ]
 };
