@@ -1,5 +1,5 @@
 window.ALERTAS_DATA = {
- "generado": "2026-12-05 13:16",
+ "generado": "2026-12-05 14:13",
  "ventanas": {
   "comentarios_dias": 90,
   "mensajes_dias": 90,
@@ -15,7 +15,7 @@ window.ALERTAS_DATA = {
   {
    "clave": "fb_comentarios",
    "nombre": "Comentarios de Facebook",
-   "revisados": 13425,
+   "revisados": 13426,
    "estado": "ok",
    "nota": null
   },
@@ -49,22 +49,6 @@ window.ALERTAS_DATA = {
   }
  ],
  "alertas": [
-  {
-   "id": "fbc_1158230600356453_1550994126967773",
-   "tipo": "comentario",
-   "red": "facebook",
-   "pagina_key": "edomex",
-   "pagina": "Equilibrio Total Edomex",
-   "pagina_id": "110427318472531",
-   "fecha": "2026-12-05T17:36:50+0000",
-   "texto": "Carisimo por una revisión",
-   "categoria": "Precio",
-   "nivel": "baja",
-   "origen": "anuncio",
-   "url": "https://www.facebook.com/reel/1531384198912120/?comment_id=1550994126967773",
-   "respondida": false,
-   "oculto": false
-  },
   {
    "id": "msg_ad26a718cc9d",
    "tipo": "mensaje",
@@ -1251,24 +1235,24 @@ window.ALERTAS_DATA = {
  "atendidas": {
   "7": {
    "respondidas": 1,
-   "ocultas": 44
+   "ocultas": 45
   },
   "30": {
    "respondidas": 7,
-   "ocultas": 180
+   "ocultas": 181
   },
   "60": {
    "respondidas": 27,
-   "ocultas": 340
+   "ocultas": 341
   },
   "90": {
    "respondidas": 46,
-   "ocultas": 411
+   "ocultas": 412
   }
  },
  "atendidas_30d": {
   "respondidas": 7,
-  "ocultas": 180
+  "ocultas": 181
  },
  "chats_sin_leer": [
   {
@@ -1286,22 +1270,6 @@ window.ALERTAS_DATA = {
    "no_leidos_24h": 1,
    "mas_antiguo": "2026-11-24T22:06:11+0000",
    "url": "https://business.facebook.com/latest/inbox/all?asset_id=180328660730418"
-  },
-  {
-   "pagina_key": "edomex",
-   "pagina": "Equilibrio Total Edomex",
-   "no_leidos": 1,
-   "no_leidos_24h": 1,
-   "mas_antiguo": "2026-12-05T16:33:23+0000",
-   "url": "https://business.facebook.com/latest/inbox/all?asset_id=110427318472531"
-  },
-  {
-   "pagina_key": "equilibrio_total",
-   "pagina": "Equilibrio Total",
-   "no_leidos": 1,
-   "no_leidos_24h": 1,
-   "mas_antiguo": "2026-12-05T17:37:34+0000",
-   "url": "https://business.facebook.com/latest/inbox/all?asset_id=103426168998997"
   }
  ]
 };
