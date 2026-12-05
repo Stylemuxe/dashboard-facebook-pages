@@ -1,5 +1,5 @@
 window.YOUTUBE_DATA = {
- "generado": "2026-12-05 08:36",
+ "generado": "2026-12-05 09:13",
  "canales": {
   "equilibrio_total": {
    "nombre": "Equilibrio Total MX",
@@ -7,7 +7,7 @@ window.YOUTUBE_DATA = {
    "channel_id": "UCn6XCXHFXnr5-UqiH4s9QMA",
    "thumbnail": "https://yt3.ggpht.com/29LSxcHJOorUyrR0Aoz5TW4C_sUrwI6iLarJTG_f2pzFMhl2mrBxlhw91EY-MYKP0n5yi1Ip=s240-c-k-c0x00ffffff-no-rj",
    "seguidores": 8410,
-   "vistas_totales": 2039257,
+   "vistas_totales": 2043363,
    "video_count": 107,
    "historial_seguidores": [
     {
@@ -558,7 +558,7 @@ window.YOUTUBE_DATA = {
     {
      "fecha": "2026-12-05",
      "seguidores": 8410,
-     "vistas_totales": 2039257
+     "vistas_totales": 2043363
     }
    ],
    "videos": [
@@ -588,8 +588,8 @@ window.YOUTUBE_DATA = {
      "fecha": "2026-12-02T23:44:20Z",
      "miniatura": "https://i.ytimg.com/vi/rfoqNBEyPQY/mqdefault.jpg",
      "url": "https://www.youtube.com/watch?v=rfoqNBEyPQY",
-     "vistas": 2758,
-     "likes": 58,
+     "vistas": 2760,
+     "likes": 59,
      "comentarios": 0
     },
     {
@@ -608,7 +608,7 @@ window.YOUTUBE_DATA = {
      "fecha": "2026-12-02T03:00:04Z",
      "miniatura": "https://i.ytimg.com/vi/ux1LT4B6yvs/mqdefault.jpg",
      "url": "https://www.youtube.com/watch?v=ux1LT4B6yvs",
-     "vistas": 5208,
+     "vistas": 5245,
      "likes": 96,
      "comentarios": 0
     },
@@ -658,8 +658,8 @@ window.YOUTUBE_DATA = {
      "fecha": "2026-11-25T01:40:46Z",
      "miniatura": "https://i.ytimg.com/vi/tPoZoRFFUdc/mqdefault.jpg",
      "url": "https://www.youtube.com/watch?v=tPoZoRFFUdc",
-     "vistas": 151635,
-     "likes": 2037,
+     "vistas": 151652,
+     "likes": 2038,
      "comentarios": 16
     },
     {
@@ -738,7 +738,7 @@ window.YOUTUBE_DATA = {
      "fecha": "2026-11-01T15:00:12Z",
      "miniatura": "https://i.ytimg.com/vi/clqy_gtFdRw/mqdefault.jpg",
      "url": "https://www.youtube.com/watch?v=clqy_gtFdRw",
-     "vistas": 2204,
+     "vistas": 2205,
      "likes": 27,
      "comentarios": 2
     },
