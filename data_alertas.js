@@ -1,5 +1,5 @@
 window.ALERTAS_DATA = {
- "generado": "2026-12-05 04:12",
+ "generado": "2026-12-05 05:12",
  "ventanas": {
   "comentarios_dias": 90,
   "mensajes_dias": 90,
@@ -22,7 +22,7 @@ window.ALERTAS_DATA = {
   {
    "clave": "ig_comentarios",
    "nombre": "Comentarios de Instagram",
-   "revisados": 287,
+   "revisados": 286,
    "estado": "ok",
    "nota": null
   },
@@ -36,7 +36,7 @@ window.ALERTAS_DATA = {
   {
    "clave": "messenger",
    "nombre": "Mensajes de Messenger",
-   "revisados": 535,
+   "revisados": 143,
    "estado": "ok",
    "nota": null
   },
