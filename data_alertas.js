@@ -1,5 +1,5 @@
 window.ALERTAS_DATA = {
- "generado": "2026-12-05 06:10",
+ "generado": "2026-12-05 07:12",
  "ventanas": {
   "comentarios_dias": 90,
   "mensajes_dias": 90,
@@ -15,7 +15,7 @@ window.ALERTAS_DATA = {
   {
    "clave": "fb_comentarios",
    "nombre": "Comentarios de Facebook",
-   "revisados": 13382,
+   "revisados": 13379,
    "estado": "ok",
    "nota": null
   },
