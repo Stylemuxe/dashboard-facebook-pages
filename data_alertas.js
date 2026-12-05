@@ -1,5 +1,5 @@
 window.ALERTAS_DATA = {
- "generado": "2026-12-05 12:39",
+ "generado": "2026-12-05 13:16",
  "ventanas": {
   "comentarios_dias": 90,
   "mensajes_dias": 90,
@@ -15,7 +15,7 @@ window.ALERTAS_DATA = {
   {
    "clave": "fb_comentarios",
    "nombre": "Comentarios de Facebook",
-   "revisados": 13398,
+   "revisados": 13425,
    "estado": "ok",
    "nota": null
   },
@@ -36,7 +36,7 @@ window.ALERTAS_DATA = {
   {
    "clave": "messenger",
    "nombre": "Mensajes de Messenger",
-   "revisados": 142,
+   "revisados": 140,
    "estado": "ok",
    "nota": null
   },
@@ -1227,7 +1227,7 @@ window.ALERTAS_DATA = {
    "categoria": "Fraude o engaño",
    "nivel": "alta",
    "origen": "anuncio",
-   "url": "https://www.facebook.com/reel/1165669303064550/?comment_id=2456909988135127",
+   "url": "https://www.facebook.com/reel/1183051557405104/?comment_id=2456909988135127",
    "respondida": false,
    "oculto": false
   },
@@ -1251,24 +1251,24 @@ window.ALERTAS_DATA = {
  "atendidas": {
   "7": {
    "respondidas": 1,
-   "ocultas": 43
+   "ocultas": 44
   },
   "30": {
    "respondidas": 7,
-   "ocultas": 179
+   "ocultas": 180
   },
   "60": {
    "respondidas": 27,
-   "ocultas": 339
+   "ocultas": 340
   },
   "90": {
    "respondidas": 46,
-   "ocultas": 410
+   "ocultas": 411
   }
  },
  "atendidas_30d": {
   "respondidas": 7,
-  "ocultas": 179
+  "ocultas": 180
  },
  "chats_sin_leer": [
   {
