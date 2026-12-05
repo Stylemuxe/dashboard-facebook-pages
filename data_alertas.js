@@ -1,5 +1,5 @@
 window.ALERTAS_DATA = {
- "generado": "2026-12-05 10:14",
+ "generado": "2026-12-05 11:15",
  "ventanas": {
   "comentarios_dias": 90,
   "mensajes_dias": 90,
@@ -15,14 +15,14 @@ window.ALERTAS_DATA = {
   {
    "clave": "fb_comentarios",
    "nombre": "Comentarios de Facebook",
-   "revisados": 13387,
-   "estado": "ok",
-   "nota": null
+   "revisados": 13390,
+   "estado": "parcial",
+   "nota": "Faltó tiempo para 1 publicaciones con comentarios nuevos: se leen en la siguiente actualización"
   },
   {
    "clave": "ig_comentarios",
    "nombre": "Comentarios de Instagram",
-   "revisados": 286,
+   "revisados": 288,
    "estado": "ok",
    "nota": null
   },
@@ -36,7 +36,7 @@ window.ALERTAS_DATA = {
   {
    "clave": "messenger",
    "nombre": "Mensajes de Messenger",
-   "revisados": 141,
+   "revisados": 143,
    "estado": "ok",
    "nota": null
   },
@@ -1255,7 +1255,7 @@ window.ALERTAS_DATA = {
   },
   "30": {
    "respondidas": 7,
-   "ocultas": 180
+   "ocultas": 179
   },
   "60": {
    "respondidas": 27,
@@ -1263,19 +1263,19 @@ window.ALERTAS_DATA = {
   },
   "90": {
    "respondidas": 46,
-   "ocultas": 411
+   "ocultas": 410
   }
  },
  "atendidas_30d": {
   "respondidas": 7,
-  "ocultas": 180
+  "ocultas": 179
  },
  "chats_sin_leer": [
   {
    "pagina_key": "beth",
    "pagina": "Ser Humano Beth",
-   "no_leidos": 3,
-   "no_leidos_24h": 2,
+   "no_leidos": 2,
+   "no_leidos_24h": 1,
    "mas_antiguo": "2026-11-08T07:18:50+0000",
    "url": "https://business.facebook.com/latest/inbox/all?asset_id=101140822565542"
   },
@@ -1290,18 +1290,10 @@ window.ALERTAS_DATA = {
   {
    "pagina_key": "edomex",
    "pagina": "Equilibrio Total Edomex",
-   "no_leidos": 2,
-   "no_leidos_24h": 2,
-   "mas_antiguo": "2026-12-04T21:06:24+0000",
-   "url": "https://business.facebook.com/latest/inbox/all?asset_id=110427318472531"
-  },
-  {
-   "pagina_key": "mexico",
-   "pagina": "Equilibrio Total México",
    "no_leidos": 1,
    "no_leidos_24h": 1,
-   "mas_antiguo": "2026-12-05T15:52:47+0000",
-   "url": "https://business.facebook.com/latest/inbox/all?asset_id=1090445990823612"
+   "mas_antiguo": "2026-12-05T16:33:23+0000",
+   "url": "https://business.facebook.com/latest/inbox/all?asset_id=110427318472531"
   }
  ]
 };
