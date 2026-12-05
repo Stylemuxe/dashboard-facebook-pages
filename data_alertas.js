@@ -1,5 +1,5 @@
 window.ALERTAS_DATA = {
- "generado": "2026-12-05 14:13",
+ "generado": "2026-12-05 15:16",
  "ventanas": {
   "comentarios_dias": 90,
   "mensajes_dias": 90,
@@ -15,7 +15,7 @@ window.ALERTAS_DATA = {
   {
    "clave": "fb_comentarios",
    "nombre": "Comentarios de Facebook",
-   "revisados": 13426,
+   "revisados": 13435,
    "estado": "ok",
    "nota": null
   },
@@ -36,7 +36,7 @@ window.ALERTAS_DATA = {
   {
    "clave": "messenger",
    "nombre": "Mensajes de Messenger",
-   "revisados": 140,
+   "revisados": 138,
    "estado": "ok",
    "nota": null
   },
@@ -49,6 +49,38 @@ window.ALERTAS_DATA = {
   }
  ],
  "alertas": [
+  {
+   "id": "fbc_1162230753230426_1197249732845903",
+   "tipo": "comentario",
+   "red": "facebook",
+   "pagina_key": "beth",
+   "pagina": "Ser Humano Beth",
+   "pagina_id": "101140822565542",
+   "fecha": "2026-12-05T20:32:30+0000",
+   "texto": "Puro chantaje no es verdad te ablan bonito para que caigas y yo yebe Ami esposa yalugar de ayudarla la perjudicaron más puro sacar dinero te ablan de un tratamiento de 10 acciones para sacarte dinero  es mentira",
+   "categoria": "Fraude o engaño",
+   "nivel": "alta",
+   "origen": "anuncio",
+   "url": "https://www.facebook.com/reel/3394960514044752/?comment_id=1197249732845903",
+   "respondida": false,
+   "oculto": false
+  },
+  {
+   "id": "fbc_1161921829927985_1035937762907637",
+   "tipo": "comentario",
+   "red": "facebook",
+   "pagina_key": "beth",
+   "pagina": "Ser Humano Beth",
+   "pagina_id": "101140822565542",
+   "fecha": "2026-12-05T20:26:29+0000",
+   "texto": "Yo le pagué un tratiento de diez secciones Ami esposa yebaba 5 secciones y no hubo mejoría a lugar de ayudarla la perjudicaron más según son expertos nada más puro sacar dinero te ablan bonito pero no vimos ninguna mejoría puro chantaje",
+   "categoria": "Resultado del tratamiento",
+   "nivel": "media",
+   "origen": "anuncio",
+   "url": "https://www.facebook.com/reel/1830810928201356/?comment_id=1035937762907637",
+   "respondida": false,
+   "oculto": false
+  },
   {
    "id": "msg_ad26a718cc9d",
    "tipo": "mensaje",
@@ -1235,7 +1267,7 @@ window.ALERTAS_DATA = {
  "atendidas": {
   "7": {
    "respondidas": 1,
-   "ocultas": 45
+   "ocultas": 44
   },
   "30": {
    "respondidas": 7,
@@ -1243,11 +1275,11 @@ window.ALERTAS_DATA = {
   },
   "60": {
    "respondidas": 27,
-   "ocultas": 341
+   "ocultas": 342
   },
   "90": {
    "respondidas": 46,
-   "ocultas": 412
+   "ocultas": 413
   }
  },
  "atendidas_30d": {
