@@ -1,5 +1,5 @@
 window.ALERTAS_DATA = {
- "generado": "2026-12-05 09:35",
+ "generado": "2026-12-05 10:14",
  "ventanas": {
   "comentarios_dias": 90,
   "mensajes_dias": 90,
@@ -15,14 +15,14 @@ window.ALERTAS_DATA = {
   {
    "clave": "fb_comentarios",
    "nombre": "Comentarios de Facebook",
-   "revisados": 13386,
+   "revisados": 13387,
    "estado": "ok",
    "nota": null
   },
   {
    "clave": "ig_comentarios",
    "nombre": "Comentarios de Instagram",
-   "revisados": 289,
+   "revisados": 286,
    "estado": "ok",
    "nota": null
   },
@@ -36,7 +36,7 @@ window.ALERTAS_DATA = {
   {
    "clave": "messenger",
    "nombre": "Mensajes de Messenger",
-   "revisados": 142,
+   "revisados": 141,
    "estado": "ok",
    "nota": null
   },
@@ -49,22 +49,6 @@ window.ALERTAS_DATA = {
   }
  ],
  "alertas": [
-  {
-   "id": "fbc_1156633903789821_1885375692617650",
-   "tipo": "comentario",
-   "red": "facebook",
-   "pagina_key": "equilibrio_total",
-   "pagina": "Equilibrio Total",
-   "pagina_id": "103426168998997",
-   "fecha": "2026-12-05T02:53:58+0000",
-   "texto": "Según me dieron 10 terapias no sirvió de nada mejor paga un buen neurólogo",
-   "categoria": "Resultado del tratamiento",
-   "nivel": "media",
-   "origen": "anuncio",
-   "url": "https://www.facebook.com/reel/1472239570991509/?comment_id=1885375692617650",
-   "respondida": false,
-   "oculto": false
-  },
   {
    "id": "msg_ad26a718cc9d",
    "tipo": "mensaje",
@@ -1267,24 +1251,24 @@ window.ALERTAS_DATA = {
  "atendidas": {
   "7": {
    "respondidas": 1,
-   "ocultas": 42
+   "ocultas": 43
   },
   "30": {
    "respondidas": 7,
-   "ocultas": 179
+   "ocultas": 180
   },
   "60": {
    "respondidas": 27,
-   "ocultas": 338
+   "ocultas": 339
   },
   "90": {
    "respondidas": 46,
-   "ocultas": 410
+   "ocultas": 411
   }
  },
  "atendidas_30d": {
   "respondidas": 7,
-  "ocultas": 179
+  "ocultas": 180
  },
  "chats_sin_leer": [
   {
@@ -1310,6 +1294,14 @@ window.ALERTAS_DATA = {
    "no_leidos_24h": 2,
    "mas_antiguo": "2026-12-04T21:06:24+0000",
    "url": "https://business.facebook.com/latest/inbox/all?asset_id=110427318472531"
+  },
+  {
+   "pagina_key": "mexico",
+   "pagina": "Equilibrio Total México",
+   "no_leidos": 1,
+   "no_leidos_24h": 1,
+   "mas_antiguo": "2026-12-05T15:52:47+0000",
+   "url": "https://business.facebook.com/latest/inbox/all?asset_id=1090445990823612"
   }
  ]
 };
