@@ -1,5 +1,5 @@
 window.ALERTAS_DATA = {
- "generado": "2026-12-05 02:56",
+ "generado": "2026-12-05 03:19",
  "ventanas": {
   "comentarios_dias": 90,
   "mensajes_dias": 90,
