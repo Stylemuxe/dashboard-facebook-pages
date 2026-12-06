@@ -1,5 +1,5 @@
 window.ALERTAS_DATA = {
- "generado": "2026-12-05 19:12",
+ "generado": "2026-12-06 01:43",
  "ventanas": {
   "comentarios_dias": 90,
   "mensajes_dias": 90,
@@ -15,14 +15,14 @@ window.ALERTAS_DATA = {
   {
    "clave": "fb_comentarios",
    "nombre": "Comentarios de Facebook",
-   "revisados": 13445,
-   "estado": "ok",
-   "nota": null
+   "revisados": 13444,
+   "estado": "parcial",
+   "nota": "Faltó tiempo para 2 publicaciones con comentarios nuevos: se leen en la siguiente actualización"
   },
   {
    "clave": "ig_comentarios",
    "nombre": "Comentarios de Instagram",
-   "revisados": 289,
+   "revisados": 292,
    "estado": "ok",
    "nota": null
   },
@@ -36,7 +36,7 @@ window.ALERTAS_DATA = {
   {
    "clave": "messenger",
    "nombre": "Mensajes de Messenger",
-   "revisados": 138,
+   "revisados": 144,
    "estado": "ok",
    "nota": null
   },
@@ -1246,45 +1246,29 @@ window.ALERTAS_DATA = {
    "url": "https://www.facebook.com/reel/1183051557405104/?comment_id=2456909988135127",
    "respondida": false,
    "oculto": false
-  },
-  {
-   "id": "fbc_122143872819112657_1055744770503525",
-   "tipo": "comentario",
-   "red": "facebook",
-   "pagina_key": "autonomia",
-   "pagina": "Autonomía con Sentido",
-   "pagina_id": "930200630167541",
-   "fecha": "2026-09-07T03:51:35+0000",
-   "texto": "Buenas noches, me podrías demandar la dirección",
-   "categoria": "Legal",
-   "nivel": "alta",
-   "origen": "anuncio",
-   "url": "https://www.facebook.com/122144789121112657/posts/122152770687112657?comment_id=1055744770503525",
-   "respondida": false,
-   "oculto": false
   }
  ],
  "atendidas": {
   "7": {
    "respondidas": 1,
-   "ocultas": 43
+   "ocultas": 41
   },
   "30": {
    "respondidas": 7,
-   "ocultas": 181
+   "ocultas": 182
   },
   "60": {
    "respondidas": 27,
-   "ocultas": 341
+   "ocultas": 342
   },
   "90": {
-   "respondidas": 46,
-   "ocultas": 413
+   "respondidas": 45,
+   "ocultas": 415
   }
  },
  "atendidas_30d": {
   "respondidas": 7,
-  "ocultas": 181
+  "ocultas": 182
  },
  "chats_sin_leer": [
   {
