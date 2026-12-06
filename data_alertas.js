@@ -1,5 +1,5 @@
 window.ALERTAS_DATA = {
- "generado": "2026-12-06 11:28",
+ "generado": "2026-12-06 12:16",
  "ventanas": {
   "comentarios_dias": 90,
   "mensajes_dias": 90,
@@ -15,7 +15,7 @@ window.ALERTAS_DATA = {
   {
    "clave": "fb_comentarios",
    "nombre": "Comentarios de Facebook",
-   "revisados": 13454,
+   "revisados": 13458,
    "estado": "parcial",
    "nota": "Faltó tiempo para 6 publicaciones con comentarios nuevos: se leen en la siguiente actualización"
   },
@@ -36,7 +36,7 @@ window.ALERTAS_DATA = {
   {
    "clave": "messenger",
    "nombre": "Mensajes de Messenger",
-   "revisados": 144,
+   "revisados": 145,
    "estado": "ok",
    "nota": null
   },
@@ -49,6 +49,22 @@ window.ALERTAS_DATA = {
   }
  ],
  "alertas": [
+  {
+   "id": "fbc_1160610320058846_1149580854383661",
+   "tipo": "comentario",
+   "red": "facebook",
+   "pagina_key": "equilibrio_total",
+   "pagina": "Equilibrio Total",
+   "pagina_id": "103426168998997",
+   "fecha": "2026-12-06T15:19:10+0000",
+   "texto": "Ami me dieron un tratamiento 20 terapias, en paquete  pague más de $11,000 pesos y la verdad   no me gustó, por qué çtuvieron varios horrores me pincharon mal cuando me dieron la terapia de acupuntura se me inflamó una vena cerca del ojo que me duró una semana, y cuando me dieron electroterapia se me cayó una aguja con la pinza de corriente la recogió y así me la volvió a colocar sin descontar el ",
+   "categoria": "Trato / atención",
+   "nivel": "media",
+   "origen": "anuncio",
+   "url": "https://www.facebook.com/reel/1662684059218467/?comment_id=1149580854383661",
+   "respondida": false,
+   "oculto": false
+  },
   {
    "id": "fbc_1090197170433495_1837537110885634",
    "tipo": "comentario",
@@ -1338,8 +1354,8 @@ window.ALERTAS_DATA = {
   {
    "pagina_key": "equilibrio_total",
    "pagina": "Equilibrio Total",
-   "no_leidos": 5,
-   "no_leidos_24h": 5,
+   "no_leidos": 6,
+   "no_leidos_24h": 6,
    "mas_antiguo": "2026-12-05T21:22:02+0000",
    "url": "https://business.facebook.com/latest/inbox/all?asset_id=103426168998997"
   },
