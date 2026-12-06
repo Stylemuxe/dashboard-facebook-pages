@@ -1,5 +1,5 @@
 window.ALERTAS_DATA = {
- "generado": "2026-12-06 12:16",
+ "generado": "2026-12-06 13:12",
  "ventanas": {
   "comentarios_dias": 90,
   "mensajes_dias": 90,
@@ -15,14 +15,14 @@ window.ALERTAS_DATA = {
   {
    "clave": "fb_comentarios",
    "nombre": "Comentarios de Facebook",
-   "revisados": 13458,
-   "estado": "parcial",
-   "nota": "Faltó tiempo para 6 publicaciones con comentarios nuevos: se leen en la siguiente actualización"
+   "revisados": 13469,
+   "estado": "ok",
+   "nota": null
   },
   {
    "clave": "ig_comentarios",
    "nombre": "Comentarios de Instagram",
-   "revisados": 296,
+   "revisados": 297,
    "estado": "ok",
    "nota": null
   },
@@ -36,7 +36,7 @@ window.ALERTAS_DATA = {
   {
    "clave": "messenger",
    "nombre": "Mensajes de Messenger",
-   "revisados": 145,
+   "revisados": 143,
    "estado": "ok",
    "nota": null
   },
@@ -49,6 +49,22 @@ window.ALERTAS_DATA = {
   }
  ],
  "alertas": [
+  {
+   "id": "fbc_1161921133261388_3280899945442570",
+   "tipo": "comentario",
+   "red": "facebook",
+   "pagina_key": "beth",
+   "pagina": "Ser Humano Beth",
+   "pagina_id": "101140822565542",
+   "fecha": "2026-12-06T17:38:20+0000",
+   "texto": "No caigan en estafas yo te curo la siatica por tansolo 300 y una sola sesión",
+   "categoria": "Fraude o engaño",
+   "nivel": "alta",
+   "origen": "anuncio",
+   "url": "https://www.facebook.com/reel/1147712978016610/?comment_id=3280899945442570",
+   "respondida": false,
+   "oculto": false
+  },
   {
    "id": "fbc_1160610320058846_1149580854383661",
    "tipo": "comentario",
@@ -1315,24 +1331,24 @@ window.ALERTAS_DATA = {
  "atendidas": {
   "7": {
    "respondidas": 1,
-   "ocultas": 41
+   "ocultas": 42
   },
   "30": {
    "respondidas": 7,
-   "ocultas": 182
+   "ocultas": 183
   },
   "60": {
    "respondidas": 27,
-   "ocultas": 341
+   "ocultas": 342
   },
   "90": {
    "respondidas": 43,
-   "ocultas": 416
+   "ocultas": 417
   }
  },
  "atendidas_30d": {
   "respondidas": 7,
-  "ocultas": 182
+  "ocultas": 183
  },
  "chats_sin_leer": [
   {
