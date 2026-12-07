@@ -1,5 +1,5 @@
 window.ALERTAS_DATA = {
- "generado": "2026-12-07 08:39",
+ "generado": "2026-12-07 09:11",
  "ventanas": {
   "comentarios_dias": 90,
   "mensajes_dias": 90,
@@ -15,7 +15,7 @@ window.ALERTAS_DATA = {
   {
    "clave": "fb_comentarios",
    "nombre": "Comentarios de Facebook",
-   "revisados": 13513,
+   "revisados": 13509,
    "estado": "ok",
    "nota": null
   },
@@ -36,7 +36,7 @@ window.ALERTAS_DATA = {
   {
    "clave": "messenger",
    "nombre": "Mensajes de Messenger",
-   "revisados": 148,
+   "revisados": 146,
    "estado": "ok",
    "nota": null
   },
@@ -98,22 +98,6 @@ window.ALERTAS_DATA = {
    "oculto": false
   },
   {
-   "id": "fbc_1160610320058846_1149580854383661",
-   "tipo": "comentario",
-   "red": "facebook",
-   "pagina_key": "equilibrio_total",
-   "pagina": "Equilibrio Total",
-   "pagina_id": "103426168998997",
-   "fecha": "2026-12-06T15:19:10+0000",
-   "texto": "Ami me dieron un tratamiento 20 terapias, en paquete  pague más de $11,000 pesos y la verdad   no me gustó, por qué çtuvieron varios horrores me pincharon mal cuando me dieron la terapia de acupuntura se me inflamó una vena cerca del ojo que me duró una semana, y cuando me dieron electroterapia se me cayó una aguja con la pinza de corriente la recogió y así me la volvió a colocar sin descontar el ",
-   "categoria": "Trato / atención",
-   "nivel": "media",
-   "origen": "anuncio",
-   "url": "https://www.facebook.com/reel/1662684059218467/?comment_id=1149580854383661",
-   "respondida": false,
-   "oculto": false
-  },
-  {
    "id": "fbc_1158188510360662_1170905245432321",
    "tipo": "comentario",
    "red": "facebook",
@@ -126,22 +110,6 @@ window.ALERTAS_DATA = {
    "nivel": "baja",
    "origen": "anuncio",
    "url": "https://www.facebook.com/reel/1183923804594546/?comment_id=1170905245432321",
-   "respondida": false,
-   "oculto": false
-  },
-  {
-   "id": "fbc_122228801786373437_1867206384424713",
-   "tipo": "comentario",
-   "red": "facebook",
-   "pagina_key": "tepeyac",
-   "pagina": "Equilibrio Total Tepeyac",
-   "pagina_id": "369505499570832",
-   "fecha": "2026-12-06T02:37:41+0000",
-   "texto": "Pésima atención! Son un fraude de lo que te ofrecen sólo te atiende un quiropráctico (muy bien él) pero no hay nada integral no vayan repito no vayan, te pretenden coaccionar para que pagues, la \"atención a clientes de la que cobra \"sus planes\" es asquerosa, Procuraduría Federal del Consumidor",
-   "categoria": "Fraude o engaño",
-   "nivel": "alta",
-   "origen": "anuncio",
-   "url": "https://www.facebook.com/reel/1739137840460702/?comment_id=1867206384424713",
    "respondida": false,
    "oculto": false
   },
@@ -1347,34 +1315,26 @@ window.ALERTAS_DATA = {
  "atendidas": {
   "7": {
    "respondidas": 1,
-   "ocultas": 48
+   "ocultas": 49
   },
   "30": {
    "respondidas": 7,
-   "ocultas": 187
+   "ocultas": 188
   },
   "60": {
    "respondidas": 27,
-   "ocultas": 346
+   "ocultas": 347
   },
   "90": {
    "respondidas": 43,
-   "ocultas": 420
+   "ocultas": 421
   }
  },
  "atendidas_30d": {
   "respondidas": 7,
-  "ocultas": 187
+  "ocultas": 188
  },
  "chats_sin_leer": [
-  {
-   "pagina_key": "reclutamiento",
-   "pagina": "Reclutamiento Equilibrio Total",
-   "no_leidos": 13,
-   "no_leidos_24h": 0,
-   "mas_antiguo": "2026-11-24T22:06:11+0000",
-   "url": "https://business.facebook.com/latest/inbox/all?asset_id=180328660730418"
-  },
   {
    "pagina_key": "beth",
    "pagina": "Ser Humano Beth",
@@ -1403,7 +1363,7 @@ window.ALERTAS_DATA = {
    "pagina_key": "cuautla",
    "pagina": "Equilibrio Total Cuautla",
    "no_leidos": 2,
-   "no_leidos_24h": 1,
+   "no_leidos_24h": 0,
    "mas_antiguo": "2026-12-06T02:14:14+0000",
    "url": "https://business.facebook.com/latest/inbox/all?asset_id=372206735965326"
   },
