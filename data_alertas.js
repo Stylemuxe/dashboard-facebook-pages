@@ -1,5 +1,5 @@
 window.ALERTAS_DATA = {
- "generado": "2026-12-06 18:11",
+ "generado": "2026-12-06 19:13",
  "ventanas": {
   "comentarios_dias": 90,
   "mensajes_dias": 90,
@@ -15,7 +15,7 @@ window.ALERTAS_DATA = {
   {
    "clave": "fb_comentarios",
    "nombre": "Comentarios de Facebook",
-   "revisados": 13491,
+   "revisados": 13496,
    "estado": "ok",
    "nota": null
   },
@@ -36,7 +36,7 @@ window.ALERTAS_DATA = {
   {
    "clave": "messenger",
    "nombre": "Mensajes de Messenger",
-   "revisados": 143,
+   "revisados": 145,
    "estado": "ok",
    "nota": null
   },
@@ -49,6 +49,22 @@ window.ALERTAS_DATA = {
   }
  ],
  "alertas": [
+  {
+   "id": "fbc_1157078347078710_1202264415791285",
+   "tipo": "comentario",
+   "red": "facebook",
+   "pagina_key": "equilibrio_total",
+   "pagina": "Equilibrio Total",
+   "pagina_id": "103426168998997",
+   "fecha": "2026-12-07T00:15:08+0000",
+   "texto": "No gracias, mala experiencia la verdad ya no iré otra vez 🤨🤐",
+   "categoria": "Trato / atención",
+   "nivel": "media",
+   "origen": "anuncio",
+   "url": "https://www.facebook.com/reel/1835111667737791/?comment_id=1202264415791285",
+   "respondida": false,
+   "oculto": false
+  },
   {
    "id": "fbc_1161921133261388_3280899945442570",
    "tipo": "comentario",
@@ -1331,11 +1347,11 @@ window.ALERTAS_DATA = {
  "atendidas": {
   "7": {
    "respondidas": 1,
-   "ocultas": 43
+   "ocultas": 44
   },
   "30": {
    "respondidas": 7,
-   "ocultas": 184
+   "ocultas": 185
   },
   "60": {
    "respondidas": 27,
@@ -1343,12 +1359,12 @@ window.ALERTAS_DATA = {
   },
   "90": {
    "respondidas": 43,
-   "ocultas": 416
+   "ocultas": 417
   }
  },
  "atendidas_30d": {
   "respondidas": 7,
-  "ocultas": 184
+  "ocultas": 185
  },
  "chats_sin_leer": [
   {
@@ -1370,16 +1386,16 @@ window.ALERTAS_DATA = {
   {
    "pagina_key": "equilibrio_total",
    "pagina": "Equilibrio Total",
-   "no_leidos": 7,
-   "no_leidos_24h": 4,
+   "no_leidos": 8,
+   "no_leidos_24h": 5,
    "mas_antiguo": "2026-12-05T21:22:02+0000",
    "url": "https://business.facebook.com/latest/inbox/all?asset_id=103426168998997"
   },
   {
    "pagina_key": "edomex",
    "pagina": "Equilibrio Total Edomex",
-   "no_leidos": 6,
-   "no_leidos_24h": 5,
+   "no_leidos": 7,
+   "no_leidos_24h": 4,
    "mas_antiguo": "2026-12-05T22:55:46+0000",
    "url": "https://business.facebook.com/latest/inbox/all?asset_id=110427318472531"
   },
