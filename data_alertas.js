@@ -1,5 +1,5 @@
 window.ALERTAS_DATA = {
- "generado": "2026-12-06 20:14",
+ "generado": "2026-12-06 21:15",
  "ventanas": {
   "comentarios_dias": 90,
   "mensajes_dias": 90,
@@ -15,7 +15,7 @@ window.ALERTAS_DATA = {
   {
    "clave": "fb_comentarios",
    "nombre": "Comentarios de Facebook",
-   "revisados": 13503,
+   "revisados": 13508,
    "estado": "parcial",
    "nota": "Faltó tiempo para 1 publicaciones con comentarios nuevos: se leen en la siguiente actualización"
   },
@@ -36,7 +36,7 @@ window.ALERTAS_DATA = {
   {
    "clave": "messenger",
    "nombre": "Mensajes de Messenger",
-   "revisados": 143,
+   "revisados": 145,
    "estado": "ok",
    "nota": null
   },
@@ -49,6 +49,22 @@ window.ALERTAS_DATA = {
   }
  ],
  "alertas": [
+  {
+   "id": "fbc_1131894112990102_1137303189066218",
+   "tipo": "comentario",
+   "red": "facebook",
+   "pagina_key": "edomex",
+   "pagina": "Equilibrio Total Edomex",
+   "pagina_id": "110427318472531",
+   "fecha": "2026-12-07T02:31:57+0000",
+   "texto": "Muy caro .. existe un fisioterapeuta muuuy bueno que a mi me ayudo en neza calle barrilito número 20 y la verdad precios muy justo es muy comprensivo con nuestro gastos",
+   "categoria": "Precio",
+   "nivel": "baja",
+   "origen": "anuncio",
+   "url": "https://www.facebook.com/reel/1457568173249074/?comment_id=1137303189066218",
+   "respondida": false,
+   "oculto": false
+  },
   {
    "id": "fbc_1157078347078710_1202264415791285",
    "tipo": "comentario",
@@ -1351,7 +1367,7 @@ window.ALERTAS_DATA = {
   },
   "30": {
    "respondidas": 7,
-   "ocultas": 184
+   "ocultas": 183
   },
   "60": {
    "respondidas": 27,
@@ -1364,7 +1380,7 @@ window.ALERTAS_DATA = {
  },
  "atendidas_30d": {
   "respondidas": 7,
-  "ocultas": 184
+  "ocultas": 183
  },
  "chats_sin_leer": [
   {
@@ -1386,8 +1402,8 @@ window.ALERTAS_DATA = {
   {
    "pagina_key": "equilibrio_total",
    "pagina": "Equilibrio Total",
-   "no_leidos": 9,
-   "no_leidos_24h": 6,
+   "no_leidos": 10,
+   "no_leidos_24h": 7,
    "mas_antiguo": "2026-12-05T21:22:02+0000",
    "url": "https://business.facebook.com/latest/inbox/all?asset_id=103426168998997"
   },
@@ -1403,7 +1419,7 @@ window.ALERTAS_DATA = {
    "pagina_key": "cuautla",
    "pagina": "Equilibrio Total Cuautla",
    "no_leidos": 2,
-   "no_leidos_24h": 2,
+   "no_leidos_24h": 1,
    "mas_antiguo": "2026-12-06T02:14:14+0000",
    "url": "https://business.facebook.com/latest/inbox/all?asset_id=372206735965326"
   },
