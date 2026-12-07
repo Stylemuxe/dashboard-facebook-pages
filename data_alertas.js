@@ -1,5 +1,5 @@
 window.ALERTAS_DATA = {
- "generado": "2026-12-07 08:13",
+ "generado": "2026-12-07 08:39",
  "ventanas": {
   "comentarios_dias": 90,
   "mensajes_dias": 90,
@@ -15,7 +15,7 @@ window.ALERTAS_DATA = {
   {
    "clave": "fb_comentarios",
    "nombre": "Comentarios de Facebook",
-   "revisados": 13516,
+   "revisados": 13513,
    "estado": "ok",
    "nota": null
   },
@@ -36,7 +36,7 @@ window.ALERTAS_DATA = {
   {
    "clave": "messenger",
    "nombre": "Mensajes de Messenger",
-   "revisados": 149,
+   "revisados": 148,
    "estado": "ok",
    "nota": null
   },
@@ -110,22 +110,6 @@ window.ALERTAS_DATA = {
    "nivel": "media",
    "origen": "anuncio",
    "url": "https://www.facebook.com/reel/1662684059218467/?comment_id=1149580854383661",
-   "respondida": false,
-   "oculto": false
-  },
-  {
-   "id": "fbc_1090197170433495_1837537110885634",
-   "tipo": "comentario",
-   "red": "facebook",
-   "pagina_key": "equilibrio_total",
-   "pagina": "Equilibrio Total",
-   "pagina_id": "103426168998997",
-   "fecha": "2026-12-06T14:07:54+0000",
-   "texto": "Tuve una mala experiencia no me ayudó en nada",
-   "categoria": "Trato / atención",
-   "nivel": "media",
-   "origen": "anuncio",
-   "url": "https://www.facebook.com/reel/1442964783834040/?comment_id=1837537110885634",
    "respondida": false,
    "oculto": false
   },
@@ -1363,24 +1347,24 @@ window.ALERTAS_DATA = {
  "atendidas": {
   "7": {
    "respondidas": 1,
-   "ocultas": 47
+   "ocultas": 48
   },
   "30": {
    "respondidas": 7,
-   "ocultas": 186
+   "ocultas": 187
   },
   "60": {
    "respondidas": 27,
-   "ocultas": 345
+   "ocultas": 346
   },
   "90": {
    "respondidas": 43,
-   "ocultas": 419
+   "ocultas": 420
   }
  },
  "atendidas_30d": {
   "respondidas": 7,
-  "ocultas": 186
+  "ocultas": 187
  },
  "chats_sin_leer": [
   {
@@ -1411,7 +1395,7 @@ window.ALERTAS_DATA = {
    "pagina_key": "edomex",
    "pagina": "Equilibrio Total Edomex",
    "no_leidos": 10,
-   "no_leidos_24h": 5,
+   "no_leidos_24h": 4,
    "mas_antiguo": "2026-12-05T22:55:46+0000",
    "url": "https://business.facebook.com/latest/inbox/all?asset_id=110427318472531"
   },
