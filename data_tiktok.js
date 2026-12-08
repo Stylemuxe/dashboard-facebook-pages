@@ -1,5 +1,5 @@
 window.TIKTOK_DATA = {
- "generado": "2026-12-08 08:08",
+ "generado": "2026-12-08 08:33",
  "cuentas": {
   "equilibrio_total": {
    "nombre": "Equilibrio Total MX",
@@ -607,7 +607,7 @@ window.TIKTOK_DATA = {
     {
      "id": "7714500919903243541",
      "titulo": "Tiene 21 años y vivía con un dolor que ni sabía que tenía 🧣 Mándaselo a quien ya se acostumbró al cuello tenso. #dolordecuello #dolordeespalda #fisioterapia #testimonio #equilibriototal ",
-     "miniatura": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/oIIPkrLPECl2AFZALAcEAgBa7gADCeDhEISfRP~tplv-tiktokx-cropcenter-q:300:400:q70.webp?dr=14782&refresh_token=v3_a1eb9f79&x-expires=1796824800&x-signature=XyoUaWhSNyZNlInmsy2deeuxaAE%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=8aecc5ac&idc=my3&s=TIKTOK_FOR_DEVELOPER&sc=cover&biz_tag=tt_video",
+     "miniatura": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/oIIPkrLPECl2AFZALAcEAgBa7gADCeDhEISfRP~tplv-tiktokx-cropcenter-q:300:400:q70.webp?dr=14782&refresh_token=v3_a1eb9f79&x-expires=1796824800&x-signature=XyoUaWhSNyZNlInmsy2deeuxaAE%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=8aecc5ac&idc=my3&biz_tag=tt_video&s=TIKTOK_FOR_DEVELOPER&sc=cover",
      "url": "https://www.tiktok.com/@equilibriototalmx/video/7714500919903243541?utm_campaign=tt4d_open_api&utm_source=sbawqy7vldfmks4hg9",
      "vistas": 450,
      "likes": 13,
@@ -618,7 +618,7 @@ window.TIKTOK_DATA = {
     {
      "id": "7713361562488065301",
      "titulo": "Alejandra, para que no haya una quinta vez 🎸 Equilibrio entre la vida de rockstar y la vida personal. Mándaselo a tu amiga rockera. #alejandraguzman #laguzman #cadera #rockstar #fisioterapia ",
-     "miniatura": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/ogABAYkLhfrIfCvAkAD1kEICcCXRE2FgAh1EWN~tplv-tiktokx-cropcenter-q:300:400:q70.webp?dr=14782&refresh_token=v3_f0279425&x-expires=1796824800&x-signature=ocWc0R6rBHU2RytesG3ps4taMuA%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=8aecc5ac&idc=my3&s=TIKTOK_FOR_DEVELOPER&sc=cover&biz_tag=tt_video",
+     "miniatura": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/ogABAYkLhfrIfCvAkAD1kEICcCXRE2FgAh1EWN~tplv-tiktokx-cropcenter-q:300:400:q70.webp?dr=14782&refresh_token=v3_f0279425&x-expires=1796824800&x-signature=ocWc0R6rBHU2RytesG3ps4taMuA%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=8aecc5ac&idc=my3&biz_tag=tt_video&s=TIKTOK_FOR_DEVELOPER&sc=cover",
      "url": "https://www.tiktok.com/@equilibriototalmx/video/7713361562488065301?utm_campaign=tt4d_open_api&utm_source=sbawqy7vldfmks4hg9",
      "vistas": 1620,
      "likes": 35,
@@ -640,7 +640,7 @@ window.TIKTOK_DATA = {
     {
      "id": "7712636313849072902",
      "titulo": "¿Te duele la espalda y crees que necesitas un ajuste? 👀  La quiropráctica no es solo tronar huesos y tiene límites: con fractura, esguince, contusión, infección o postoperatorio no se debe ajustar.  Mándaselo a quien lo necesita.  #quiropractica #dolordeespalda #equilibriototal",
-     "miniatura": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/oo1AEI4BABirTwAA4yyBviPyRAOAeIMUKGhuOA~tplv-tiktokx-cropcenter-q:300:400:q70.webp?dr=14782&refresh_token=v3_3d2a81aa&x-expires=1796824800&x-signature=X0Yp8liqSPuIXbpE1Pml%2BK95QK0%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=8aecc5ac&idc=my3&biz_tag=tt_video&s=TIKTOK_FOR_DEVELOPER&sc=cover",
+     "miniatura": "https://p19-common-sign.tiktokcdn.com/tos-alisg-p-0037/oo1AEI4BABirTwAA4yyBviPyRAOAeIMUKGhuOA~tplv-tiktokx-cropcenter-q:300:400:q70.webp?dr=14782&refresh_token=v3_0231d079&x-expires=1796824800&x-signature=Qh3HYmCk0Ty5Zu7p8i8U21kI%2ByQ%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=8aecc5ac&idc=my3&biz_tag=tt_video&s=TIKTOK_FOR_DEVELOPER&sc=cover",
      "url": "https://www.tiktok.com/@equilibriototalmx/video/7712636313849072902?utm_campaign=tt4d_open_api&utm_source=sbawqy7vldfmks4hg9",
      "vistas": 1067,
      "likes": 57,
@@ -673,7 +673,7 @@ window.TIKTOK_DATA = {
     {
      "id": "7711530244766813460",
      "titulo": "¿Dolor de rodilla sin razón aparente? 🦵 Cojear o pasar horas sentado pueden ser algunas causas. Si tú o algún familiar hace esto, mándale este video. #dolorderodilla #rodilla #fisioterapiapelvica #equilibriototal",
-     "miniatura": "https://p19-common-sign.tiktokcdn.com/tos-alisg-p-0037/oIx0AEAiOeEpBADrAJAIR4KilfAJL0EcBB3Cg9~tplv-tiktokx-cropcenter-q:300:400:q70.webp?dr=14782&refresh_token=v3_1b953b2c&x-expires=1796824800&x-signature=pNMI3Esq1DWX37zBXdUz5t7GqfM%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=8aecc5ac&idc=my3&biz_tag=tt_video&s=TIKTOK_FOR_DEVELOPER&sc=cover",
+     "miniatura": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/oIx0AEAiOeEpBADrAJAIR4KilfAJL0EcBB3Cg9~tplv-tiktokx-cropcenter-q:300:400:q70.webp?dr=14782&refresh_token=v3_cf6dec2b&x-expires=1796824800&x-signature=ImSumYxwiUELQ1Lp5F48zZ5qXkc%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=8aecc5ac&idc=my3&sc=cover&biz_tag=tt_video&s=TIKTOK_FOR_DEVELOPER",
      "url": "https://www.tiktok.com/@equilibriototalmx/video/7711530244766813460?utm_campaign=tt4d_open_api&utm_source=sbawqy7vldfmks4hg9",
      "vistas": 850,
      "likes": 30,
@@ -695,7 +695,7 @@ window.TIKTOK_DATA = {
     {
      "id": "7710716173679168775",
      "titulo": "¿Normalizaste el dolor de cabeza? 🤕  No esperes a sentirte peor para atenderte.  La acupuntura trabaja con agujas en cuello, brazos o cabeza.  Mándaselo a quien siempre dice que le duele la cabeza.  #dolordecabeza #acupunturachina #equilibriototal",
-     "miniatura": "https://p19-common-sign.tiktokcdn.com/tos-alisg-p-0037/oIJxeIIAwTAFOEe7AAWIrBfTAeD2GJAQKAxs5D~tplv-tiktokx-cropcenter-q:300:400:q70.webp?dr=14782&refresh_token=v3_3ebd813f&x-expires=1796824800&x-signature=drqmLmcKOs2ye4872YC8xfoVpjQ%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=8aecc5ac&idc=my3&biz_tag=tt_video&s=TIKTOK_FOR_DEVELOPER&sc=cover",
+     "miniatura": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/oIJxeIIAwTAFOEe7AAWIrBfTAeD2GJAQKAxs5D~tplv-tiktokx-cropcenter-q:300:400:q70.webp?dr=14782&refresh_token=v3_ca169ea9&x-expires=1796824800&x-signature=EsJyqn%2FaGSViKZ8ZdkIHiuLKmYY%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=8aecc5ac&idc=my3&biz_tag=tt_video&s=TIKTOK_FOR_DEVELOPER&sc=cover",
      "url": "https://www.tiktok.com/@equilibriototalmx/video/7710716173679168775?utm_campaign=tt4d_open_api&utm_source=sbawqy7vldfmks4hg9",
      "vistas": 1425,
      "likes": 27,
@@ -706,7 +706,7 @@ window.TIKTOK_DATA = {
     {
      "id": "7710454502188551444",
      "titulo": "¿Se te vuelve a torcer el mismo tobillo? 🦶 Que ya no duela no significa que ya esté listo. Pregunta por fisioterapia con un especialista. Mándaselo a ese que siempre se tuerce el tobillo. #fisioterapia #esguince #equilibriototal",
-     "miniatura": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/oo2ECAFAeEDCJ6AAmrAgfBE5rBImRIZBcAYQCC~tplv-tiktokx-cropcenter-q:300:400:q70.webp?dr=14782&refresh_token=v3_8cd8ef8e&x-expires=1796824800&x-signature=t1267Wt1nDPqSm3531Amjl60iDo%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=8aecc5ac&idc=my3&biz_tag=tt_video&s=TIKTOK_FOR_DEVELOPER&sc=cover",
+     "miniatura": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/oo2ECAFAeEDCJ6AAmrAgfBE5rBImRIZBcAYQCC~tplv-tiktokx-cropcenter-q:300:400:q70.webp?dr=14782&refresh_token=v3_8cd8ef8e&x-expires=1796824800&x-signature=t1267Wt1nDPqSm3531Amjl60iDo%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=8aecc5ac&idc=my3&sc=cover&biz_tag=tt_video&s=TIKTOK_FOR_DEVELOPER",
      "url": "https://www.tiktok.com/@equilibriototalmx/video/7710454502188551444?utm_campaign=tt4d_open_api&utm_source=sbawqy7vldfmks4hg9",
      "vistas": 611,
      "likes": 23,
@@ -717,7 +717,7 @@ window.TIKTOK_DATA = {
     {
      "id": "7710031085048057096",
      "titulo": "Salió el GTA 6… y Toño ya perdió contra un poste 😂📱 Misión: Equilibrio Total ✅ #GTA6 #GTAVI #GTA6Memes #GrandTheftAuto6 #ViceCity #GTA6Gameplay #DolorDeEspalda #Fisioterapia #EquilibrioTotal #HumorMexicano",
-     "miniatura": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/oQI5XAWJQGAeIgPfArAAWYKTwJLCNEfGx4ePXA~tplv-tiktokx-cropcenter-q:300:400:q70.webp?dr=14782&refresh_token=v3_60d91081&x-expires=1796824800&x-signature=wVOGhW0EfFza2Gw7U9RFVg7Js0s%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=8aecc5ac&idc=my3&biz_tag=tt_video&s=TIKTOK_FOR_DEVELOPER&sc=cover",
+     "miniatura": "https://p19-common-sign.tiktokcdn.com/tos-alisg-p-0037/oQI5XAWJQGAeIgPfArAAWYKTwJLCNEfGx4ePXA~tplv-tiktokx-cropcenter-q:300:400:q70.webp?dr=14782&refresh_token=v3_0229c7aa&x-expires=1796824800&x-signature=9w9oWRjukDD8F5DN%2F8zKFS0mw50%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=8aecc5ac&idc=my3&sc=cover&biz_tag=tt_video&s=TIKTOK_FOR_DEVELOPER",
      "url": "https://www.tiktok.com/@equilibriototalmx/video/7710031085048057096?utm_campaign=tt4d_open_api&utm_source=sbawqy7vldfmks4hg9",
      "vistas": 675,
      "likes": 22,
@@ -728,7 +728,7 @@ window.TIKTOK_DATA = {
     {
      "id": "7709670909157592338",
      "titulo": "¿Primera vez en terapia?  Esto pasa en tu primera valoración 👇  Entrevista, historial médico, examen físico y pruebas de postura.  Mándaselo a quien le da miedo ir por primera vez.  #primeravaloracion #salud #equilibriototal",
-     "miniatura": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/oIIoYrEVMfeP8FBEomHDyAAEogDfAmqAIQAqEj~tplv-tiktokx-cropcenter-q:300:400:q70.webp?dr=14782&refresh_token=v3_c2f36256&x-expires=1796824800&x-signature=h83OoxOj7doBnK88PXOVIZCb%2FHU%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=8aecc5ac&idc=my3&biz_tag=tt_video&s=TIKTOK_FOR_DEVELOPER&sc=cover",
+     "miniatura": "https://p19-common-sign.tiktokcdn.com/tos-alisg-p-0037/oIIoYrEVMfeP8FBEomHDyAAEogDfAmqAIQAqEj~tplv-tiktokx-cropcenter-q:300:400:q70.webp?dr=14782&refresh_token=v3_10e7058e&x-expires=1796824800&x-signature=xvC2FL%2FG5G09YiX9qZHxuXn8%2Fws%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=8aecc5ac&idc=my3&biz_tag=tt_video&s=TIKTOK_FOR_DEVELOPER&sc=cover",
      "url": "https://www.tiktok.com/@equilibriototalmx/video/7709670909157592338?utm_campaign=tt4d_open_api&utm_source=sbawqy7vldfmks4hg9",
      "vistas": 495,
      "likes": 15,
@@ -739,7 +739,7 @@ window.TIKTOK_DATA = {
     {
      "id": "7709286054615928072",
      "titulo": "Hernia discal: no siempre significa cirugía.  Valoración, resonancia y fisioterapia: así se trabaja en Equilibrio Total.  Mándaselo a quien tiene dolor de espalda con hormigueo.  #herniadiscal #fisioterapia #dolordeespalda #equilibriototal",
-     "miniatura": "https://p19-common-sign.tiktokcdn.com/tos-alisg-p-0037/oYSAGDfEtAfsVOK4nIELrZAoAVE6FOEADeDO48~tplv-tiktokx-cropcenter-q:300:400:q70.webp?dr=14782&refresh_token=v3_6fc1d93d&x-expires=1796824800&x-signature=IiGmTXoCnoorpf%2BCss8ELSja93E%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=8aecc5ac&idc=my3&biz_tag=tt_video&s=TIKTOK_FOR_DEVELOPER&sc=cover",
+     "miniatura": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/oYSAGDfEtAfsVOK4nIELrZAoAVE6FOEADeDO48~tplv-tiktokx-cropcenter-q:300:400:q70.webp?dr=14782&refresh_token=v3_e834b00c&x-expires=1796824800&x-signature=dwcMyXumLf95NG1PvC4ZLme%2F1qU%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=8aecc5ac&idc=my3&biz_tag=tt_video&s=TIKTOK_FOR_DEVELOPER&sc=cover",
      "url": "https://www.tiktok.com/@equilibriototalmx/video/7709286054615928072?utm_campaign=tt4d_open_api&utm_source=sbawqy7vldfmks4hg9",
      "vistas": 1704,
      "likes": 33,
@@ -750,7 +750,7 @@ window.TIKTOK_DATA = {
     {
      "id": "7708124084118293778",
      "titulo": "¿Dolor de hombro que \"ya se va a pasar\"?  Él cargaba +50 kg en su trabajo y terminó con lesión de manguito rotador.  Mándaselo a quien levanta cosas pesadas.  #manguitorotador #dolordehombro #lesiondehombro #equilibriototal",
-     "miniatura": "https://p19-common-sign.tiktokcdn.com/tos-alisg-p-0037/oUexrVAW8HfQEgWgDAQAxlP8JMRAdWIMAqoEeY~tplv-tiktokx-cropcenter-q:300:400:q70.webp?dr=14782&refresh_token=v3_e8182672&x-expires=1796824800&x-signature=vYrZUMerDBdD6asFj9dj7Prkch8%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=8aecc5ac&idc=my3&s=TIKTOK_FOR_DEVELOPER&sc=cover&biz_tag=tt_video",
+     "miniatura": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/oUexrVAW8HfQEgWgDAQAxlP8JMRAdWIMAqoEeY~tplv-tiktokx-cropcenter-q:300:400:q70.webp?dr=14782&refresh_token=v3_881560a7&x-expires=1796824800&x-signature=sjtIfDqLUYCEtaQB7ct2asNboFc%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=8aecc5ac&idc=my3&biz_tag=tt_video&s=TIKTOK_FOR_DEVELOPER&sc=cover",
      "url": "https://www.tiktok.com/@equilibriototalmx/video/7708124084118293778?utm_campaign=tt4d_open_api&utm_source=sbawqy7vldfmks4hg9",
      "vistas": 12512,
      "likes": 96,
@@ -772,7 +772,7 @@ window.TIKTOK_DATA = {
     {
      "id": "7707794194416291090",
      "titulo": "La pastilla apaga la alarma, no el fuego 🔥 Cuando algo duele, lo más fácil es tomar una pastilla. Pero si el dolor te hace dejar de moverte, los músculos también se van: en un estudio, 10 días en cama bastaron para que adultos mayores sanos perdieran casi 1 kg de masa muscular de las piernas. Los antiinflamatorios de todos los días también tienen riesgos: la FDA advierte de sangrado de estómago, infarto y daño al riñón. Y para el dolor de espalda que dura más de 3 meses, la OMS recomienda ejercicio y terapias, no solo medicamentos. No te automediques. Si te duele seguido, acude con un especialista. Mándaselo a quien siempre se toma una pastilla para todo 💊 Todos merecen vivir sin dolor. #DolorDeEspalda #DolorCrónico #EquilibrioTotal",
-     "miniatura": "https://p19-common-sign.tiktokcdn.com/tos-alisg-p-0037/oAlCsEODg5ACAYXFfAqVBAAeEa3Eg9I25FWDyc~tplv-tiktokx-cropcenter-q:300:400:q70.webp?dr=14782&refresh_token=v3_2ae30ab7&x-expires=1796824800&x-signature=amHEUz078Xn1xcq1FLMvg19pIi8%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=8aecc5ac&idc=my3&biz_tag=tt_video&s=TIKTOK_FOR_DEVELOPER&sc=cover",
+     "miniatura": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/oAlCsEODg5ACAYXFfAqVBAAeEa3Eg9I25FWDyc~tplv-tiktokx-cropcenter-q:300:400:q70.webp?dr=14782&refresh_token=v3_e2874767&x-expires=1796824800&x-signature=hadjdqD990bZXZl937uhD%2BiJ6c0%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=8aecc5ac&idc=my3&sc=cover&biz_tag=tt_video&s=TIKTOK_FOR_DEVELOPER",
      "url": "https://www.tiktok.com/@equilibriototalmx/video/7707794194416291090?utm_campaign=tt4d_open_api&utm_source=sbawqy7vldfmks4hg9",
      "vistas": 800,
      "likes": 23,
@@ -785,7 +785,7 @@ window.TIKTOK_DATA = {
      "titulo": "⚡ ¿Sientes hormigueo, ardor o dolor en las piernas? ¡No lo ignores! 👀 Podría estar relacionado con una neuropatía. 💙 Descubre qué debes saber sobre la acupuntura y sus cuidados. ¿Has sentido alguno de estos síntomas? 👇 #Neuropatía #Acupuntura #EquilibrioTotal #Salud",
      "miniatura": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/o8zHWAA3qDB64Dd2C7iig6B1CeAVGsAIEIf6cw~tplv-tiktokx-cropcenter-q:300:400:q70.webp?dr=14782&refresh_token=v3_b8c1f1c7&x-expires=1796824800&x-signature=lABY%2BpaJiySMNrkIUeZ%2BG4J4UtY%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=8aecc5ac&idc=my3&biz_tag=tt_video&s=TIKTOK_FOR_DEVELOPER&sc=cover",
      "url": "https://www.tiktok.com/@equilibriototalmx/video/7707380204083137812?utm_campaign=tt4d_open_api&utm_source=sbawqy7vldfmks4hg9",
-     "vistas": 2477,
+     "vistas": 2479,
      "likes": 67,
      "comentarios": 5,
      "shares": 10,
@@ -1021,9 +1021,9 @@ window.TIKTOK_DATA = {
     {
      "id": "7716618691005205767",
      "titulo": "Cierra el año viajando 🚌  Miércoles 16 de diciembre: Castillo de las Esferas y centro de Chignahuapan.  Mándanos un mensaje, son cupos limitados. #autonomiaconsentido #personasmayores #chignahuapan #viaje #navidad #ciudaddemexico",
-     "miniatura": "https://p19-common-sign.tiktokcdn.com/tos-alisg-p-0037/ootKALGAAQWALAf9w4eEr0vK2Z053dEjAID8eI~tplv-tiktokx-cropcenter-q:300:400:q70.webp?dr=14782&refresh_token=v3_9c976857&x-expires=1796824800&x-signature=q2Yub%2FiKY0YsFEu7dTbqmlyffe8%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=8aecc5ac&idc=my3&biz_tag=tt_video&s=TIKTOK_FOR_DEVELOPER&sc=cover",
+     "miniatura": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/ootKALGAAQWALAf9w4eEr0vK2Z053dEjAID8eI~tplv-tiktokx-cropcenter-q:300:400:q70.webp?dr=14782&refresh_token=v3_6593f2c1&x-expires=1796824800&x-signature=h0YyOaNkTa76hS4%2BWahJ724hP%2Bw%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=8aecc5ac&idc=my3&biz_tag=tt_video&s=TIKTOK_FOR_DEVELOPER&sc=cover",
      "url": "https://www.tiktok.com/@autonomiaconsentido/video/7716618691005205767?utm_campaign=tt4d_open_api&utm_source=sbawqy7vldfmks4hg9",
-     "vistas": 332,
+     "vistas": 333,
      "likes": 9,
      "comentarios": 0,
      "shares": 0,
@@ -1032,7 +1032,7 @@ window.TIKTOK_DATA = {
     {
      "id": "7716223619063352577",
      "titulo": "No te quedes con las ganas de cerrar el año viajando 🚌✨ Este miércoles 16 de diciembre nos vamos de viaje de despedida de año: 🎄 Visita al Castillo de las Esferas 🏘️ Recorrido por el centro de Chignahuapan 🍳 Desayuno y comida Un día de diversión, alegría y momentos inolvidables con el club. 📲 Mándanos un mensaje para apartar tu lugar. Son cupos limitados. #autonomiaconsentido #personasmayores #chignahuapan #zacatlan #puebla  ",
-     "miniatura": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/ooYIABmZVxUj4IRacAInsAiiWvAEEAgzxiAKB~tplv-tiktokx-cropcenter-q:300:400:q70.webp?dr=14782&refresh_token=v3_b5322668&x-expires=1796824800&x-signature=0avwwMBOGPL17sdLjvhgGQvp66g%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=8aecc5ac&idc=my3&sc=cover&biz_tag=tt_video&s=TIKTOK_FOR_DEVELOPER",
+     "miniatura": "https://p19-common-sign.tiktokcdn.com/tos-alisg-p-0037/ooYIABmZVxUj4IRacAInsAiiWvAEEAgzxiAKB~tplv-tiktokx-cropcenter-q:300:400:q70.webp?dr=14782&refresh_token=v3_597646bf&x-expires=1796824800&x-signature=IR9s9V%2F19ZLXodYoxdyWoLYFP%2FM%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=8aecc5ac&idc=my3&biz_tag=tt_video&s=TIKTOK_FOR_DEVELOPER&sc=cover",
      "url": "https://www.tiktok.com/@autonomiaconsentido/video/7716223619063352577?utm_campaign=tt4d_open_api&utm_source=sbawqy7vldfmks4hg9",
      "vistas": 492,
      "likes": 9,
@@ -1043,7 +1043,7 @@ window.TIKTOK_DATA = {
     {
      "id": "7715993421944458516",
      "titulo": "\"¡Atención, Balbuena! Nuevas clases de danzón, salsa y cumbia  💃  Comenta baile y te enviamos DM #clasesdebaile #balbuena #danzon #salsa #cumbia \"",
-     "miniatura": "https://p19-common-sign.tiktokcdn.com/tos-alisg-p-0037/owwVHFDoIFAcQfCFKAEcAbEAB2LTfRpprrlAgR~tplv-tiktokx-cropcenter-q:300:400:q70.webp?dr=14782&refresh_token=v3_a5eb9d19&x-expires=1796824800&x-signature=xmIsG39nxw6Vz1EFbRSjvRj8LFI%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=8aecc5ac&idc=my3&sc=cover&biz_tag=tt_video&s=TIKTOK_FOR_DEVELOPER",
+     "miniatura": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/owwVHFDoIFAcQfCFKAEcAbEAB2LTfRpprrlAgR~tplv-tiktokx-cropcenter-q:300:400:q70.webp?dr=14782&refresh_token=v3_24ffd5bb&x-expires=1796824800&x-signature=TJyml4P1vEG2YQ%2BxkBaU%2F81DxYk%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=8aecc5ac&idc=my3&biz_tag=tt_video&s=TIKTOK_FOR_DEVELOPER&sc=cover",
      "url": "https://www.tiktok.com/@autonomiaconsentido/video/7715993421944458516?utm_campaign=tt4d_open_api&utm_source=sbawqy7vldfmks4hg9",
      "vistas": 405,
      "likes": 10,
@@ -1076,7 +1076,7 @@ window.TIKTOK_DATA = {
     {
      "id": "7714479523915648274",
      "titulo": "Sin pareja también se baila 💃  Salsa en solitario para las posadas.  Clases nuevas en Balbuena desde $90  Mandanos Whats: 55 1419 7083 #salsa #bailarsolo #posadas #balbuena #personasmayores #autonomiaconsentido",
-     "miniatura": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/oIAYAzAq2Pw5VEj6AWIlaPiAB9A9xV4liPvAV~tplv-tiktokx-cropcenter-q:300:400:q70.webp?dr=14782&refresh_token=v3_0d570fa4&x-expires=1796824800&x-signature=jr3EP0TdcYRxWTaS4%2FJerVMrYL0%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=8aecc5ac&idc=my3&biz_tag=tt_video&s=TIKTOK_FOR_DEVELOPER&sc=cover",
+     "miniatura": "https://p19-common-sign.tiktokcdn.com/tos-alisg-p-0037/oIAYAzAq2Pw5VEj6AWIlaPiAB9A9xV4liPvAV~tplv-tiktokx-cropcenter-q:300:400:q70.webp?dr=14782&refresh_token=v3_3141d55d&x-expires=1796824800&x-signature=8TLwOFBUO5rGTwHBaDmYHhTqvxs%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=8aecc5ac&idc=my3&biz_tag=tt_video&s=TIKTOK_FOR_DEVELOPER&sc=cover",
      "url": "https://www.tiktok.com/@autonomiaconsentido/video/7714479523915648274?utm_campaign=tt4d_open_api&utm_source=sbawqy7vldfmks4hg9",
      "vistas": 476,
      "likes": 15,
@@ -1087,7 +1087,7 @@ window.TIKTOK_DATA = {
     {
      "id": "7714104998057086215",
      "titulo": "¿Cuál se quedó boca abajo? 🃏  ¿Hasta qué ronda llegas? Mándaselo a tu mamá o papá. #autonomiaconsentido #personasmayores #memoria #juegosmentales",
-     "miniatura": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/oggER7Z0ABAhAKcOLLiAwCIiKA2dADLfBAB1Aw~tplv-tiktokx-cropcenter-q:300:400:q70.webp?dr=14782&refresh_token=v3_3fa1fe5e&x-expires=1796824800&x-signature=kVNXfxwq2jn%2Ft5lP13LrS5wmSF4%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=8aecc5ac&idc=my3&biz_tag=tt_video&s=TIKTOK_FOR_DEVELOPER&sc=cover",
+     "miniatura": "https://p19-common-sign.tiktokcdn.com/tos-alisg-p-0037/oggER7Z0ABAhAKcOLLiAwCIiKA2dADLfBAB1Aw~tplv-tiktokx-cropcenter-q:300:400:q70.webp?dr=14782&refresh_token=v3_fccce5e2&x-expires=1796824800&x-signature=51xKgQmiR1N4ua2mMzNnRcnF82I%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=8aecc5ac&idc=my3&s=TIKTOK_FOR_DEVELOPER&sc=cover&biz_tag=tt_video",
      "url": "https://www.tiktok.com/@autonomiaconsentido/video/7714104998057086215?utm_campaign=tt4d_open_api&utm_source=sbawqy7vldfmks4hg9",
      "vistas": 502,
      "likes": 24,
@@ -1098,7 +1098,7 @@ window.TIKTOK_DATA = {
     {
      "id": "7713765674702671105",
      "titulo": "Con este frío, ella llegó desde las 9 de la mañana y no paró de bailar 🥶💃 Así fue la inauguración de las clases de baile de Autonomía con Sentido en Plaza Ecatepec: con chamarra, con gorrito y con muchas ganas. Mándaselo a tu mamá o papá, a ver si se anima a venir. #autonomiaconsentido #personasmayores #baile #bailesentado #ecatepec  ",
-     "miniatura": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/okGebPenAEhzsLARf8wJAfQSINQGnIPAG7AA58~tplv-tiktokx-cropcenter-q:300:400:q70.webp?dr=14782&refresh_token=v3_a4eae13e&x-expires=1796824800&x-signature=w2l7VkHNRvg3eCA1Sl2zgemd0F4%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=8aecc5ac&idc=my3&biz_tag=tt_video&s=TIKTOK_FOR_DEVELOPER&sc=cover",
+     "miniatura": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/okGebPenAEhzsLARf8wJAfQSINQGnIPAG7AA58~tplv-tiktokx-cropcenter-q:300:400:q70.webp?dr=14782&refresh_token=v3_a4eae13e&x-expires=1796824800&x-signature=w2l7VkHNRvg3eCA1Sl2zgemd0F4%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=8aecc5ac&idc=my3&sc=cover&biz_tag=tt_video&s=TIKTOK_FOR_DEVELOPER",
      "url": "https://www.tiktok.com/@autonomiaconsentido/video/7713765674702671105?utm_campaign=tt4d_open_api&utm_source=sbawqy7vldfmks4hg9",
      "vistas": 717,
      "likes": 21,
@@ -1120,7 +1120,7 @@ window.TIKTOK_DATA = {
     {
      "id": "7712996614108876052",
      "titulo": "Esta clínica no es nada sin... ellos 💙 Etiqueta a quien te atiende siempre con una sonrisa 👇 #NuestraGente #EquipoQueSuma #DetrásDeLaClínica",
-     "miniatura": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/oIrCA9UEIAhMCeEEEVAKSBA2ARFZUUf1ngUDGE~tplv-tiktokx-cropcenter-q:300:400:q70.webp?dr=14782&refresh_token=v3_a7759c17&x-expires=1796824800&x-signature=x2l6%2Fw6z66LbViTREUgYWi9iTdE%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=8aecc5ac&idc=my3&biz_tag=tt_video&s=TIKTOK_FOR_DEVELOPER&sc=cover",
+     "miniatura": "https://p19-common-sign.tiktokcdn.com/tos-alisg-p-0037/oIrCA9UEIAhMCeEEEVAKSBA2ARFZUUf1ngUDGE~tplv-tiktokx-cropcenter-q:300:400:q70.webp?dr=14782&refresh_token=v3_81668b83&x-expires=1796824800&x-signature=0%2B%2FlGp882UjBq8DTUtmMDcmVUa0%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=8aecc5ac&idc=my3&biz_tag=tt_video&s=TIKTOK_FOR_DEVELOPER&sc=cover",
      "url": "https://www.tiktok.com/@autonomiaconsentido/video/7712996614108876052?utm_campaign=tt4d_open_api&utm_source=sbawqy7vldfmks4hg9",
      "vistas": 490,
      "likes": 14,
@@ -1131,7 +1131,7 @@ window.TIKTOK_DATA = {
     {
      "id": "7712673100046929173",
      "titulo": "Cumplimos un año y lo celebramos como más nos gusta: bailando💃🏽. Gracias por compartir con nosotros sus ganas de seguir soñando y viviendo con autonomía .🫶🏼",
-     "miniatura": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/o8ivcAICEAAf1IAIA1Awli8UOBiWG6hBHxZth5~tplv-tiktokx-cropcenter-q:300:400:q70.webp?dr=14782&refresh_token=v3_6ac429cd&x-expires=1796824800&x-signature=ohf70f55j4jWWEP5Dvvcgcju%2B40%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=8aecc5ac&idc=my3&sc=cover&biz_tag=tt_video&s=TIKTOK_FOR_DEVELOPER",
+     "miniatura": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/o8ivcAICEAAf1IAIA1Awli8UOBiWG6hBHxZth5~tplv-tiktokx-cropcenter-q:300:400:q70.webp?dr=14782&refresh_token=v3_6ac429cd&x-expires=1796824800&x-signature=ohf70f55j4jWWEP5Dvvcgcju%2B40%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=8aecc5ac&idc=my3&biz_tag=tt_video&s=TIKTOK_FOR_DEVELOPER&sc=cover",
      "url": "https://www.tiktok.com/@autonomiaconsentido/video/7712673100046929173?utm_campaign=tt4d_open_api&utm_source=sbawqy7vldfmks4hg9",
      "vistas": 614,
      "likes": 31,
@@ -1142,7 +1142,7 @@ window.TIKTOK_DATA = {
     {
      "id": "7711534734060326164",
      "titulo": "¿Bailar ayuda a tu memoria? De casi todo el ejercicio físico, fue el que mejor salió. Mándaselo a la persona con la que bailarías. #personasmayores #baile #memoria #gerontologia ",
-     "miniatura": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/oYA9EWhUgBpADAAwMDAEPiEAiBwiaI4AnYTAB~tplv-tiktokx-cropcenter-q:300:400:q70.webp?dr=14782&refresh_token=v3_5910267b&x-expires=1796824800&x-signature=DOwlVW8fWPnsnY9O%2FLzds0Va%2FfA%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=8aecc5ac&idc=my3&biz_tag=tt_video&s=TIKTOK_FOR_DEVELOPER&sc=cover",
+     "miniatura": "https://p19-common-sign.tiktokcdn.com/tos-alisg-p-0037/oYA9EWhUgBpADAAwMDAEPiEAiBwiaI4AnYTAB~tplv-tiktokx-cropcenter-q:300:400:q70.webp?dr=14782&refresh_token=v3_1add8895&x-expires=1796824800&x-signature=ctwy5KivSgtSF8vVU25mLghtDCg%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=8aecc5ac&idc=my3&biz_tag=tt_video&s=TIKTOK_FOR_DEVELOPER&sc=cover",
      "url": "https://www.tiktok.com/@autonomiaconsentido/video/7711534734060326164?utm_campaign=tt4d_open_api&utm_source=sbawqy7vldfmks4hg9",
      "vistas": 562,
      "likes": 45,
@@ -1197,7 +1197,7 @@ window.TIKTOK_DATA = {
     {
      "id": "7709671144542063924",
      "titulo": "💃 ¡Una hora completa de baile adaptado para personas mayores, por solo $50! 🎶 La clase de Luis en Coacalco estuvo llena: llegó muchísima gente y entre pasos y música se juntaron, platicaron y hasta hicieron amigos. 💙 Cualquier persona puede ir. Te inscribes el mismo día, tomas la clase y bailas con nosotros. Si te gusta bailar, o quieres probar algo nuevo, esta es tu oportunidad. ✨ Mándaselo a tu mamá o papá y anímenlos a ir. 🕺 Información general. Consulta con un profesional si tienes dudas sobre qué actividad es adecuada para ti. #AutonomíaConSentido #BaileAdaptado #PersonasMayores #Coacalco",
-     "miniatura": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/ooJ8gnIAQ3ALcIIQHNWnffenAIGhGJAQVARrye~tplv-tiktokx-cropcenter-q:300:400:q70.webp?dr=14782&refresh_token=v3_f5039a98&x-expires=1796824800&x-signature=xJ1lmHW7uLTmGZpl5GyyNCobhGk%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=8aecc5ac&idc=my3&biz_tag=tt_video&s=TIKTOK_FOR_DEVELOPER&sc=cover",
+     "miniatura": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/ooJ8gnIAQ3ALcIIQHNWnffenAIGhGJAQVARrye~tplv-tiktokx-cropcenter-q:300:400:q70.webp?dr=14782&refresh_token=v3_f5039a98&x-expires=1796824800&x-signature=xJ1lmHW7uLTmGZpl5GyyNCobhGk%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=8aecc5ac&idc=my3&sc=cover&biz_tag=tt_video&s=TIKTOK_FOR_DEVELOPER",
      "url": "https://www.tiktok.com/@autonomiaconsentido/video/7709671144542063924?utm_campaign=tt4d_open_api&utm_source=sbawqy7vldfmks4hg9",
      "vistas": 679,
      "likes": 34,
@@ -1208,7 +1208,7 @@ window.TIKTOK_DATA = {
     {
      "id": "7708271813079420181",
      "titulo": "🧠🧡 ¿Qué tan buena es tu memoria? Parece sencillo recordar unos cuantos números… pero ¿qué pasa cuando tienes que decirlos al revés? 🤔 Pon a prueba tu memoria, atención y concentración con este reto de 3 niveles. 🔢 👇 Cuéntanos en los comentarios: ¿hasta qué nivel lograste llegar? #AutonomíaConSentido #MemoriaActiva #EstimulaciónCognitiva #PersonasMayores",
-     "miniatura": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/ogDUAE3AhQkeDFPEH4YfH9fIXZA8ErAWyVIUAD~tplv-tiktokx-cropcenter-q:300:400:q70.webp?dr=14782&refresh_token=v3_e9e3e28f&x-expires=1796824800&x-signature=gDozmeRGMdrIGOCxr0ct5ei3RQA%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=8aecc5ac&idc=my3&s=TIKTOK_FOR_DEVELOPER&sc=cover&biz_tag=tt_video",
+     "miniatura": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/ogDUAE3AhQkeDFPEH4YfH9fIXZA8ErAWyVIUAD~tplv-tiktokx-cropcenter-q:300:400:q70.webp?dr=14782&refresh_token=v3_e9e3e28f&x-expires=1796824800&x-signature=gDozmeRGMdrIGOCxr0ct5ei3RQA%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=8aecc5ac&idc=my3&biz_tag=tt_video&s=TIKTOK_FOR_DEVELOPER&sc=cover",
      "url": "https://www.tiktok.com/@autonomiaconsentido/video/7708271813079420181?utm_campaign=tt4d_open_api&utm_source=sbawqy7vldfmks4hg9",
      "vistas": 564,
      "likes": 21,
@@ -1219,7 +1219,7 @@ window.TIKTOK_DATA = {
     {
      "id": "7708131489984072967",
      "titulo": "🎾🧡 ¡Aquí los reflejos también se entrenan! ¿Quién dijo que ejercitarse tenía que ser aburrido? 😏 Ponemos a prueba la coordinación, la concentración y los reflejos con actividades que nos mantienen en movimiento, mientras nos divertimos. 💪✨ 💬 ¿Tú qué tal andas de reflejos? ¿Te animarías a intentarlo? #AutonomíaConSentido #PersonasMayores #Coordinación #VidaActiva #autonomiaconsentido",
-     "miniatura": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/okkECImGA0AE4CBLeAVrDAAfIux6L8QeZ5nHpo~tplv-tiktokx-cropcenter-q:300:400:q70.webp?dr=14782&refresh_token=v3_66e31e0f&x-expires=1796824800&x-signature=kbqu9h%2B6MIJTHMXPsXlE1WDqUTs%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=8aecc5ac&idc=my3&sc=cover&biz_tag=tt_video&s=TIKTOK_FOR_DEVELOPER",
+     "miniatura": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/okkECImGA0AE4CBLeAVrDAAfIux6L8QeZ5nHpo~tplv-tiktokx-cropcenter-q:300:400:q70.webp?dr=14782&refresh_token=v3_66e31e0f&x-expires=1796824800&x-signature=kbqu9h%2B6MIJTHMXPsXlE1WDqUTs%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=8aecc5ac&idc=my3&biz_tag=tt_video&s=TIKTOK_FOR_DEVELOPER&sc=cover",
      "url": "https://www.tiktok.com/@autonomiaconsentido/video/7708131489984072967?utm_campaign=tt4d_open_api&utm_source=sbawqy7vldfmks4hg9",
      "vistas": 1051,
      "likes": 59,
@@ -1230,7 +1230,7 @@ window.TIKTOK_DATA = {
     {
      "id": "7708265192706067713",
      "titulo": "Hoy te retamos a poner a prueba tu memoria, atención y orientación con un ejercicio divertido que te hará pensar. 💪✨ 👇 Cuéntanos en los comentarios: ¿cuántos niveles lograste superar? ▶️ Descubre más ejercicios en nuestro canal de YouTube. #AutonomíaConSentido #MemoriaActiva #EstimulaciónCognitiva #PersonasMayores",
-     "miniatura": "https://p19-common-sign.tiktokcdn.com/tos-alisg-p-0037/oQZQPyJ6GGC5IwTlXQLPAjgIWAWeAefeJAJrAQ~tplv-tiktokx-cropcenter-q:300:400:q70.webp?dr=14782&refresh_token=v3_57c7cf92&x-expires=1796824800&x-signature=wKWlwCmldTupXbiqVER2B2kY0p8%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=8aecc5ac&idc=my3&sc=cover&biz_tag=tt_video&s=TIKTOK_FOR_DEVELOPER",
+     "miniatura": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/oQZQPyJ6GGC5IwTlXQLPAjgIWAWeAefeJAJrAQ~tplv-tiktokx-cropcenter-q:300:400:q70.webp?dr=14782&refresh_token=v3_1f17baad&x-expires=1796824800&x-signature=vkCjBgAC1ImmCQ3pCwQ%2FhddBCj4%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=8aecc5ac&idc=my3&biz_tag=tt_video&s=TIKTOK_FOR_DEVELOPER&sc=cover",
      "url": "https://www.tiktok.com/@autonomiaconsentido/video/7708265192706067713?utm_campaign=tt4d_open_api&utm_source=sbawqy7vldfmks4hg9",
      "vistas": 772,
      "likes": 36,
