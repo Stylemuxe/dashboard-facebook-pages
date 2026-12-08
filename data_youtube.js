@@ -1,5 +1,5 @@
 window.YOUTUBE_DATA = {
- "generado": "2026-12-07 09:11",
+ "generado": "2026-12-07 19:16",
  "canales": {
   "equilibrio_total": {
    "nombre": "Equilibrio Total MX",
@@ -7,8 +7,8 @@ window.YOUTUBE_DATA = {
    "channel_id": "UCn6XCXHFXnr5-UqiH4s9QMA",
    "thumbnail": "https://yt3.ggpht.com/29LSxcHJOorUyrR0Aoz5TW4C_sUrwI6iLarJTG_f2pzFMhl2mrBxlhw91EY-MYKP0n5yi1Ip=s240-c-k-c0x00ffffff-no-rj",
    "seguidores": 8430,
-   "vistas_totales": 2048329,
-   "video_count": 107,
+   "vistas_totales": 2049139,
+   "video_count": 109,
    "historial_seguidores": [
     {
      "fecha": "2026-08-17",
@@ -568,17 +568,37 @@ window.YOUTUBE_DATA = {
     {
      "fecha": "2026-12-07",
      "seguidores": 8430,
-     "vistas_totales": 2048329
+     "vistas_totales": 2049139
     }
    ],
    "videos": [
+    {
+     "id": "DTahZAlmzZY",
+     "titulo": "Si a tu mamá o a tu abuelita le cuesta levantarse de la cama en las mañanas, escucha a Judith. 🤍",
+     "fecha": "2026-12-07T23:34:36Z",
+     "miniatura": "https://i.ytimg.com/vi/DTahZAlmzZY/mqdefault.jpg",
+     "url": "https://www.youtube.com/watch?v=DTahZAlmzZY",
+     "vistas": 215,
+     "likes": 6,
+     "comentarios": 0
+    },
+    {
+     "id": "aNAtZnr1X48",
+     "titulo": "Tiene 85 años y lo único que quería era no quedarse sentada por el dolor",
+     "fecha": "2026-12-07T23:31:23Z",
+     "miniatura": "https://i.ytimg.com/vi/aNAtZnr1X48/mqdefault.jpg",
+     "url": "https://www.youtube.com/watch?v=aNAtZnr1X48",
+     "vistas": 2,
+     "likes": 0,
+     "comentarios": 0
+    },
     {
      "id": "md2-5PZT9o4",
      "titulo": "Así de grandes son los avances cuando no te rindes. 💪",
      "fecha": "2026-12-04T15:00:25Z",
      "miniatura": "https://i.ytimg.com/vi/md2-5PZT9o4/mqdefault.jpg",
      "url": "https://www.youtube.com/watch?v=md2-5PZT9o4",
-     "vistas": 1020,
+     "vistas": 1026,
      "likes": 6,
      "comentarios": 0
     },
@@ -588,7 +608,7 @@ window.YOUTUBE_DATA = {
      "fecha": "2026-12-03T15:00:04Z",
      "miniatura": "https://i.ytimg.com/vi/IfGjCv_EnE8/mqdefault.jpg",
      "url": "https://www.youtube.com/watch?v=IfGjCv_EnE8",
-     "vistas": 1099,
+     "vistas": 1102,
      "likes": 14,
      "comentarios": 2
     },
@@ -598,7 +618,7 @@ window.YOUTUBE_DATA = {
      "fecha": "2026-12-02T23:44:20Z",
      "miniatura": "https://i.ytimg.com/vi/rfoqNBEyPQY/mqdefault.jpg",
      "url": "https://www.youtube.com/watch?v=rfoqNBEyPQY",
-     "vistas": 3023,
+     "vistas": 3024,
      "likes": 67,
      "comentarios": 0
     },
@@ -608,7 +628,7 @@ window.YOUTUBE_DATA = {
      "fecha": "2026-12-02T14:00:09Z",
      "miniatura": "https://i.ytimg.com/vi/_SkhIlvHYuk/mqdefault.jpg",
      "url": "https://www.youtube.com/watch?v=_SkhIlvHYuk",
-     "vistas": 1025,
+     "vistas": 1027,
      "likes": 10,
      "comentarios": 2
     },
@@ -618,8 +638,8 @@ window.YOUTUBE_DATA = {
      "fecha": "2026-12-02T03:00:04Z",
      "miniatura": "https://i.ytimg.com/vi/ux1LT4B6yvs/mqdefault.jpg",
      "url": "https://www.youtube.com/watch?v=ux1LT4B6yvs",
-     "vistas": 6031,
-     "likes": 103,
+     "vistas": 6076,
+     "likes": 104,
      "comentarios": 0
     },
     {
@@ -628,7 +648,7 @@ window.YOUTUBE_DATA = {
      "fecha": "2026-12-01T15:33:32Z",
      "miniatura": "https://i.ytimg.com/vi/iGvMvcnEFpY/mqdefault.jpg",
      "url": "https://www.youtube.com/watch?v=iGvMvcnEFpY",
-     "vistas": 554,
+     "vistas": 556,
      "likes": 4,
      "comentarios": 0
     },
@@ -638,7 +658,7 @@ window.YOUTUBE_DATA = {
      "fecha": "2026-11-30T22:33:18Z",
      "miniatura": "https://i.ytimg.com/vi/ilid13VFZAM/mqdefault.jpg",
      "url": "https://www.youtube.com/watch?v=ilid13VFZAM",
-     "vistas": 76,
+     "vistas": 78,
      "likes": 1,
      "comentarios": 0
     },
@@ -648,7 +668,7 @@ window.YOUTUBE_DATA = {
      "fecha": "2026-11-30T19:06:05Z",
      "miniatura": "https://i.ytimg.com/vi/D9ZkLZCCOcI/mqdefault.jpg",
      "url": "https://www.youtube.com/watch?v=D9ZkLZCCOcI",
-     "vistas": 1105,
+     "vistas": 1107,
      "likes": 11,
      "comentarios": 0
     },
@@ -658,7 +678,7 @@ window.YOUTUBE_DATA = {
      "fecha": "2026-11-27T00:16:40Z",
      "miniatura": "https://i.ytimg.com/vi/JfbteJOvUHg/mqdefault.jpg",
      "url": "https://www.youtube.com/watch?v=JfbteJOvUHg",
-     "vistas": 1385,
+     "vistas": 1386,
      "likes": 25,
      "comentarios": 0
     },
@@ -668,8 +688,8 @@ window.YOUTUBE_DATA = {
      "fecha": "2026-11-25T01:40:46Z",
      "miniatura": "https://i.ytimg.com/vi/tPoZoRFFUdc/mqdefault.jpg",
      "url": "https://www.youtube.com/watch?v=tPoZoRFFUdc",
-     "vistas": 153628,
-     "likes": 2049,
+     "vistas": 153657,
+     "likes": 2050,
      "comentarios": 16
     },
     {
@@ -678,7 +698,7 @@ window.YOUTUBE_DATA = {
      "fecha": "2026-11-24T00:57:18Z",
      "miniatura": "https://i.ytimg.com/vi/F-ceIUqtf8s/mqdefault.jpg",
      "url": "https://www.youtube.com/watch?v=F-ceIUqtf8s",
-     "vistas": 2282,
+     "vistas": 2284,
      "likes": 20,
      "comentarios": 0
     },
@@ -688,7 +708,7 @@ window.YOUTUBE_DATA = {
      "fecha": "2026-11-18T04:00:02Z",
      "miniatura": "https://i.ytimg.com/vi/9CRXUB3XTNY/mqdefault.jpg",
      "url": "https://www.youtube.com/watch?v=9CRXUB3XTNY",
-     "vistas": 1315,
+     "vistas": 1316,
      "likes": 14,
      "comentarios": 0
     },
@@ -708,7 +728,7 @@ window.YOUTUBE_DATA = {
      "fecha": "2026-11-13T23:02:19Z",
      "miniatura": "https://i.ytimg.com/vi/1HLp9gBeyjU/mqdefault.jpg",
      "url": "https://www.youtube.com/watch?v=1HLp9gBeyjU",
-     "vistas": 1533,
+     "vistas": 1538,
      "likes": 60,
      "comentarios": 0
     },
@@ -738,7 +758,7 @@ window.YOUTUBE_DATA = {
      "fecha": "2026-11-11T00:40:49Z",
      "miniatura": "https://i.ytimg.com/vi/6voM94ThUFg/mqdefault.jpg",
      "url": "https://www.youtube.com/watch?v=6voM94ThUFg",
-     "vistas": 111,
+     "vistas": 115,
      "likes": 3,
      "comentarios": 0
     },
@@ -748,29 +768,9 @@ window.YOUTUBE_DATA = {
      "fecha": "2026-11-01T15:00:12Z",
      "miniatura": "https://i.ytimg.com/vi/clqy_gtFdRw/mqdefault.jpg",
      "url": "https://www.youtube.com/watch?v=clqy_gtFdRw",
-     "vistas": 2206,
+     "vistas": 2207,
      "likes": 27,
      "comentarios": 2
-    },
-    {
-     "id": "9SHDI0qSN7Y",
-     "titulo": "Día Internacional de personas de Edad 💚",
-     "fecha": "2026-10-03T19:05:19Z",
-     "miniatura": "https://i.ytimg.com/vi/9SHDI0qSN7Y/mqdefault.jpg",
-     "url": "https://www.youtube.com/watch?v=9SHDI0qSN7Y",
-     "vistas": 178,
-     "likes": 3,
-     "comentarios": 0
-    },
-    {
-     "id": "Gz1N9w7lcAI",
-     "titulo": "¿Por quién vienes?",
-     "fecha": "2026-07-24T06:00:06Z",
-     "miniatura": "https://i.ytimg.com/vi/Gz1N9w7lcAI/mqdefault.jpg",
-     "url": "https://www.youtube.com/watch?v=Gz1N9w7lcAI",
-     "vistas": 384,
-     "likes": 4,
-     "comentarios": 0
     }
    ]
   }
