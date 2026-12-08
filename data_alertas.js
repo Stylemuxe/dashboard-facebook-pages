@@ -1,5 +1,5 @@
 window.ALERTAS_DATA = {
- "generado": "2026-12-07 09:11",
+ "generado": "2026-12-07 19:15",
  "ventanas": {
   "comentarios_dias": 90,
   "mensajes_dias": 90,
@@ -15,16 +15,16 @@ window.ALERTAS_DATA = {
   {
    "clave": "fb_comentarios",
    "nombre": "Comentarios de Facebook",
-   "revisados": 13509,
-   "estado": "ok",
-   "nota": null
+   "revisados": 13402,
+   "estado": "parcial",
+   "nota": "Faltó tiempo para 21 publicaciones con comentarios nuevos: se leen en la siguiente actualización"
   },
   {
    "clave": "ig_comentarios",
    "nombre": "Comentarios de Instagram",
-   "revisados": 301,
-   "estado": "ok",
-   "nota": null
+   "revisados": 303,
+   "estado": "parcial",
+   "nota": "Faltó tiempo para 5 publicaciones con comentarios nuevos: se leen en la siguiente actualización"
   },
   {
    "clave": "fb_resenas",
@@ -36,7 +36,7 @@ window.ALERTAS_DATA = {
   {
    "clave": "messenger",
    "nombre": "Mensajes de Messenger",
-   "revisados": 146,
+   "revisados": 139,
    "estado": "ok",
    "nota": null
   },
@@ -50,98 +50,34 @@ window.ALERTAS_DATA = {
  ],
  "alertas": [
   {
-   "id": "fbc_1131894112990102_1137303189066218",
-   "tipo": "comentario",
-   "red": "facebook",
-   "pagina_key": "edomex",
-   "pagina": "Equilibrio Total Edomex",
-   "pagina_id": "110427318472531",
-   "fecha": "2026-12-07T02:31:57+0000",
-   "texto": "Muy caro .. existe un fisioterapeuta muuuy bueno que a mi me ayudo en neza calle barrilito número 20 y la verdad precios muy justo es muy comprensivo con nuestro gastos",
-   "categoria": "Precio",
-   "nivel": "baja",
-   "origen": "anuncio",
-   "url": "https://www.facebook.com/reel/1457568173249074/?comment_id=1137303189066218",
-   "respondida": false,
-   "oculto": false
-  },
-  {
-   "id": "fbc_1157078347078710_1202264415791285",
+   "id": "fbc_1024893150297231_2074749446568330",
    "tipo": "comentario",
    "red": "facebook",
    "pagina_key": "equilibrio_total",
    "pagina": "Equilibrio Total",
    "pagina_id": "103426168998997",
-   "fecha": "2026-12-07T00:15:08+0000",
-   "texto": "No gracias, mala experiencia la verdad ya no iré otra vez 🤨🤐",
+   "fecha": "2026-12-08T00:09:34+0000",
+   "texto": "Mmm si es el mismo de Lindavista no se los recomiendo actualmente un familiar tiene consecuencias digo si su receta no tiene membrete solo dice  sin doctor y cédula no no vallan  equilibrio total",
    "categoria": "Trato / atención",
    "nivel": "media",
    "origen": "anuncio",
-   "url": "https://www.facebook.com/reel/1835111667737791/?comment_id=1202264415791285",
+   "url": "https://www.facebook.com/reel/1530633401878773/?comment_id=2074749446568330",
    "respondida": false,
    "oculto": false
   },
   {
-   "id": "fbc_1161921133261388_3280899945442570",
+   "id": "fbc_1097872086332960_1636966771520829",
    "tipo": "comentario",
    "red": "facebook",
    "pagina_key": "beth",
    "pagina": "Ser Humano Beth",
    "pagina_id": "101140822565542",
-   "fecha": "2026-12-06T17:38:20+0000",
-   "texto": "No caigan en estafas yo te curo la siatica por tansolo 300 y una sola sesión",
+   "fecha": "2026-12-07T22:12:42+0000",
+   "texto": "Es mentira no te ayudan en nada yo yebe Ami esposa eya tiene lo de la asiática y te ablan muy bonito para k caigas en su juego yo le pagué un paquete de 10 secciones y yebaba 5 secciones y nada de mejoría a lugar de ayudarla me la jodieron más según especialistas k disque licenciados  pero es puro chantaje no caigan en su juego",
    "categoria": "Fraude o engaño",
    "nivel": "alta",
    "origen": "anuncio",
-   "url": "https://www.facebook.com/reel/1147712978016610/?comment_id=3280899945442570",
-   "respondida": false,
-   "oculto": false
-  },
-  {
-   "id": "fbc_1158188510360662_1170905245432321",
-   "tipo": "comentario",
-   "red": "facebook",
-   "pagina_key": "edomex",
-   "pagina": "Equilibrio Total Edomex",
-   "pagina_id": "110427318472531",
-   "fecha": "2026-12-06T13:01:33+0000",
-   "texto": "El tratamiento es muy caro",
-   "categoria": "Precio",
-   "nivel": "baja",
-   "origen": "anuncio",
-   "url": "https://www.facebook.com/reel/1183923804594546/?comment_id=1170905245432321",
-   "respondida": false,
-   "oculto": false
-  },
-  {
-   "id": "fbc_1162230753230426_1197249732845903",
-   "tipo": "comentario",
-   "red": "facebook",
-   "pagina_key": "beth",
-   "pagina": "Ser Humano Beth",
-   "pagina_id": "101140822565542",
-   "fecha": "2026-12-05T20:32:30+0000",
-   "texto": "Puro chantaje no es verdad te ablan bonito para que caigas y yo yebe Ami esposa yalugar de ayudarla la perjudicaron más puro sacar dinero te ablan de un tratamiento de 10 acciones para sacarte dinero  es mentira",
-   "categoria": "Fraude o engaño",
-   "nivel": "alta",
-   "origen": "anuncio",
-   "url": "https://www.facebook.com/reel/3394960514044752/?comment_id=1197249732845903",
-   "respondida": false,
-   "oculto": false
-  },
-  {
-   "id": "fbc_1161921829927985_1035937762907637",
-   "tipo": "comentario",
-   "red": "facebook",
-   "pagina_key": "beth",
-   "pagina": "Ser Humano Beth",
-   "pagina_id": "101140822565542",
-   "fecha": "2026-12-05T20:26:29+0000",
-   "texto": "Yo le pagué un tratiento de diez secciones Ami esposa yebaba 5 secciones y no hubo mejoría a lugar de ayudarla la perjudicaron más según son expertos nada más puro sacar dinero te ablan bonito pero no vimos ninguna mejoría puro chantaje",
-   "categoria": "Resultado del tratamiento",
-   "nivel": "media",
-   "origen": "anuncio",
-   "url": "https://www.facebook.com/reel/1830810928201356/?comment_id=1035937762907637",
+   "url": "https://www.facebook.com/reel/930938563070848/?comment_id=1636966771520829",
    "respondida": false,
    "oculto": false
   },
@@ -1315,24 +1251,24 @@ window.ALERTAS_DATA = {
  "atendidas": {
   "7": {
    "respondidas": 1,
-   "ocultas": 49
+   "ocultas": 57
   },
   "30": {
    "respondidas": 7,
-   "ocultas": 188
+   "ocultas": 194
   },
   "60": {
    "respondidas": 27,
-   "ocultas": 347
+   "ocultas": 355
   },
   "90": {
-   "respondidas": 43,
-   "ocultas": 421
+   "respondidas": 42,
+   "ocultas": 431
   }
  },
  "atendidas_30d": {
   "respondidas": 7,
-  "ocultas": 188
+  "ocultas": 194
  },
  "chats_sin_leer": [
   {
@@ -1344,44 +1280,44 @@ window.ALERTAS_DATA = {
    "url": "https://business.facebook.com/latest/inbox/all?asset_id=101140822565542"
   },
   {
-   "pagina_key": "equilibrio_total",
-   "pagina": "Equilibrio Total",
-   "no_leidos": 11,
-   "no_leidos_24h": 7,
-   "mas_antiguo": "2026-12-05T21:22:02+0000",
-   "url": "https://business.facebook.com/latest/inbox/all?asset_id=103426168998997"
-  },
-  {
-   "pagina_key": "edomex",
-   "pagina": "Equilibrio Total Edomex",
-   "no_leidos": 10,
-   "no_leidos_24h": 4,
-   "mas_antiguo": "2026-12-05T22:55:46+0000",
-   "url": "https://business.facebook.com/latest/inbox/all?asset_id=110427318472531"
-  },
-  {
-   "pagina_key": "cuautla",
-   "pagina": "Equilibrio Total Cuautla",
-   "no_leidos": 2,
-   "no_leidos_24h": 0,
-   "mas_antiguo": "2026-12-06T02:14:14+0000",
-   "url": "https://business.facebook.com/latest/inbox/all?asset_id=372206735965326"
-  },
-  {
-   "pagina_key": "autonomia",
-   "pagina": "Autonomía con Sentido",
-   "no_leidos": 1,
-   "no_leidos_24h": 0,
-   "mas_antiguo": "2026-12-06T03:31:26+0000",
-   "url": "https://business.facebook.com/latest/inbox/all?asset_id=930200630167541"
-  },
-  {
    "pagina_key": "pachuca",
    "pagina": "Equilibrio Total Pachuca",
    "no_leidos": 1,
    "no_leidos_24h": 1,
-   "mas_antiguo": "2026-12-06T21:47:57+0000",
+   "mas_antiguo": "2026-12-07T19:13:40+0000",
    "url": "https://business.facebook.com/latest/inbox/all?asset_id=340314712498666"
+  },
+  {
+   "pagina_key": "cuautla",
+   "pagina": "Equilibrio Total Cuautla",
+   "no_leidos": 1,
+   "no_leidos_24h": 1,
+   "mas_antiguo": "2026-12-07T19:44:25+0000",
+   "url": "https://business.facebook.com/latest/inbox/all?asset_id=372206735965326"
+  },
+  {
+   "pagina_key": "reclutamiento",
+   "pagina": "Reclutamiento Equilibrio Total",
+   "no_leidos": 2,
+   "no_leidos_24h": 2,
+   "mas_antiguo": "2026-12-07T22:05:00+0000",
+   "url": "https://business.facebook.com/latest/inbox/all?asset_id=180328660730418"
+  },
+  {
+   "pagina_key": "autonomia",
+   "pagina": "Autonomía con Sentido",
+   "no_leidos": 2,
+   "no_leidos_24h": 2,
+   "mas_antiguo": "2026-12-07T22:12:10+0000",
+   "url": "https://business.facebook.com/latest/inbox/all?asset_id=930200630167541"
+  },
+  {
+   "pagina_key": "edomex",
+   "pagina": "Equilibrio Total Edomex",
+   "no_leidos": 1,
+   "no_leidos_24h": 1,
+   "mas_antiguo": "2026-12-07T22:23:43+0000",
+   "url": "https://business.facebook.com/latest/inbox/all?asset_id=110427318472531"
   }
  ]
 };
