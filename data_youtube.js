@@ -1,5 +1,5 @@
 window.YOUTUBE_DATA = {
- "generado": "2026-12-08 00:15",
+ "generado": "2026-12-08 00:41",
  "canales": {
   "equilibrio_total": {
    "nombre": "Equilibrio Total MX",
@@ -583,7 +583,7 @@ window.YOUTUBE_DATA = {
      "fecha": "2026-12-07T23:34:36Z",
      "miniatura": "https://i.ytimg.com/vi/DTahZAlmzZY/mqdefault.jpg",
      "url": "https://www.youtube.com/watch?v=DTahZAlmzZY",
-     "vistas": 525,
+     "vistas": 550,
      "likes": 9,
      "comentarios": 0
     },
@@ -593,7 +593,7 @@ window.YOUTUBE_DATA = {
      "fecha": "2026-12-07T23:31:23Z",
      "miniatura": "https://i.ytimg.com/vi/aNAtZnr1X48/mqdefault.jpg",
      "url": "https://www.youtube.com/watch?v=aNAtZnr1X48",
-     "vistas": 7,
+     "vistas": 9,
      "likes": 0,
      "comentarios": 0
     },
@@ -623,7 +623,7 @@ window.YOUTUBE_DATA = {
      "fecha": "2026-12-02T23:44:20Z",
      "miniatura": "https://i.ytimg.com/vi/rfoqNBEyPQY/mqdefault.jpg",
      "url": "https://www.youtube.com/watch?v=rfoqNBEyPQY",
-     "vistas": 3027,
+     "vistas": 3028,
      "likes": 67,
      "comentarios": 0
     },
@@ -643,8 +643,8 @@ window.YOUTUBE_DATA = {
      "fecha": "2026-12-02T03:00:04Z",
      "miniatura": "https://i.ytimg.com/vi/ux1LT4B6yvs/mqdefault.jpg",
      "url": "https://www.youtube.com/watch?v=ux1LT4B6yvs",
-     "vistas": 6117,
-     "likes": 107,
+     "vistas": 6115,
+     "likes": 105,
      "comentarios": 0
     },
     {
@@ -653,7 +653,7 @@ window.YOUTUBE_DATA = {
      "fecha": "2026-12-01T15:33:32Z",
      "miniatura": "https://i.ytimg.com/vi/iGvMvcnEFpY/mqdefault.jpg",
      "url": "https://www.youtube.com/watch?v=iGvMvcnEFpY",
-     "vistas": 556,
+     "vistas": 557,
      "likes": 4,
      "comentarios": 0
     },
@@ -693,7 +693,7 @@ window.YOUTUBE_DATA = {
      "fecha": "2026-11-25T01:40:46Z",
      "miniatura": "https://i.ytimg.com/vi/tPoZoRFFUdc/mqdefault.jpg",
      "url": "https://www.youtube.com/watch?v=tPoZoRFFUdc",
-     "vistas": 153679,
+     "vistas": 153696,
      "likes": 2050,
      "comentarios": 16
     },
@@ -733,7 +733,7 @@ window.YOUTUBE_DATA = {
      "fecha": "2026-11-13T23:02:19Z",
      "miniatura": "https://i.ytimg.com/vi/1HLp9gBeyjU/mqdefault.jpg",
      "url": "https://www.youtube.com/watch?v=1HLp9gBeyjU",
-     "vistas": 1538,
+     "vistas": 1540,
      "likes": 60,
      "comentarios": 0
     },
