@@ -1,5 +1,5 @@
 window.ALERTAS_DATA = {
- "generado": "2026-12-09 08:30",
+ "generado": "2026-12-09 09:16",
  "ventanas": {
   "comentarios_dias": 90,
   "mensajes_dias": 90,
@@ -15,14 +15,14 @@ window.ALERTAS_DATA = {
   {
    "clave": "fb_comentarios",
    "nombre": "Comentarios de Facebook",
-   "revisados": 13386,
+   "revisados": 13396,
    "estado": "parcial",
-   "nota": "Faltó tiempo para 8 publicaciones con comentarios nuevos: se leen en la siguiente actualización"
+   "nota": "Faltó tiempo para 4 publicaciones con comentarios nuevos: se leen en la siguiente actualización"
   },
   {
    "clave": "ig_comentarios",
    "nombre": "Comentarios de Instagram",
-   "revisados": 307,
+   "revisados": 309,
    "estado": "parcial",
    "nota": "Faltó tiempo para 4 publicaciones con comentarios nuevos: se leen en la siguiente actualización"
   },
@@ -36,7 +36,7 @@ window.ALERTAS_DATA = {
   {
    "clave": "messenger",
    "nombre": "Mensajes de Messenger",
-   "revisados": 162,
+   "revisados": 169,
    "estado": "ok",
    "nota": null
   },
@@ -49,6 +49,22 @@ window.ALERTAS_DATA = {
   }
  ],
  "alertas": [
+  {
+   "id": "fbc_1130471086406103_1773103437095408",
+   "tipo": "comentario",
+   "red": "facebook",
+   "pagina_key": "equilibrio_total",
+   "pagina": "Equilibrio Total",
+   "pagina_id": "103426168998997",
+   "fecha": "2026-12-09T14:24:32+0000",
+   "texto": "Ani nomás me estafaron no me dieron la terapia completa por diez minutos tarde me citaron otro día y al otro día fue media hora de terapia",
+   "categoria": "Fraude o engaño",
+   "nivel": "alta",
+   "origen": "anuncio",
+   "url": "https://www.facebook.com/reel/4032522550389768/?comment_id=1773103437095408",
+   "respondida": false,
+   "oculto": false
+  },
   {
    "id": "fbc_1048566604596552_3075345672802105",
    "tipo": "comentario",
@@ -80,6 +96,23 @@ window.ALERTAS_DATA = {
    "url": "https://www.facebook.com/reel/1513030060688926/?comment_id=2052927635391142",
    "respondida": false,
    "oculto": false
+  },
+  {
+   "id": "igc_17962128234017902",
+   "tipo": "comentario",
+   "red": "instagram",
+   "pagina_key": "equilibrio_total",
+   "pagina": "Equilibrio Total",
+   "pagina_id": "103426168998997",
+   "fecha": "2026-12-09T03:03:25+0000",
+   "texto": "Yo fui y solo me cobraron y no me compuse",
+   "categoria": "Cobros",
+   "nivel": "media",
+   "origen": "anuncio",
+   "url": "https://www.instagram.com/p/Dgi0zqbMhkZ/",
+   "respondida": false,
+   "oculto": false,
+   "cuenta_ig": "17841461073417399"
   },
   {
    "id": "fbc_1158732533639593_1167677126124585",
@@ -1367,7 +1400,7 @@ window.ALERTAS_DATA = {
   },
   "30": {
    "respondidas": 7,
-   "ocultas": 191
+   "ocultas": 189
   },
   "60": {
    "respondidas": 27,
@@ -1380,7 +1413,7 @@ window.ALERTAS_DATA = {
  },
  "atendidas_30d": {
   "respondidas": 7,
-  "ocultas": 191
+  "ocultas": 189
  },
  "chats_sin_leer": [
   {
@@ -1408,20 +1441,20 @@ window.ALERTAS_DATA = {
    "url": "https://business.facebook.com/latest/inbox/all?asset_id=110427318472531"
   },
   {
-   "pagina_key": "equilibrio_total",
-   "pagina": "Equilibrio Total",
-   "no_leidos": 2,
-   "no_leidos_24h": 2,
-   "mas_antiguo": "2026-12-09T00:28:48+0000",
-   "url": "https://business.facebook.com/latest/inbox/all?asset_id=103426168998997"
-  },
-  {
    "pagina_key": "reclutamiento",
    "pagina": "Reclutamiento Equilibrio Total",
    "no_leidos": 1,
    "no_leidos_24h": 1,
    "mas_antiguo": "2026-12-09T13:39:06+0000",
    "url": "https://business.facebook.com/latest/inbox/all?asset_id=180328660730418"
+  },
+  {
+   "pagina_key": "pachuca",
+   "pagina": "Equilibrio Total Pachuca",
+   "no_leidos": 1,
+   "no_leidos_24h": 1,
+   "mas_antiguo": "2026-12-09T14:35:25+0000",
+   "url": "https://business.facebook.com/latest/inbox/all?asset_id=340314712498666"
   }
  ]
 };
