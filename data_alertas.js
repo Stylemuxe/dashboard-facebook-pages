@@ -1,5 +1,5 @@
 window.ALERTAS_DATA = {
- "generado": "2026-12-08 20:13",
+ "generado": "2026-12-08 22:13",
  "ventanas": {
   "comentarios_dias": 90,
   "mensajes_dias": 90,
@@ -15,14 +15,14 @@ window.ALERTAS_DATA = {
   {
    "clave": "fb_comentarios",
    "nombre": "Comentarios de Facebook",
-   "revisados": 13333,
+   "revisados": 13332,
    "estado": "parcial",
-   "nota": "Faltó tiempo para 26 publicaciones con comentarios nuevos: se leen en la siguiente actualización"
+   "nota": "Faltó tiempo para 33 publicaciones con comentarios nuevos: se leen en la siguiente actualización"
   },
   {
    "clave": "ig_comentarios",
    "nombre": "Comentarios de Instagram",
-   "revisados": 307,
+   "revisados": 308,
    "estado": "parcial",
    "nota": "Faltó tiempo para 4 publicaciones con comentarios nuevos: se leen en la siguiente actualización"
   },
@@ -1315,24 +1315,24 @@ window.ALERTAS_DATA = {
  "atendidas": {
   "7": {
    "respondidas": 0,
-   "ocultas": 48
+   "ocultas": 44
   },
   "30": {
    "respondidas": 7,
-   "ocultas": 187
+   "ocultas": 186
   },
   "60": {
    "respondidas": 27,
-   "ocultas": 350
+   "ocultas": 349
   },
   "90": {
    "respondidas": 42,
-   "ocultas": 431
+   "ocultas": 430
   }
  },
  "atendidas_30d": {
   "respondidas": 7,
-  "ocultas": 187
+  "ocultas": 186
  },
  "chats_sin_leer": [
   {
