@@ -1,5 +1,5 @@
 window.ALERTAS_DATA = {
- "generado": "2026-12-09 07:15",
+ "generado": "2026-12-09 08:30",
  "ventanas": {
   "comentarios_dias": 90,
   "mensajes_dias": 90,
@@ -17,12 +17,12 @@ window.ALERTAS_DATA = {
    "nombre": "Comentarios de Facebook",
    "revisados": 13386,
    "estado": "parcial",
-   "nota": "Faltó tiempo para 4 publicaciones con comentarios nuevos: se leen en la siguiente actualización"
+   "nota": "Faltó tiempo para 8 publicaciones con comentarios nuevos: se leen en la siguiente actualización"
   },
   {
    "clave": "ig_comentarios",
    "nombre": "Comentarios de Instagram",
-   "revisados": 308,
+   "revisados": 307,
    "estado": "parcial",
    "nota": "Faltó tiempo para 4 publicaciones con comentarios nuevos: se leen en la siguiente actualización"
   },
@@ -36,7 +36,7 @@ window.ALERTAS_DATA = {
   {
    "clave": "messenger",
    "nombre": "Mensajes de Messenger",
-   "revisados": 160,
+   "revisados": 162,
    "estado": "ok",
    "nota": null
   },
@@ -1367,7 +1367,7 @@ window.ALERTAS_DATA = {
   },
   "30": {
    "respondidas": 7,
-   "ocultas": 192
+   "ocultas": 191
   },
   "60": {
    "respondidas": 27,
@@ -1380,7 +1380,7 @@ window.ALERTAS_DATA = {
  },
  "atendidas_30d": {
   "respondidas": 7,
-  "ocultas": 192
+  "ocultas": 191
  },
  "chats_sin_leer": [
   {
@@ -1402,8 +1402,8 @@ window.ALERTAS_DATA = {
   {
    "pagina_key": "edomex",
    "pagina": "Equilibrio Total Edomex",
-   "no_leidos": 7,
-   "no_leidos_24h": 7,
+   "no_leidos": 8,
+   "no_leidos_24h": 8,
    "mas_antiguo": "2026-12-08T22:05:31+0000",
    "url": "https://business.facebook.com/latest/inbox/all?asset_id=110427318472531"
   },
@@ -1416,12 +1416,12 @@ window.ALERTAS_DATA = {
    "url": "https://business.facebook.com/latest/inbox/all?asset_id=103426168998997"
   },
   {
-   "pagina_key": "autonomia",
-   "pagina": "Autonomía con Sentido",
+   "pagina_key": "reclutamiento",
+   "pagina": "Reclutamiento Equilibrio Total",
    "no_leidos": 1,
    "no_leidos_24h": 1,
-   "mas_antiguo": "2026-12-09T00:35:43+0000",
-   "url": "https://business.facebook.com/latest/inbox/all?asset_id=930200630167541"
+   "mas_antiguo": "2026-12-09T13:39:06+0000",
+   "url": "https://business.facebook.com/latest/inbox/all?asset_id=180328660730418"
   }
  ]
 };
