@@ -1,5 +1,5 @@
 window.ALERTAS_DATA = {
- "generado": "2026-12-09 14:18",
+ "generado": "2026-12-09 15:16",
  "ventanas": {
   "comentarios_dias": 90,
   "mensajes_dias": 90,
@@ -15,14 +15,14 @@ window.ALERTAS_DATA = {
   {
    "clave": "fb_comentarios",
    "nombre": "Comentarios de Facebook",
-   "revisados": 13410,
+   "revisados": 13398,
    "estado": "parcial",
-   "nota": "Faltó tiempo para 9 publicaciones con comentarios nuevos: se leen en la siguiente actualización"
+   "nota": "Faltó tiempo para 10 publicaciones con comentarios nuevos: se leen en la siguiente actualización"
   },
   {
    "clave": "ig_comentarios",
    "nombre": "Comentarios de Instagram",
-   "revisados": 311,
+   "revisados": 313,
    "estado": "parcial",
    "nota": "Faltó tiempo para 5 publicaciones con comentarios nuevos: se leen en la siguiente actualización"
   },
@@ -49,6 +49,22 @@ window.ALERTAS_DATA = {
   }
  ],
  "alertas": [
+  {
+   "id": "fbc_122218881284354647_2213359899610871",
+   "tipo": "comentario",
+   "red": "facebook",
+   "pagina_key": "pachuca",
+   "pagina": "Equilibrio Total Pachuca",
+   "pagina_id": "340314712498666",
+   "fecha": "2026-12-09T21:07:49+0000",
+   "texto": "Si adiós al PRIAN🤮🐀🪱",
+   "categoria": "Enojo",
+   "nivel": "baja",
+   "origen": "anuncio",
+   "url": "https://www.facebook.com/reel/1421711170011444/?comment_id=2213359899610871",
+   "respondida": false,
+   "oculto": false
+  },
   {
    "id": "msg_ad26a718cc9d",
    "tipo": "mensaje",
@@ -1227,11 +1243,11 @@ window.ALERTAS_DATA = {
   },
   "60": {
    "respondidas": 27,
-   "ocultas": 367
+   "ocultas": 366
   },
   "90": {
    "respondidas": 42,
-   "ocultas": 452
+   "ocultas": 451
   }
  },
  "atendidas_30d": {
@@ -1246,6 +1262,14 @@ window.ALERTAS_DATA = {
    "no_leidos_24h": 0,
    "mas_antiguo": "2026-12-05T01:33:53+0000",
    "url": "https://business.facebook.com/latest/inbox/all?asset_id=101140822565542"
+  },
+  {
+   "pagina_key": "edomex",
+   "pagina": "Equilibrio Total Edomex",
+   "no_leidos": 2,
+   "no_leidos_24h": 2,
+   "mas_antiguo": "2026-12-09T20:53:41+0000",
+   "url": "https://business.facebook.com/latest/inbox/all?asset_id=110427318472531"
   }
  ]
 };
