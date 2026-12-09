@@ -1,5 +1,5 @@
 window.ALERTAS_DATA = {
- "generado": "2026-12-09 15:16",
+ "generado": "2026-12-09 16:14",
  "ventanas": {
   "comentarios_dias": 90,
   "mensajes_dias": 90,
@@ -15,7 +15,7 @@ window.ALERTAS_DATA = {
   {
    "clave": "fb_comentarios",
    "nombre": "Comentarios de Facebook",
-   "revisados": 13398,
+   "revisados": 13383,
    "estado": "parcial",
    "nota": "Faltó tiempo para 10 publicaciones con comentarios nuevos: se leen en la siguiente actualización"
   },
@@ -36,7 +36,7 @@ window.ALERTAS_DATA = {
   {
    "clave": "messenger",
    "nombre": "Mensajes de Messenger",
-   "revisados": 198,
+   "revisados": 202,
    "estado": "ok",
    "nota": null
   },
@@ -49,22 +49,6 @@ window.ALERTAS_DATA = {
   }
  ],
  "alertas": [
-  {
-   "id": "fbc_122218881284354647_2213359899610871",
-   "tipo": "comentario",
-   "red": "facebook",
-   "pagina_key": "pachuca",
-   "pagina": "Equilibrio Total Pachuca",
-   "pagina_id": "340314712498666",
-   "fecha": "2026-12-09T21:07:49+0000",
-   "texto": "Si adiós al PRIAN🤮🐀🪱",
-   "categoria": "Enojo",
-   "nivel": "baja",
-   "origen": "anuncio",
-   "url": "https://www.facebook.com/reel/1421711170011444/?comment_id=2213359899610871",
-   "respondida": false,
-   "oculto": false
-  },
   {
    "id": "msg_ad26a718cc9d",
    "tipo": "mensaje",
@@ -1214,28 +1198,12 @@ window.ALERTAS_DATA = {
    "url": "https://www.facebook.com/reel/914291621334583/?comment_id=1592489032556576",
    "respondida": false,
    "oculto": false
-  },
-  {
-   "id": "fbc_122109595767335379_2456909988135127",
-   "tipo": "comentario",
-   "red": "facebook",
-   "pagina_key": "mexico",
-   "pagina": "Equilibrio Total México",
-   "pagina_id": "1090445990823612",
-   "fecha": "2026-09-10T21:17:57+0000",
-   "texto": "Charlatánes",
-   "categoria": "Fraude o engaño",
-   "nivel": "alta",
-   "origen": "anuncio",
-   "url": "https://www.facebook.com/reel/1183051557405104/?comment_id=2456909988135127",
-   "respondida": false,
-   "oculto": false
   }
  ],
  "atendidas": {
   "7": {
    "respondidas": 0,
-   "ocultas": 66
+   "ocultas": 67
   },
   "30": {
    "respondidas": 7,
@@ -1247,7 +1215,7 @@ window.ALERTAS_DATA = {
   },
   "90": {
    "respondidas": 42,
-   "ocultas": 451
+   "ocultas": 452
   }
  },
  "atendidas_30d": {
@@ -1264,12 +1232,12 @@ window.ALERTAS_DATA = {
    "url": "https://business.facebook.com/latest/inbox/all?asset_id=101140822565542"
   },
   {
-   "pagina_key": "edomex",
-   "pagina": "Equilibrio Total Edomex",
-   "no_leidos": 2,
-   "no_leidos_24h": 2,
-   "mas_antiguo": "2026-12-09T20:53:41+0000",
-   "url": "https://business.facebook.com/latest/inbox/all?asset_id=110427318472531"
+   "pagina_key": "mexico",
+   "pagina": "Equilibrio Total México",
+   "no_leidos": 1,
+   "no_leidos_24h": 1,
+   "mas_antiguo": "2026-12-09T22:02:27+0000",
+   "url": "https://business.facebook.com/latest/inbox/all?asset_id=1090445990823612"
   }
  ]
 };
