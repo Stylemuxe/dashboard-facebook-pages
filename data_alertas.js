@@ -1,5 +1,5 @@
 window.ALERTAS_DATA = {
- "generado": "2026-12-08 22:13",
+ "generado": "2026-12-09 00:40",
  "ventanas": {
   "comentarios_dias": 90,
   "mensajes_dias": 90,
@@ -15,14 +15,14 @@ window.ALERTAS_DATA = {
   {
    "clave": "fb_comentarios",
    "nombre": "Comentarios de Facebook",
-   "revisados": 13332,
+   "revisados": 13327,
    "estado": "parcial",
-   "nota": "Faltó tiempo para 33 publicaciones con comentarios nuevos: se leen en la siguiente actualización"
+   "nota": "Faltó tiempo para 19 publicaciones con comentarios nuevos: se leen en la siguiente actualización"
   },
   {
    "clave": "ig_comentarios",
    "nombre": "Comentarios de Instagram",
-   "revisados": 308,
+   "revisados": 307,
    "estado": "parcial",
    "nota": "Faltó tiempo para 4 publicaciones con comentarios nuevos: se leen en la siguiente actualización"
   },
@@ -36,7 +36,7 @@ window.ALERTAS_DATA = {
   {
    "clave": "messenger",
    "nombre": "Mensajes de Messenger",
-   "revisados": 161,
+   "revisados": 160,
    "estado": "ok",
    "nota": null
   },
@@ -49,6 +49,22 @@ window.ALERTAS_DATA = {
   }
  ],
  "alertas": [
+  {
+   "id": "fbc_1048566604596552_3075345672802105",
+   "tipo": "comentario",
+   "red": "facebook",
+   "pagina_key": "equilibrio_total",
+   "pagina": "Equilibrio Total",
+   "pagina_id": "103426168998997",
+   "fecha": "2026-12-09T05:54:50+0000",
+   "texto": "A mí no me sirvió sólo fuí a perder mi dinero",
+   "categoria": "Resultado del tratamiento",
+   "nivel": "media",
+   "origen": "anuncio",
+   "url": "https://www.facebook.com/reel/4366624150266576/?comment_id=3075345672802105",
+   "respondida": false,
+   "oculto": false
+  },
   {
    "id": "fbc_122157372339112657_1878231283596694",
    "tipo": "comentario",
@@ -1319,20 +1335,20 @@ window.ALERTAS_DATA = {
   },
   "30": {
    "respondidas": 7,
-   "ocultas": 186
+   "ocultas": 187
   },
   "60": {
    "respondidas": 27,
-   "ocultas": 349
+   "ocultas": 348
   },
   "90": {
    "respondidas": 42,
-   "ocultas": 430
+   "ocultas": 431
   }
  },
  "atendidas_30d": {
   "respondidas": 7,
-  "ocultas": 186
+  "ocultas": 187
  },
  "chats_sin_leer": [
   {
@@ -1354,8 +1370,8 @@ window.ALERTAS_DATA = {
   {
    "pagina_key": "edomex",
    "pagina": "Equilibrio Total Edomex",
-   "no_leidos": 6,
-   "no_leidos_24h": 6,
+   "no_leidos": 7,
+   "no_leidos_24h": 7,
    "mas_antiguo": "2026-12-08T22:05:31+0000",
    "url": "https://business.facebook.com/latest/inbox/all?asset_id=110427318472531"
   },
