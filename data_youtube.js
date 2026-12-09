@@ -1,5 +1,5 @@
 window.YOUTUBE_DATA = {
- "generado": "2026-12-08 19:31",
+ "generado": "2026-12-08 20:13",
  "canales": {
   "equilibrio_total": {
    "nombre": "Equilibrio Total MX",
@@ -8,7 +8,7 @@ window.YOUTUBE_DATA = {
    "thumbnail": "https://yt3.ggpht.com/29LSxcHJOorUyrR0Aoz5TW4C_sUrwI6iLarJTG_f2pzFMhl2mrBxlhw91EY-MYKP0n5yi1Ip=s240-c-k-c0x00ffffff-no-rj",
    "seguidores": 8440,
    "vistas_totales": 2051151,
-   "video_count": 109,
+   "video_count": 110,
    "historial_seguidores": [
     {
      "fecha": "2026-08-17",
@@ -578,12 +578,22 @@ window.YOUTUBE_DATA = {
    ],
    "videos": [
     {
+     "id": "0HUxjgA_fPc",
+     "titulo": "¿Cuándo fue la última vez que te revisaste la planta de los pies?",
+     "fecha": "2026-12-09T01:43:48Z",
+     "miniatura": "https://i.ytimg.com/vi/0HUxjgA_fPc/mqdefault.jpg",
+     "url": "https://www.youtube.com/watch?v=0HUxjgA_fPc",
+     "vistas": 324,
+     "likes": 5,
+     "comentarios": 0
+    },
+    {
      "id": "jy2Qy0DmG9M",
      "titulo": "Levantarse de la cama no debería ser la parte más difícil del día.",
      "fecha": "2026-12-08T16:49:16Z",
      "miniatura": "https://i.ytimg.com/vi/jy2Qy0DmG9M/mqdefault.jpg",
      "url": "https://www.youtube.com/watch?v=jy2Qy0DmG9M",
-     "vistas": 642,
+     "vistas": 643,
      "likes": 5,
      "comentarios": 0
     },
@@ -643,7 +653,7 @@ window.YOUTUBE_DATA = {
      "fecha": "2026-12-02T03:00:04Z",
      "miniatura": "https://i.ytimg.com/vi/ux1LT4B6yvs/mqdefault.jpg",
      "url": "https://www.youtube.com/watch?v=ux1LT4B6yvs",
-     "vistas": 6205,
+     "vistas": 6227,
      "likes": 108,
      "comentarios": 0
     },
@@ -766,16 +776,6 @@ window.YOUTUBE_DATA = {
      "vistas": 124,
      "likes": 3,
      "comentarios": 0
-    },
-    {
-     "id": "clqy_gtFdRw",
-     "titulo": "Ejercicios de brazos para personas mayores 💪 |Movilidad y autonomía #ejercicioencasa",
-     "fecha": "2026-11-01T15:00:12Z",
-     "miniatura": "https://i.ytimg.com/vi/clqy_gtFdRw/mqdefault.jpg",
-     "url": "https://www.youtube.com/watch?v=clqy_gtFdRw",
-     "vistas": 2207,
-     "likes": 27,
-     "comentarios": 2
     }
    ]
   }
