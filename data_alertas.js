@@ -1,5 +1,5 @@
 window.ALERTAS_DATA = {
- "generado": "2026-12-09 09:41",
+ "generado": "2026-12-09 11:23",
  "ventanas": {
   "comentarios_dias": 90,
   "mensajes_dias": 90,
@@ -15,14 +15,14 @@ window.ALERTAS_DATA = {
   {
    "clave": "fb_comentarios",
    "nombre": "Comentarios de Facebook",
-   "revisados": 13394,
+   "revisados": 13398,
    "estado": "parcial",
-   "nota": "Faltó tiempo para 4 publicaciones con comentarios nuevos: se leen en la siguiente actualización"
+   "nota": "Faltó tiempo para 8 publicaciones con comentarios nuevos: se leen en la siguiente actualización"
   },
   {
    "clave": "ig_comentarios",
    "nombre": "Comentarios de Instagram",
-   "revisados": 309,
+   "revisados": 310,
    "estado": "parcial",
    "nota": "Faltó tiempo para 4 publicaciones con comentarios nuevos: se leen en la siguiente actualización"
   },
@@ -36,7 +36,7 @@ window.ALERTAS_DATA = {
   {
    "clave": "messenger",
    "nombre": "Mensajes de Messenger",
-   "revisados": 181,
+   "revisados": 202,
    "estado": "ok",
    "nota": null
   },
@@ -62,71 +62,6 @@ window.ALERTAS_DATA = {
    "nivel": "alta",
    "origen": "anuncio",
    "url": "https://www.facebook.com/reel/29445911908396917/?comment_id=1084754221345393",
-   "respondida": false,
-   "oculto": false
-  },
-  {
-   "id": "fbc_1158727980306715_2052927635391142",
-   "tipo": "comentario",
-   "red": "facebook",
-   "pagina_key": "edomex",
-   "pagina": "Equilibrio Total Edomex",
-   "pagina_id": "110427318472531",
-   "fecha": "2026-12-09T03:08:51+0000",
-   "texto": "Los de la sucursal de plaza neza en lugar de ayudarte te friegan más en mi experiencia después de 10 seciones me dejaron peor la atención no es personalizada atienden tres a la vez por eso no se concentran en tu mejoría  nada más gaste 6000 pesos a lo tonto si no me crees compruébalo tu mismo y te aseguro que te vas arrepentir",
-   "categoria": "Daño o negligencia",
-   "nivel": "alta",
-   "origen": "publicacion",
-   "url": "https://www.facebook.com/reel/1513030060688926/?comment_id=2052927635391142",
-   "respondida": false,
-   "oculto": false
-  },
-  {
-   "id": "igc_17962128234017902",
-   "tipo": "comentario",
-   "red": "instagram",
-   "pagina_key": "equilibrio_total",
-   "pagina": "Equilibrio Total",
-   "pagina_id": "103426168998997",
-   "fecha": "2026-12-09T03:03:25+0000",
-   "texto": "Yo fui y solo me cobraron y no me compuse",
-   "categoria": "Cobros",
-   "nivel": "media",
-   "origen": "anuncio",
-   "url": "https://www.instagram.com/p/Dgi0zqbMhkZ/",
-   "respondida": false,
-   "oculto": false,
-   "cuenta_ig": "17841461073417399"
-  },
-  {
-   "id": "fbc_1158732533639593_1167677126124585",
-   "tipo": "comentario",
-   "red": "facebook",
-   "pagina_key": "edomex",
-   "pagina": "Equilibrio Total Edomex",
-   "pagina_id": "110427318472531",
-   "fecha": "2026-12-08T19:56:55+0000",
-   "texto": "Ya envié mensaje pero no contestan",
-   "categoria": "No contestan / seguimiento",
-   "nivel": "media",
-   "origen": "publicacion",
-   "url": "https://www.facebook.com/reel/1672226280957549/?comment_id=1167677126124585",
-   "respondida": false,
-   "oculto": false
-  },
-  {
-   "id": "fbc_122157372339112657_1878231283596694",
-   "tipo": "comentario",
-   "red": "facebook",
-   "pagina_key": "autonomia",
-   "pagina": "Autonomía con Sentido",
-   "pagina_id": "930200630167541",
-   "fecha": "2026-12-08T19:47:36+0000",
-   "texto": "Creo que está muy caro 🫰",
-   "categoria": "Precio",
-   "nivel": "baja",
-   "origen": "anuncio",
-   "url": "https://www.facebook.com/reel/1502190775309788/?comment_id=1878231283596694",
    "respondida": false,
    "oculto": false
   },
@@ -1380,31 +1315,31 @@ window.ALERTAS_DATA = {
  "atendidas": {
   "7": {
    "respondidas": 0,
-   "ocultas": 52
+   "ocultas": 56
   },
   "30": {
    "respondidas": 7,
-   "ocultas": 191
+   "ocultas": 194
   },
   "60": {
    "respondidas": 27,
-   "ocultas": 356
+   "ocultas": 359
   },
   "90": {
    "respondidas": 42,
-   "ocultas": 439
+   "ocultas": 442
   }
  },
  "atendidas_30d": {
   "respondidas": 7,
-  "ocultas": 191
+  "ocultas": 194
  },
  "chats_sin_leer": [
   {
    "pagina_key": "beth",
    "pagina": "Ser Humano Beth",
-   "no_leidos": 2,
-   "no_leidos_24h": 1,
+   "no_leidos": 1,
+   "no_leidos_24h": 0,
    "mas_antiguo": "2026-12-05T01:33:53+0000",
    "url": "https://business.facebook.com/latest/inbox/all?asset_id=101140822565542"
   },
@@ -1415,22 +1350,6 @@ window.ALERTAS_DATA = {
    "no_leidos_24h": 1,
    "mas_antiguo": "2026-12-08T19:28:46+0000",
    "url": "https://business.facebook.com/latest/inbox/all?asset_id=1090445990823612"
-  },
-  {
-   "pagina_key": "edomex",
-   "pagina": "Equilibrio Total Edomex",
-   "no_leidos": 8,
-   "no_leidos_24h": 8,
-   "mas_antiguo": "2026-12-08T22:05:31+0000",
-   "url": "https://business.facebook.com/latest/inbox/all?asset_id=110427318472531"
-  },
-  {
-   "pagina_key": "reclutamiento",
-   "pagina": "Reclutamiento Equilibrio Total",
-   "no_leidos": 1,
-   "no_leidos_24h": 1,
-   "mas_antiguo": "2026-12-09T13:39:06+0000",
-   "url": "https://business.facebook.com/latest/inbox/all?asset_id=180328660730418"
   },
   {
    "pagina_key": "pachuca",
