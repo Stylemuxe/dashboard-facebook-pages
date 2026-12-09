@@ -1,5 +1,5 @@
 window.ALERTAS_DATA = {
- "generado": "2026-12-09 02:15",
+ "generado": "2026-12-09 03:13",
  "ventanas": {
   "comentarios_dias": 90,
   "mensajes_dias": 90,
@@ -15,9 +15,9 @@ window.ALERTAS_DATA = {
   {
    "clave": "fb_comentarios",
    "nombre": "Comentarios de Facebook",
-   "revisados": 13324,
-   "estado": "parcial",
-   "nota": "Faltó tiempo para 28 publicaciones con comentarios nuevos: se leen en la siguiente actualización"
+   "revisados": 13391,
+   "estado": "ok",
+   "nota": null
   },
   {
    "clave": "ig_comentarios",
@@ -62,6 +62,38 @@ window.ALERTAS_DATA = {
    "nivel": "media",
    "origen": "anuncio",
    "url": "https://www.facebook.com/reel/4366624150266576/?comment_id=3075345672802105",
+   "respondida": false,
+   "oculto": false
+  },
+  {
+   "id": "fbc_1158727980306715_2052927635391142",
+   "tipo": "comentario",
+   "red": "facebook",
+   "pagina_key": "edomex",
+   "pagina": "Equilibrio Total Edomex",
+   "pagina_id": "110427318472531",
+   "fecha": "2026-12-09T03:08:51+0000",
+   "texto": "Los de la sucursal de plaza neza en lugar de ayudarte te friegan más en mi experiencia después de 10 seciones me dejaron peor la atención no es personalizada atienden tres a la vez por eso no se concentran en tu mejoría  nada más gaste 6000 pesos a lo tonto si no me crees compruébalo tu mismo y te aseguro que te vas arrepentir",
+   "categoria": "Daño o negligencia",
+   "nivel": "alta",
+   "origen": "publicacion",
+   "url": "https://www.facebook.com/reel/1513030060688926/?comment_id=2052927635391142",
+   "respondida": false,
+   "oculto": false
+  },
+  {
+   "id": "fbc_1158732533639593_1167677126124585",
+   "tipo": "comentario",
+   "red": "facebook",
+   "pagina_key": "edomex",
+   "pagina": "Equilibrio Total Edomex",
+   "pagina_id": "110427318472531",
+   "fecha": "2026-12-08T19:56:55+0000",
+   "texto": "Ya envié mensaje pero no contestan",
+   "categoria": "No contestan / seguimiento",
+   "nivel": "media",
+   "origen": "publicacion",
+   "url": "https://www.facebook.com/reel/1672226280957549/?comment_id=1167677126124585",
    "respondida": false,
    "oculto": false
   },
@@ -1331,24 +1363,24 @@ window.ALERTAS_DATA = {
  "atendidas": {
   "7": {
    "respondidas": 0,
-   "ocultas": 44
+   "ocultas": 50
   },
   "30": {
    "respondidas": 7,
-   "ocultas": 187
+   "ocultas": 193
   },
   "60": {
    "respondidas": 27,
-   "ocultas": 348
+   "ocultas": 354
   },
   "90": {
    "respondidas": 42,
-   "ocultas": 431
+   "ocultas": 437
   }
  },
  "atendidas_30d": {
   "respondidas": 7,
-  "ocultas": 187
+  "ocultas": 193
  },
  "chats_sin_leer": [
   {
