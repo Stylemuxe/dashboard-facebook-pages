@@ -1,5 +1,5 @@
 window.ALERTAS_DATA = {
- "generado": "2026-12-09 11:23",
+ "generado": "2026-12-09 12:11",
  "ventanas": {
   "comentarios_dias": 90,
   "mensajes_dias": 90,
@@ -15,9 +15,9 @@ window.ALERTAS_DATA = {
   {
    "clave": "fb_comentarios",
    "nombre": "Comentarios de Facebook",
-   "revisados": 13398,
+   "revisados": 13400,
    "estado": "parcial",
-   "nota": "Faltó tiempo para 8 publicaciones con comentarios nuevos: se leen en la siguiente actualización"
+   "nota": "Faltó tiempo para 9 publicaciones con comentarios nuevos: se leen en la siguiente actualización"
   },
   {
    "clave": "ig_comentarios",
@@ -50,22 +50,6 @@ window.ALERTAS_DATA = {
  ],
  "alertas": [
   {
-   "id": "fbc_1156633897123155_1084754221345393",
-   "tipo": "comentario",
-   "red": "facebook",
-   "pagina_key": "equilibrio_total",
-   "pagina": "Equilibrio Total",
-   "pagina_id": "103426168998997",
-   "fecha": "2026-12-09T15:19:56+0000",
-   "texto": "Dónde puedo poner mi denuncia de un taller fuera en la calle",
-   "categoria": "Legal",
-   "nivel": "alta",
-   "origen": "anuncio",
-   "url": "https://www.facebook.com/reel/29445911908396917/?comment_id=1084754221345393",
-   "respondida": false,
-   "oculto": false
-  },
-  {
    "id": "fbc_122232121994354647_29298710956498564",
    "tipo": "comentario",
    "red": "facebook",
@@ -82,38 +66,6 @@ window.ALERTAS_DATA = {
    "oculto": false
   },
   {
-   "id": "fbc_122126592291335379_1846437523236826",
-   "tipo": "comentario",
-   "red": "facebook",
-   "pagina_key": "mexico",
-   "pagina": "Equilibrio Total México",
-   "pagina_id": "1090445990823612",
-   "fecha": "2026-12-08T14:40:23+0000",
-   "texto": "No más roban ni curan las rodillas",
-   "categoria": "Fraude o engaño",
-   "nivel": "alta",
-   "origen": "anuncio",
-   "url": "https://www.facebook.com/reel/4994318547502192/?comment_id=1846437523236826",
-   "respondida": false,
-   "oculto": false
-  },
-  {
-   "id": "fbc_122121006135335379_1708682400757163",
-   "tipo": "comentario",
-   "red": "facebook",
-   "pagina_key": "mexico",
-   "pagina": "Equilibrio Total México",
-   "pagina_id": "1090445990823612",
-   "fecha": "2026-12-08T01:34:12+0000",
-   "texto": "Carísima la consulta y eso te lo diagnóstica también un reumatólogo o incluso tu nefrólogo después del trasplante.",
-   "categoria": "Precio",
-   "nivel": "baja",
-   "origen": "anuncio",
-   "url": "https://www.facebook.com/122122446681335379/posts/122121006135335379?comment_id=1708682400757163",
-   "respondida": false,
-   "oculto": false
-  },
-  {
    "id": "fbc_1097872086332960_1636966771520829",
    "tipo": "comentario",
    "red": "facebook",
@@ -126,22 +78,6 @@ window.ALERTAS_DATA = {
    "nivel": "alta",
    "origen": "anuncio",
    "url": "https://www.facebook.com/reel/930938563070848/?comment_id=1636966771520829",
-   "respondida": false,
-   "oculto": false
-  },
-  {
-   "id": "fbc_122109085227335379_1839658213741935",
-   "tipo": "comentario",
-   "red": "facebook",
-   "pagina_key": "mexico",
-   "pagina": "Equilibrio Total México",
-   "pagina_id": "1090445990823612",
-   "fecha": "2026-12-07T20:11:20+0000",
-   "texto": "Yo fui y no me sirvió y escarisimo",
-   "categoria": "Resultado del tratamiento",
-   "nivel": "media",
-   "origen": "anuncio",
-   "url": "https://www.facebook.com/reel/1003736309212616/?comment_id=1839658213741935",
    "respondida": false,
    "oculto": false
   },
@@ -1315,24 +1251,24 @@ window.ALERTAS_DATA = {
  "atendidas": {
   "7": {
    "respondidas": 0,
-   "ocultas": 56
+   "ocultas": 62
   },
   "30": {
    "respondidas": 7,
-   "ocultas": 194
+   "ocultas": 200
   },
   "60": {
    "respondidas": 27,
-   "ocultas": 359
+   "ocultas": 365
   },
   "90": {
    "respondidas": 42,
-   "ocultas": 442
+   "ocultas": 448
   }
  },
  "atendidas_30d": {
   "respondidas": 7,
-  "ocultas": 194
+  "ocultas": 200
  },
  "chats_sin_leer": [
   {
@@ -1358,6 +1294,14 @@ window.ALERTAS_DATA = {
    "no_leidos_24h": 1,
    "mas_antiguo": "2026-12-09T14:35:25+0000",
    "url": "https://business.facebook.com/latest/inbox/all?asset_id=340314712498666"
+  },
+  {
+   "pagina_key": "edomex",
+   "pagina": "Equilibrio Total Edomex",
+   "no_leidos": 1,
+   "no_leidos_24h": 1,
+   "mas_antiguo": "2026-12-09T17:57:31+0000",
+   "url": "https://business.facebook.com/latest/inbox/all?asset_id=110427318472531"
   }
  ]
 };
