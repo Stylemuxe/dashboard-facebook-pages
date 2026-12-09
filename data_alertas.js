@@ -1,5 +1,5 @@
 window.ALERTAS_DATA = {
- "generado": "2026-12-09 12:11",
+ "generado": "2026-12-09 13:13",
  "ventanas": {
   "comentarios_dias": 90,
   "mensajes_dias": 90,
@@ -15,9 +15,9 @@ window.ALERTAS_DATA = {
   {
    "clave": "fb_comentarios",
    "nombre": "Comentarios de Facebook",
-   "revisados": 13400,
+   "revisados": 13408,
    "estado": "parcial",
-   "nota": "Faltó tiempo para 9 publicaciones con comentarios nuevos: se leen en la siguiente actualización"
+   "nota": "Faltó tiempo para 8 publicaciones con comentarios nuevos: se leen en la siguiente actualización"
   },
   {
    "clave": "ig_comentarios",
@@ -36,7 +36,7 @@ window.ALERTAS_DATA = {
   {
    "clave": "messenger",
    "nombre": "Mensajes de Messenger",
-   "revisados": 202,
+   "revisados": 203,
    "estado": "ok",
    "nota": null
   },
@@ -49,38 +49,6 @@ window.ALERTAS_DATA = {
   }
  ],
  "alertas": [
-  {
-   "id": "fbc_122232121994354647_29298710956498564",
-   "tipo": "comentario",
-   "red": "facebook",
-   "pagina_key": "pachuca",
-   "pagina": "Equilibrio Total Pachuca",
-   "pagina_id": "340314712498666",
-   "fecha": "2026-12-08T17:45:46+0000",
-   "texto": "No lo recomiendo no es lo que Anuncian",
-   "categoria": "Trato / atención",
-   "nivel": "media",
-   "origen": "publicacion",
-   "url": "https://www.facebook.com/reel/2631846347323182/?comment_id=29298710956498564",
-   "respondida": false,
-   "oculto": false
-  },
-  {
-   "id": "fbc_1097872086332960_1636966771520829",
-   "tipo": "comentario",
-   "red": "facebook",
-   "pagina_key": "beth",
-   "pagina": "Ser Humano Beth",
-   "pagina_id": "101140822565542",
-   "fecha": "2026-12-07T22:12:42+0000",
-   "texto": "Es mentira no te ayudan en nada yo yebe Ami esposa eya tiene lo de la asiática y te ablan muy bonito para k caigas en su juego yo le pagué un paquete de 10 secciones y yebaba 5 secciones y nada de mejoría a lugar de ayudarla me la jodieron más según especialistas k disque licenciados  pero es puro chantaje no caigan en su juego",
-   "categoria": "Fraude o engaño",
-   "nivel": "alta",
-   "origen": "anuncio",
-   "url": "https://www.facebook.com/reel/930938563070848/?comment_id=1636966771520829",
-   "respondida": false,
-   "oculto": false
-  },
   {
    "id": "msg_ad26a718cc9d",
    "tipo": "mensaje",
@@ -1251,24 +1219,24 @@ window.ALERTAS_DATA = {
  "atendidas": {
   "7": {
    "respondidas": 0,
-   "ocultas": 62
+   "ocultas": 65
   },
   "30": {
    "respondidas": 7,
-   "ocultas": 200
+   "ocultas": 203
   },
   "60": {
    "respondidas": 27,
-   "ocultas": 365
+   "ocultas": 367
   },
   "90": {
    "respondidas": 42,
-   "ocultas": 448
+   "ocultas": 451
   }
  },
  "atendidas_30d": {
   "respondidas": 7,
-  "ocultas": 200
+  "ocultas": 203
  },
  "chats_sin_leer": [
   {
@@ -1278,30 +1246,6 @@ window.ALERTAS_DATA = {
    "no_leidos_24h": 0,
    "mas_antiguo": "2026-12-05T01:33:53+0000",
    "url": "https://business.facebook.com/latest/inbox/all?asset_id=101140822565542"
-  },
-  {
-   "pagina_key": "mexico",
-   "pagina": "Equilibrio Total México",
-   "no_leidos": 1,
-   "no_leidos_24h": 1,
-   "mas_antiguo": "2026-12-08T19:28:46+0000",
-   "url": "https://business.facebook.com/latest/inbox/all?asset_id=1090445990823612"
-  },
-  {
-   "pagina_key": "pachuca",
-   "pagina": "Equilibrio Total Pachuca",
-   "no_leidos": 1,
-   "no_leidos_24h": 1,
-   "mas_antiguo": "2026-12-09T14:35:25+0000",
-   "url": "https://business.facebook.com/latest/inbox/all?asset_id=340314712498666"
-  },
-  {
-   "pagina_key": "edomex",
-   "pagina": "Equilibrio Total Edomex",
-   "no_leidos": 1,
-   "no_leidos_24h": 1,
-   "mas_antiguo": "2026-12-09T17:57:31+0000",
-   "url": "https://business.facebook.com/latest/inbox/all?asset_id=110427318472531"
   }
  ]
 };
