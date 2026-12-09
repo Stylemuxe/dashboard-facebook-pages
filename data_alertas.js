@@ -1,5 +1,5 @@
 window.ALERTAS_DATA = {
- "generado": "2026-12-09 09:16",
+ "generado": "2026-12-09 09:41",
  "ventanas": {
   "comentarios_dias": 90,
   "mensajes_dias": 90,
@@ -15,7 +15,7 @@ window.ALERTAS_DATA = {
   {
    "clave": "fb_comentarios",
    "nombre": "Comentarios de Facebook",
-   "revisados": 13396,
+   "revisados": 13394,
    "estado": "parcial",
    "nota": "Faltó tiempo para 4 publicaciones con comentarios nuevos: se leen en la siguiente actualización"
   },
@@ -36,7 +36,7 @@ window.ALERTAS_DATA = {
   {
    "clave": "messenger",
    "nombre": "Mensajes de Messenger",
-   "revisados": 169,
+   "revisados": 181,
    "estado": "ok",
    "nota": null
   },
@@ -50,34 +50,18 @@ window.ALERTAS_DATA = {
  ],
  "alertas": [
   {
-   "id": "fbc_1130471086406103_1773103437095408",
+   "id": "fbc_1156633897123155_1084754221345393",
    "tipo": "comentario",
    "red": "facebook",
    "pagina_key": "equilibrio_total",
    "pagina": "Equilibrio Total",
    "pagina_id": "103426168998997",
-   "fecha": "2026-12-09T14:24:32+0000",
-   "texto": "Ani nomás me estafaron no me dieron la terapia completa por diez minutos tarde me citaron otro día y al otro día fue media hora de terapia",
-   "categoria": "Fraude o engaño",
+   "fecha": "2026-12-09T15:19:56+0000",
+   "texto": "Dónde puedo poner mi denuncia de un taller fuera en la calle",
+   "categoria": "Legal",
    "nivel": "alta",
    "origen": "anuncio",
-   "url": "https://www.facebook.com/reel/4032522550389768/?comment_id=1773103437095408",
-   "respondida": false,
-   "oculto": false
-  },
-  {
-   "id": "fbc_1048566604596552_3075345672802105",
-   "tipo": "comentario",
-   "red": "facebook",
-   "pagina_key": "equilibrio_total",
-   "pagina": "Equilibrio Total",
-   "pagina_id": "103426168998997",
-   "fecha": "2026-12-09T05:54:50+0000",
-   "texto": "A mí no me sirvió sólo fuí a perder mi dinero",
-   "categoria": "Resultado del tratamiento",
-   "nivel": "media",
-   "origen": "anuncio",
-   "url": "https://www.facebook.com/reel/4366624150266576/?comment_id=3075345672802105",
+   "url": "https://www.facebook.com/reel/29445911908396917/?comment_id=1084754221345393",
    "respondida": false,
    "oculto": false
   },
@@ -1396,31 +1380,31 @@ window.ALERTAS_DATA = {
  "atendidas": {
   "7": {
    "respondidas": 0,
-   "ocultas": 50
+   "ocultas": 52
   },
   "30": {
    "respondidas": 7,
-   "ocultas": 189
+   "ocultas": 191
   },
   "60": {
    "respondidas": 27,
-   "ocultas": 354
+   "ocultas": 356
   },
   "90": {
    "respondidas": 42,
-   "ocultas": 437
+   "ocultas": 439
   }
  },
  "atendidas_30d": {
   "respondidas": 7,
-  "ocultas": 189
+  "ocultas": 191
  },
  "chats_sin_leer": [
   {
    "pagina_key": "beth",
    "pagina": "Ser Humano Beth",
-   "no_leidos": 1,
-   "no_leidos_24h": 0,
+   "no_leidos": 2,
+   "no_leidos_24h": 1,
    "mas_antiguo": "2026-12-05T01:33:53+0000",
    "url": "https://business.facebook.com/latest/inbox/all?asset_id=101140822565542"
   },
