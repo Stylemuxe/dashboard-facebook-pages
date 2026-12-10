@@ -1,5 +1,5 @@
 window.YOUTUBE_DATA = {
- "generado": "2026-12-10 13:13",
+ "generado": "2026-12-10 14:14",
  "canales": {
   "equilibrio_total": {
    "nombre": "Equilibrio Total MX",
@@ -8,7 +8,7 @@ window.YOUTUBE_DATA = {
    "thumbnail": "https://yt3.ggpht.com/29LSxcHJOorUyrR0Aoz5TW4C_sUrwI6iLarJTG_f2pzFMhl2mrBxlhw91EY-MYKP0n5yi1Ip=s240-c-k-c0x00ffffff-no-rj",
    "seguidores": 8450,
    "vistas_totales": 2055463,
-   "video_count": 110,
+   "video_count": 111,
    "historial_seguidores": [
     {
      "fecha": "2026-08-17",
@@ -588,12 +588,22 @@ window.YOUTUBE_DATA = {
    ],
    "videos": [
     {
+     "id": "TIaTAaKG8nU",
+     "titulo": "Si vas a viajar esta navidad, ¡Este video te interesa! 🚗",
+     "fecha": "2026-12-10T19:24:53Z",
+     "miniatura": "https://i.ytimg.com/vi/TIaTAaKG8nU/mqdefault.jpg",
+     "url": "https://www.youtube.com/watch?v=TIaTAaKG8nU",
+     "vistas": 422,
+     "likes": 5,
+     "comentarios": 0
+    },
+    {
      "id": "0HUxjgA_fPc",
      "titulo": "¿Cuándo fue la última vez que te revisaste la planta de los pies?",
      "fecha": "2026-12-09T01:43:48Z",
      "miniatura": "https://i.ytimg.com/vi/0HUxjgA_fPc/mqdefault.jpg",
      "url": "https://www.youtube.com/watch?v=0HUxjgA_fPc",
-     "vistas": 1118,
+     "vistas": 1126,
      "likes": 22,
      "comentarios": 0
     },
@@ -603,7 +613,7 @@ window.YOUTUBE_DATA = {
      "fecha": "2026-12-08T16:49:16Z",
      "miniatura": "https://i.ytimg.com/vi/jy2Qy0DmG9M/mqdefault.jpg",
      "url": "https://www.youtube.com/watch?v=jy2Qy0DmG9M",
-     "vistas": 872,
+     "vistas": 875,
      "likes": 8,
      "comentarios": 0
     },
@@ -613,7 +623,7 @@ window.YOUTUBE_DATA = {
      "fecha": "2026-12-07T23:31:23Z",
      "miniatura": "https://i.ytimg.com/vi/aNAtZnr1X48/mqdefault.jpg",
      "url": "https://www.youtube.com/watch?v=aNAtZnr1X48",
-     "vistas": 37,
+     "vistas": 39,
      "likes": 1,
      "comentarios": 0
     },
@@ -663,7 +673,7 @@ window.YOUTUBE_DATA = {
      "fecha": "2026-12-02T03:00:04Z",
      "miniatura": "https://i.ytimg.com/vi/ux1LT4B6yvs/mqdefault.jpg",
      "url": "https://www.youtube.com/watch?v=ux1LT4B6yvs",
-     "vistas": 6416,
+     "vistas": 6420,
      "likes": 108,
      "comentarios": 0
     },
@@ -713,7 +723,7 @@ window.YOUTUBE_DATA = {
      "fecha": "2026-11-25T01:40:46Z",
      "miniatura": "https://i.ytimg.com/vi/tPoZoRFFUdc/mqdefault.jpg",
      "url": "https://www.youtube.com/watch?v=tPoZoRFFUdc",
-     "vistas": 153779,
+     "vistas": 153784,
      "likes": 2050,
      "comentarios": 16
     },
@@ -753,7 +763,7 @@ window.YOUTUBE_DATA = {
      "fecha": "2026-11-13T23:02:19Z",
      "miniatura": "https://i.ytimg.com/vi/1HLp9gBeyjU/mqdefault.jpg",
      "url": "https://www.youtube.com/watch?v=1HLp9gBeyjU",
-     "vistas": 1563,
+     "vistas": 1566,
      "likes": 60,
      "comentarios": 0
     },
@@ -774,16 +784,6 @@ window.YOUTUBE_DATA = {
      "miniatura": "https://i.ytimg.com/vi/zQsZR3Kz8BM/mqdefault.jpg",
      "url": "https://www.youtube.com/watch?v=zQsZR3Kz8BM",
      "vistas": 666,
-     "likes": 3,
-     "comentarios": 0
-    },
-    {
-     "id": "6voM94ThUFg",
-     "titulo": "El dolor no me dejaba trabajar | Así fue su tratamiento",
-     "fecha": "2026-11-11T00:40:49Z",
-     "miniatura": "https://i.ytimg.com/vi/6voM94ThUFg/mqdefault.jpg",
-     "url": "https://www.youtube.com/watch?v=6voM94ThUFg",
-     "vistas": 135,
      "likes": 3,
      "comentarios": 0
     }
