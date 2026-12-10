@@ -1,5 +1,5 @@
 window.ALERTAS_DATA = {
- "generado": "2026-12-10 00:14",
+ "generado": "2026-12-10 00:40",
  "ventanas": {
   "comentarios_dias": 90,
   "mensajes_dias": 90,
@@ -22,7 +22,7 @@ window.ALERTAS_DATA = {
   {
    "clave": "ig_comentarios",
    "nombre": "Comentarios de Instagram",
-   "revisados": 315,
+   "revisados": 316,
    "estado": "parcial",
    "nota": "Faltó tiempo para 6 publicaciones con comentarios nuevos: se leen en la siguiente actualización"
   },
@@ -36,7 +36,7 @@ window.ALERTAS_DATA = {
   {
    "clave": "messenger",
    "nombre": "Mensajes de Messenger",
-   "revisados": 208,
+   "revisados": 209,
    "estado": "ok",
    "nota": null
   },
@@ -49,6 +49,39 @@ window.ALERTAS_DATA = {
   }
  ],
  "alertas": [
+  {
+   "id": "igc_18626054512067438",
+   "tipo": "comentario",
+   "red": "instagram",
+   "pagina_key": "equilibrio_total",
+   "pagina": "Equilibrio Total",
+   "pagina_id": "103426168998997",
+   "fecha": "2026-12-10T06:28:09+0000",
+   "texto": "No vayan, puro pdj va ahí",
+   "categoria": "Trato / atención",
+   "nivel": "media",
+   "origen": "anuncio",
+   "url": "https://www.instagram.com/p/Df5LzolMfu7/",
+   "respondida": false,
+   "oculto": false,
+   "cuenta_ig": "17841461073417399"
+  },
+  {
+   "id": "fbc_1090197170433495_1362486265935476",
+   "tipo": "comentario",
+   "red": "facebook",
+   "pagina_key": "equilibrio_total",
+   "pagina": "Equilibrio Total",
+   "pagina_id": "103426168998997",
+   "fecha": "2026-12-10T06:07:39+0000",
+   "texto": "No me gustó... No me realizaron pruebas de postura, y de inicio me pusieron acupuntura solo en los pies aunque también llevaba mucho dolor en la cadera y cuello... No vuelvo a ir, la última sesión (segunda) me sentí muy mal de mi sistema nervioso y no logré dormir ... Aclaro que fue en Coacalco.",
+   "categoria": "Trato / atención",
+   "nivel": "media",
+   "origen": "anuncio",
+   "url": "https://www.facebook.com/reel/1442964783834040/?comment_id=1362486265935476",
+   "respondida": false,
+   "oculto": false
+  },
   {
    "id": "fbc_122232005384354647_1180350171000229",
    "tipo": "comentario",
@@ -1286,6 +1319,14 @@ window.ALERTAS_DATA = {
    "no_leidos_24h": 1,
    "mas_antiguo": "2026-12-10T03:45:29+0000",
    "url": "https://business.facebook.com/latest/inbox/all?asset_id=369505499570832"
+  },
+  {
+   "pagina_key": "autonomia",
+   "pagina": "Autonomía con Sentido",
+   "no_leidos": 1,
+   "no_leidos_24h": 1,
+   "mas_antiguo": "2026-12-10T06:27:03+0000",
+   "url": "https://business.facebook.com/latest/inbox/all?asset_id=930200630167541"
   }
  ]
 };
