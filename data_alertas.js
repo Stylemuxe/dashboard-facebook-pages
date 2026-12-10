@@ -1,5 +1,5 @@
 window.ALERTAS_DATA = {
- "generado": "2026-12-10 01:13",
+ "generado": "2026-12-10 02:14",
  "ventanas": {
   "comentarios_dias": 90,
   "mensajes_dias": 90,
@@ -36,7 +36,7 @@ window.ALERTAS_DATA = {
   {
    "clave": "messenger",
    "nombre": "Mensajes de Messenger",
-   "revisados": 209,
+   "revisados": 208,
    "estado": "ok",
    "nota": null
   },
@@ -1256,7 +1256,7 @@ window.ALERTAS_DATA = {
   },
   "30": {
    "respondidas": 7,
-   "ocultas": 198
+   "ocultas": 197
   },
   "60": {
    "respondidas": 27,
@@ -1269,7 +1269,7 @@ window.ALERTAS_DATA = {
  },
  "atendidas_30d": {
   "respondidas": 7,
-  "ocultas": 198
+  "ocultas": 197
  },
  "chats_sin_leer": [
   {
