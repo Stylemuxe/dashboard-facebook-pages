@@ -1,5 +1,5 @@
 window.ALERTAS_DATA = {
- "generado": "2026-12-10 12:15",
+ "generado": "2026-12-10 13:13",
  "ventanas": {
   "comentarios_dias": 90,
   "mensajes_dias": 90,
@@ -15,7 +15,7 @@ window.ALERTAS_DATA = {
   {
    "clave": "fb_comentarios",
    "nombre": "Comentarios de Facebook",
-   "revisados": 13371,
+   "revisados": 13369,
    "estado": "parcial",
    "nota": "Faltó tiempo para 17 publicaciones con comentarios nuevos: se leen en la siguiente actualización"
   },
@@ -36,7 +36,7 @@ window.ALERTAS_DATA = {
   {
    "clave": "messenger",
    "nombre": "Mensajes de Messenger",
-   "revisados": 233,
+   "revisados": 234,
    "estado": "ok",
    "nota": null
   },
