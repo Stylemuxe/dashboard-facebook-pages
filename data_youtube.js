@@ -1,5 +1,5 @@
 window.YOUTUBE_DATA = {
- "generado": "2026-12-10 16:20",
+ "generado": "2026-12-10 16:46",
  "canales": {
   "equilibrio_total": {
    "nombre": "Equilibrio Total MX",
@@ -8,7 +8,7 @@ window.YOUTUBE_DATA = {
    "thumbnail": "https://yt3.ggpht.com/29LSxcHJOorUyrR0Aoz5TW4C_sUrwI6iLarJTG_f2pzFMhl2mrBxlhw91EY-MYKP0n5yi1Ip=s240-c-k-c0x00ffffff-no-rj",
    "seguidores": 8450,
    "vistas_totales": 2055463,
-   "video_count": 111,
+   "video_count": 112,
    "historial_seguidores": [
     {
      "fecha": "2026-08-17",
@@ -588,12 +588,22 @@ window.YOUTUBE_DATA = {
    ],
    "videos": [
     {
+     "id": "bC57ADrA1Mk",
+     "titulo": "¿No sabes como llegar a Equilibrio Total?",
+     "fecha": "2026-12-10T22:35:25Z",
+     "miniatura": "https://i.ytimg.com/vi/bC57ADrA1Mk/mqdefault.jpg",
+     "url": "https://www.youtube.com/watch?v=bC57ADrA1Mk",
+     "vistas": 172,
+     "likes": 1,
+     "comentarios": 0
+    },
+    {
      "id": "TIaTAaKG8nU",
      "titulo": "Si vas a viajar esta navidad, ¡Este video te interesa! 🚗",
      "fecha": "2026-12-10T19:24:53Z",
      "miniatura": "https://i.ytimg.com/vi/TIaTAaKG8nU/mqdefault.jpg",
      "url": "https://www.youtube.com/watch?v=TIaTAaKG8nU",
-     "vistas": 540,
+     "vistas": 559,
      "likes": 5,
      "comentarios": 0
     },
@@ -603,7 +613,7 @@ window.YOUTUBE_DATA = {
      "fecha": "2026-12-09T01:43:48Z",
      "miniatura": "https://i.ytimg.com/vi/0HUxjgA_fPc/mqdefault.jpg",
      "url": "https://www.youtube.com/watch?v=0HUxjgA_fPc",
-     "vistas": 1126,
+     "vistas": 1138,
      "likes": 22,
      "comentarios": 0
     },
@@ -723,7 +733,7 @@ window.YOUTUBE_DATA = {
      "fecha": "2026-11-25T01:40:46Z",
      "miniatura": "https://i.ytimg.com/vi/tPoZoRFFUdc/mqdefault.jpg",
      "url": "https://www.youtube.com/watch?v=tPoZoRFFUdc",
-     "vistas": 153784,
+     "vistas": 153788,
      "likes": 2050,
      "comentarios": 16
     },
@@ -775,16 +785,6 @@ window.YOUTUBE_DATA = {
      "url": "https://www.youtube.com/watch?v=3K1fuhTHfnY",
      "vistas": 275,
      "likes": 4,
-     "comentarios": 0
-    },
-    {
-     "id": "zQsZR3Kz8BM",
-     "titulo": "No podía levantar el brazo | Así fue su tratamiento",
-     "fecha": "2026-11-11T00:43:58Z",
-     "miniatura": "https://i.ytimg.com/vi/zQsZR3Kz8BM/mqdefault.jpg",
-     "url": "https://www.youtube.com/watch?v=zQsZR3Kz8BM",
-     "vistas": 666,
-     "likes": 3,
      "comentarios": 0
     }
    ]
