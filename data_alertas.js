@@ -1,5 +1,5 @@
 window.ALERTAS_DATA = {
- "generado": "2026-12-11 14:16",
+ "generado": "2026-12-11 15:18",
  "ventanas": {
   "comentarios_dias": 90,
   "mensajes_dias": 90,
@@ -15,9 +15,9 @@ window.ALERTAS_DATA = {
   {
    "clave": "fb_comentarios",
    "nombre": "Comentarios de Facebook",
-   "revisados": 13399,
+   "revisados": 13390,
    "estado": "parcial",
-   "nota": "Faltó tiempo para 48 publicaciones con comentarios nuevos: se leen en la siguiente actualización"
+   "nota": "No se pudo leer: Equilibrio Total Querétaro"
   },
   {
    "clave": "ig_comentarios",
@@ -36,7 +36,7 @@ window.ALERTAS_DATA = {
   {
    "clave": "messenger",
    "nombre": "Mensajes de Messenger",
-   "revisados": 239,
+   "revisados": 240,
    "estado": "ok",
    "nota": null
   },
@@ -1295,8 +1295,8 @@ window.ALERTAS_DATA = {
   {
    "pagina_key": "mexico",
    "pagina": "Equilibrio Total México",
-   "no_leidos": 1,
-   "no_leidos_24h": 1,
+   "no_leidos": 2,
+   "no_leidos_24h": 2,
    "mas_antiguo": "2026-12-11T01:42:46+0000",
    "url": "https://business.facebook.com/latest/inbox/all?asset_id=1090445990823612"
   },
