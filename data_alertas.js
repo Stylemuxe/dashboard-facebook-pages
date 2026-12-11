@@ -1,5 +1,5 @@
 window.ALERTAS_DATA = {
- "generado": "2026-12-10 18:10",
+ "generado": "2026-12-11 08:44",
  "ventanas": {
   "comentarios_dias": 90,
   "mensajes_dias": 90,
@@ -15,30 +15,30 @@ window.ALERTAS_DATA = {
   {
    "clave": "fb_comentarios",
    "nombre": "Comentarios de Facebook",
-   "revisados": 13371,
+   "revisados": 13374,
    "estado": "parcial",
-   "nota": "No se pudo leer: Equilibrio Total, Ser Humano Beth"
+   "nota": "Faltó tiempo para 30 publicaciones con comentarios nuevos: se leen en la siguiente actualización"
   },
   {
    "clave": "ig_comentarios",
    "nombre": "Comentarios de Instagram",
-   "revisados": 324,
+   "revisados": 325,
    "estado": "parcial",
-   "nota": "No se pudo leer: Equilibrio Total, Ser Humano Beth"
+   "nota": "Faltó tiempo para 7 publicaciones con comentarios nuevos: se leen en la siguiente actualización"
   },
   {
    "clave": "fb_resenas",
    "nombre": "Reseñas de Facebook",
-   "revisados": 1,
-   "estado": "parcial",
-   "nota": "No se pudo leer: Equilibrio Total, Ser Humano Beth"
+   "revisados": 2,
+   "estado": "ok",
+   "nota": null
   },
   {
    "clave": "messenger",
    "nombre": "Mensajes de Messenger",
-   "revisados": 144,
-   "estado": "parcial",
-   "nota": "No se pudo leer: Equilibrio Total, Ser Humano Beth"
+   "revisados": 242,
+   "estado": "ok",
+   "nota": null
   },
   {
    "clave": "google",
@@ -49,6 +49,22 @@ window.ALERTAS_DATA = {
   }
  ],
  "alertas": [
+  {
+   "id": "fbc_1162230836563751_2937224926640459",
+   "tipo": "comentario",
+   "red": "facebook",
+   "pagina_key": "beth",
+   "pagina": "Ser Humano Beth",
+   "pagina_id": "101140822565542",
+   "fecha": "2026-12-11T13:34:28+0000",
+   "texto": "Hola no caigan en su juego te ablan muy bonito según te asen una valoración según especialistas licenciados pero puro charlatan según en su valoración te dicen k necesitas un tratamiento de 10 secciones para sacarte dinero yo yebe Ami esposa por lo de la asiática y yebaba 5 secciones y nunca bi mejoría al contrario a lugar de ayudarla la perjudicaron más y no soy el único k an chantajeado  no caig",
+   "categoria": "Fraude o engaño",
+   "nivel": "alta",
+   "origen": "anuncio",
+   "url": "https://www.facebook.com/reel/1463083059362217/?comment_id=2937224926640459",
+   "respondida": false,
+   "oculto": false
+  },
   {
    "id": "fbc_122242080344373437_1752884982833908",
    "tipo": "comentario",
@@ -80,8 +96,7 @@ window.ALERTAS_DATA = {
    "url": "https://www.instagram.com/p/Df5LzolMfu7/",
    "respondida": false,
    "oculto": false,
-   "cuenta_ig": "17841461073417399",
-   "desactualizada": true
+   "cuenta_ig": "17841461073417399"
   },
   {
    "id": "fbc_1090197170433495_1362486265935476",
@@ -97,8 +112,7 @@ window.ALERTAS_DATA = {
    "origen": "anuncio",
    "url": "https://www.facebook.com/reel/1442964783834040/?comment_id=1362486265935476",
    "respondida": false,
-   "oculto": false,
-   "desactualizada": true
+   "oculto": false
   },
   {
    "id": "fbc_122232005384354647_1180350171000229",
@@ -146,8 +160,7 @@ window.ALERTAS_DATA = {
    "origen": null,
    "url": "https://business.facebook.com/latest/inbox/all?asset_id=103426168998997",
    "respondida": false,
-   "oculto": false,
-   "desactualizada": true
+   "oculto": false
   },
   {
    "id": "fbc_122224862894369554_1143442261605538",
@@ -211,8 +224,7 @@ window.ALERTAS_DATA = {
    "origen": null,
    "url": "https://business.facebook.com/latest/inbox/all?asset_id=103426168998997",
    "respondida": false,
-   "oculto": false,
-   "desactualizada": true
+   "oculto": false
   },
   {
    "id": "msg_524fa040bacc",
@@ -228,8 +240,7 @@ window.ALERTAS_DATA = {
    "origen": null,
    "url": "https://business.facebook.com/latest/inbox/all?asset_id=101140822565542",
    "respondida": false,
-   "oculto": false,
-   "desactualizada": true
+   "oculto": false
   },
   {
    "id": "gr_018930dd23cf0ddb",
@@ -518,8 +529,7 @@ window.ALERTAS_DATA = {
    "origen": "publicacion",
    "url": "https://www.facebook.com/reel/1456524539908955/?comment_id=1800011317708896",
    "respondida": false,
-   "oculto": false,
-   "desactualizada": true
+   "oculto": false
   },
   {
    "id": "msg_9be0ca5fb4a6",
@@ -640,8 +650,7 @@ window.ALERTAS_DATA = {
    "origen": "anuncio",
    "url": "https://www.facebook.com/reel/2025112651532536/?comment_id=2018208366229360",
    "respondida": false,
-   "oculto": false,
-   "desactualizada": true
+   "oculto": false
   },
   {
    "id": "fbc_1106762378777264_1095941673221853",
@@ -657,8 +666,7 @@ window.ALERTAS_DATA = {
    "origen": "publicacion",
    "url": "https://www.facebook.com/reel/1772557247287638/?comment_id=1095941673221853",
    "respondida": false,
-   "oculto": false,
-   "desactualizada": true
+   "oculto": false
   },
   {
    "id": "fbc_1102557452530800_1060061603678290",
@@ -674,8 +682,7 @@ window.ALERTAS_DATA = {
    "origen": "anuncio",
    "url": "https://www.facebook.com/reel/1094188636939754/?comment_id=1060061603678290",
    "respondida": false,
-   "oculto": false,
-   "desactualizada": true
+   "oculto": false
   },
   {
    "id": "fbc_1061284246717756_2060786601950441",
@@ -739,8 +746,7 @@ window.ALERTAS_DATA = {
    "origen": null,
    "url": "https://business.facebook.com/latest/inbox/all?asset_id=101140822565542",
    "respondida": false,
-   "oculto": false,
-   "desactualizada": true
+   "oculto": false
   },
   {
    "id": "fbc_1083035551209292_1755941682307086",
@@ -772,8 +778,7 @@ window.ALERTAS_DATA = {
    "origen": "publicacion",
    "url": "https://www.facebook.com/reel/2077380936506525/?comment_id=1634504701597133",
    "respondida": false,
-   "oculto": false,
-   "desactualizada": true
+   "oculto": false
   },
   {
    "id": "fbc_1034657662654113_1323329333096028",
@@ -789,8 +794,7 @@ window.ALERTAS_DATA = {
    "origen": "anuncio",
    "url": "https://www.facebook.com/reel/2000859271304298/?comment_id=1323329333096028",
    "respondida": false,
-   "oculto": false,
-   "desactualizada": true
+   "oculto": false
   },
   {
    "id": "fbc_1031215919724589_1121781740781820",
@@ -822,8 +826,7 @@ window.ALERTAS_DATA = {
    "origen": "publicacion",
    "url": "https://www.facebook.com/reel/2077380936506525/?comment_id=1805097207289369",
    "respondida": false,
-   "oculto": false,
-   "desactualizada": true
+   "oculto": false
   },
   {
    "id": "fbc_1031215919724589_1294536916064830",
@@ -855,8 +858,7 @@ window.ALERTAS_DATA = {
    "origen": "publicacion",
    "url": "https://www.facebook.com/reel/1766084214711255/?comment_id=1424637346281273",
    "respondida": false,
-   "oculto": false,
-   "desactualizada": true
+   "oculto": false
   },
   {
    "id": "fbc_122149396077112657_1663873739084896",
@@ -888,8 +890,7 @@ window.ALERTAS_DATA = {
    "origen": "anuncio",
    "url": "https://www.facebook.com/reel/2532981323880740/?comment_id=1094202123445067",
    "respondida": false,
-   "oculto": false,
-   "desactualizada": true
+   "oculto": false
   },
   {
    "id": "fbc_993812133405623_1755375785733833",
@@ -905,8 +906,7 @@ window.ALERTAS_DATA = {
    "origen": "anuncio",
    "url": "https://www.facebook.com/reel/1395212242659304/?comment_id=1755375785733833",
    "respondida": false,
-   "oculto": false,
-   "desactualizada": true
+   "oculto": false
   },
   {
    "id": "fbc_122105974647335379_1676987197351620",
@@ -938,8 +938,7 @@ window.ALERTAS_DATA = {
    "origen": "anuncio",
    "url": "https://www.facebook.com/reel/1184452850333942/?comment_id=1497911522176755",
    "respondida": false,
-   "oculto": false,
-   "desactualizada": true
+   "oculto": false
   },
   {
    "id": "fbc_1083043264541854_1849695323051429",
@@ -1004,8 +1003,7 @@ window.ALERTAS_DATA = {
    "origen": null,
    "url": "https://www.facebook.com/103426168998997/reviews",
    "respondida": false,
-   "oculto": false,
-   "desactualizada": true
+   "oculto": false
   },
   {
    "id": "msg_22a29ef09eb2",
@@ -1037,8 +1035,7 @@ window.ALERTAS_DATA = {
    "origen": "anuncio",
    "url": "https://www.facebook.com/reel/1352424950004519/?comment_id=1649184939878618",
    "respondida": false,
-   "oculto": false,
-   "desactualizada": true
+   "oculto": false
   },
   {
    "id": "fbc_1083043264541854_1784320622884204",
@@ -1070,8 +1067,7 @@ window.ALERTAS_DATA = {
    "origen": "publicacion",
    "url": "https://www.facebook.com/reel/2077380936506525/?comment_id=1786786675846653",
    "respondida": false,
-   "oculto": false,
-   "desactualizada": true
+   "oculto": false
   },
   {
    "id": "fbc_1083035551209292_1900651267986446",
@@ -1234,8 +1230,7 @@ window.ALERTAS_DATA = {
    "origen": null,
    "url": "https://business.facebook.com/latest/inbox/all?asset_id=103426168998997",
    "respondida": false,
-   "oculto": false,
-   "desactualizada": true
+   "oculto": false
   },
   {
    "id": "msg_aefab16eab9c",
@@ -1251,8 +1246,7 @@ window.ALERTAS_DATA = {
    "origen": null,
    "url": "https://business.facebook.com/latest/inbox/all?asset_id=103426168998997",
    "respondida": false,
-   "oculto": false,
-   "desactualizada": true
+   "oculto": false
   },
   {
    "id": "fbc_122216933480369554_1083931494619302",
@@ -1269,45 +1263,29 @@ window.ALERTAS_DATA = {
    "url": "https://www.facebook.com/reel/914291621334583/?comment_id=1083931494619302",
    "respondida": false,
    "oculto": false
-  },
-  {
-   "id": "fbc_122216933480369554_1592489032556576",
-   "tipo": "comentario",
-   "red": "facebook",
-   "pagina_key": "cuautla",
-   "pagina": "Equilibrio Total Cuautla",
-   "pagina_id": "372206735965326",
-   "fecha": "2026-09-12T14:00:35+0000",
-   "texto": "Nombre. Cobran carísimo   y no sirve",
-   "categoria": "Precio",
-   "nivel": "baja",
-   "origen": "publicacion",
-   "url": "https://www.facebook.com/reel/914291621334583/?comment_id=1592489032556576",
-   "respondida": false,
-   "oculto": false
   }
  ],
  "atendidas": {
   "7": {
    "respondidas": 0,
-   "ocultas": 62
+   "ocultas": 60
   },
   "30": {
-   "respondidas": 6,
-   "ocultas": 195
+   "respondidas": 5,
+   "ocultas": 186
   },
   "60": {
    "respondidas": 27,
-   "ocultas": 363
+   "ocultas": 362
   },
   "90": {
    "respondidas": 42,
-   "ocultas": 456
+   "ocultas": 455
   }
  },
  "atendidas_30d": {
-  "respondidas": 6,
-  "ocultas": 195
+  "respondidas": 5,
+  "ocultas": 186
  },
  "chats_sin_leer": [
   {
@@ -1322,9 +1300,41 @@ window.ALERTAS_DATA = {
    "pagina_key": "queretaro",
    "pagina": "Equilibrio Total Querétaro",
    "no_leidos": 1,
-   "no_leidos_24h": 1,
+   "no_leidos_24h": 0,
    "mas_antiguo": "2026-12-10T02:47:32+0000",
    "url": "https://business.facebook.com/latest/inbox/all?asset_id=327573150445283"
+  },
+  {
+   "pagina_key": "equilibrio_total",
+   "pagina": "Equilibrio Total",
+   "no_leidos": 3,
+   "no_leidos_24h": 3,
+   "mas_antiguo": "2026-12-11T00:00:23+0000",
+   "url": "https://business.facebook.com/latest/inbox/all?asset_id=103426168998997"
+  },
+  {
+   "pagina_key": "reclutamiento",
+   "pagina": "Reclutamiento Equilibrio Total",
+   "no_leidos": 1,
+   "no_leidos_24h": 1,
+   "mas_antiguo": "2026-12-11T01:37:46+0000",
+   "url": "https://business.facebook.com/latest/inbox/all?asset_id=180328660730418"
+  },
+  {
+   "pagina_key": "mexico",
+   "pagina": "Equilibrio Total México",
+   "no_leidos": 1,
+   "no_leidos_24h": 1,
+   "mas_antiguo": "2026-12-11T01:42:46+0000",
+   "url": "https://business.facebook.com/latest/inbox/all?asset_id=1090445990823612"
+  },
+  {
+   "pagina_key": "edomex",
+   "pagina": "Equilibrio Total Edomex",
+   "no_leidos": 2,
+   "no_leidos_24h": 2,
+   "mas_antiguo": "2026-12-11T01:49:09+0000",
+   "url": "https://business.facebook.com/latest/inbox/all?asset_id=110427318472531"
   }
  ]
 };
