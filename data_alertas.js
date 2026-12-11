@@ -1,5 +1,5 @@
 window.ALERTAS_DATA = {
- "generado": "2026-12-11 13:16",
+ "generado": "2026-12-11 14:16",
  "ventanas": {
   "comentarios_dias": 90,
   "mensajes_dias": 90,
@@ -15,9 +15,9 @@ window.ALERTAS_DATA = {
   {
    "clave": "fb_comentarios",
    "nombre": "Comentarios de Facebook",
-   "revisados": 13401,
+   "revisados": 13399,
    "estado": "parcial",
-   "nota": "Faltó tiempo para 46 publicaciones con comentarios nuevos: se leen en la siguiente actualización"
+   "nota": "Faltó tiempo para 48 publicaciones con comentarios nuevos: se leen en la siguiente actualización"
   },
   {
    "clave": "ig_comentarios",
@@ -36,7 +36,7 @@ window.ALERTAS_DATA = {
   {
    "clave": "messenger",
    "nombre": "Mensajes de Messenger",
-   "revisados": 238,
+   "revisados": 239,
    "estado": "ok",
    "nota": null
   },
@@ -1256,7 +1256,7 @@ window.ALERTAS_DATA = {
   },
   "60": {
    "respondidas": 27,
-   "ocultas": 363
+   "ocultas": 362
   },
   "90": {
    "respondidas": 42,
@@ -1309,12 +1309,12 @@ window.ALERTAS_DATA = {
    "url": "https://business.facebook.com/latest/inbox/all?asset_id=110427318472531"
   },
   {
-   "pagina_key": "reclutamiento",
-   "pagina": "Reclutamiento Equilibrio Total",
+   "pagina_key": "cuautla",
+   "pagina": "Equilibrio Total Cuautla",
    "no_leidos": 1,
    "no_leidos_24h": 1,
-   "mas_antiguo": "2026-12-11T18:06:50+0000",
-   "url": "https://business.facebook.com/latest/inbox/all?asset_id=180328660730418"
+   "mas_antiguo": "2026-12-11T19:30:56+0000",
+   "url": "https://business.facebook.com/latest/inbox/all?asset_id=372206735965326"
   }
  ]
 };
