@@ -1,5 +1,5 @@
 window.ALERTAS_DATA = {
- "generado": "2026-12-11 10:15",
+ "generado": "2026-12-11 11:15",
  "ventanas": {
   "comentarios_dias": 90,
   "mensajes_dias": 90,
@@ -15,28 +15,28 @@ window.ALERTAS_DATA = {
   {
    "clave": "fb_comentarios",
    "nombre": "Comentarios de Facebook",
-   "revisados": 13370,
+   "revisados": 13364,
    "estado": "parcial",
-   "nota": "Faltó tiempo para 32 publicaciones con comentarios nuevos: se leen en la siguiente actualización"
+   "nota": "No se pudo leer: Equilibrio Total"
   },
   {
    "clave": "ig_comentarios",
    "nombre": "Comentarios de Instagram",
    "revisados": 326,
    "estado": "parcial",
-   "nota": "Faltó tiempo para 8 publicaciones con comentarios nuevos: se leen en la siguiente actualización"
+   "nota": "No se pudo leer: Equilibrio Total"
   },
   {
    "clave": "fb_resenas",
    "nombre": "Reseñas de Facebook",
-   "revisados": 2,
-   "estado": "ok",
-   "nota": null
+   "revisados": 1,
+   "estado": "parcial",
+   "nota": "No se pudo leer: Equilibrio Total"
   },
   {
    "clave": "messenger",
    "nombre": "Mensajes de Messenger",
-   "revisados": 245,
+   "revisados": 241,
    "estado": "ok",
    "nota": null
   },
@@ -49,22 +49,6 @@ window.ALERTAS_DATA = {
   }
  ],
  "alertas": [
-  {
-   "id": "fbc_1162230836563751_2937224926640459",
-   "tipo": "comentario",
-   "red": "facebook",
-   "pagina_key": "beth",
-   "pagina": "Ser Humano Beth",
-   "pagina_id": "101140822565542",
-   "fecha": "2026-12-11T13:34:28+0000",
-   "texto": "Hola no caigan en su juego te ablan muy bonito según te asen una valoración según especialistas licenciados pero puro charlatan según en su valoración te dicen k necesitas un tratamiento de 10 secciones para sacarte dinero yo yebe Ami esposa por lo de la asiática y yebaba 5 secciones y nunca bi mejoría al contrario a lugar de ayudarla la perjudicaron más y no soy el único k an chantajeado  no caig",
-   "categoria": "Fraude o engaño",
-   "nivel": "alta",
-   "origen": "anuncio",
-   "url": "https://www.facebook.com/reel/1463083059362217/?comment_id=2937224926640459",
-   "respondida": false,
-   "oculto": false
-  },
   {
    "id": "igc_18626054512067438",
    "tipo": "comentario",
@@ -112,7 +96,8 @@ window.ALERTAS_DATA = {
    "origen": "publicacion",
    "url": "https://www.facebook.com/reel/1197346542975366/?comment_id=1180350171000229",
    "respondida": false,
-   "oculto": false
+   "oculto": false,
+   "desactualizada": true
   },
   {
    "id": "msg_ad26a718cc9d",
@@ -987,7 +972,8 @@ window.ALERTAS_DATA = {
    "origen": null,
    "url": "https://www.facebook.com/103426168998997/reviews",
    "respondida": false,
-   "oculto": false
+   "oculto": false,
+   "desactualizada": true
   },
   {
    "id": "msg_22a29ef09eb2",
@@ -1252,7 +1238,7 @@ window.ALERTAS_DATA = {
  "atendidas": {
   "7": {
    "respondidas": 0,
-   "ocultas": 60
+   "ocultas": 59
   },
   "30": {
    "respondidas": 5,
@@ -1260,11 +1246,11 @@ window.ALERTAS_DATA = {
   },
   "60": {
    "respondidas": 27,
-   "ocultas": 362
+   "ocultas": 363
   },
   "90": {
    "respondidas": 42,
-   "ocultas": 455
+   "ocultas": 456
   }
  },
  "atendidas_30d": {
@@ -1276,7 +1262,7 @@ window.ALERTAS_DATA = {
    "pagina_key": "beth",
    "pagina": "Ser Humano Beth",
    "no_leidos": 2,
-   "no_leidos_24h": 1,
+   "no_leidos_24h": 0,
    "mas_antiguo": "2026-12-05T01:33:53+0000",
    "url": "https://business.facebook.com/latest/inbox/all?asset_id=101140822565542"
   },
