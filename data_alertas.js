@@ -1,5 +1,5 @@
 window.ALERTAS_DATA = {
- "generado": "2026-12-11 08:44",
+ "generado": "2026-12-11 09:15",
  "ventanas": {
   "comentarios_dias": 90,
   "mensajes_dias": 90,
@@ -15,16 +15,16 @@ window.ALERTAS_DATA = {
   {
    "clave": "fb_comentarios",
    "nombre": "Comentarios de Facebook",
-   "revisados": 13374,
+   "revisados": 13372,
    "estado": "parcial",
    "nota": "Faltó tiempo para 30 publicaciones con comentarios nuevos: se leen en la siguiente actualización"
   },
   {
    "clave": "ig_comentarios",
    "nombre": "Comentarios de Instagram",
-   "revisados": 325,
+   "revisados": 326,
    "estado": "parcial",
-   "nota": "Faltó tiempo para 7 publicaciones con comentarios nuevos: se leen en la siguiente actualización"
+   "nota": "Faltó tiempo para 8 publicaciones con comentarios nuevos: se leen en la siguiente actualización"
   },
   {
    "clave": "fb_resenas",
@@ -36,7 +36,7 @@ window.ALERTAS_DATA = {
   {
    "clave": "messenger",
    "nombre": "Mensajes de Messenger",
-   "revisados": 242,
+   "revisados": 243,
    "estado": "ok",
    "nota": null
   },
@@ -62,22 +62,6 @@ window.ALERTAS_DATA = {
    "nivel": "alta",
    "origen": "anuncio",
    "url": "https://www.facebook.com/reel/1463083059362217/?comment_id=2937224926640459",
-   "respondida": false,
-   "oculto": false
-  },
-  {
-   "id": "fbc_122242080344373437_1752884982833908",
-   "tipo": "comentario",
-   "red": "facebook",
-   "pagina_key": "tepeyac",
-   "pagina": "Equilibrio Total Tepeyac",
-   "pagina_id": "369505499570832",
-   "fecha": "2026-12-10T22:51:32+0000",
-   "texto": "Es un fraude",
-   "categoria": "Fraude o engaño",
-   "nivel": "alta",
-   "origen": "anuncio",
-   "url": "https://www.facebook.com/reel/1182941254227218/?comment_id=1752884982833908",
    "respondida": false,
    "oculto": false
   },
@@ -1272,7 +1256,7 @@ window.ALERTAS_DATA = {
   },
   "30": {
    "respondidas": 5,
-   "ocultas": 186
+   "ocultas": 185
   },
   "60": {
    "respondidas": 27,
@@ -1285,7 +1269,7 @@ window.ALERTAS_DATA = {
  },
  "atendidas_30d": {
   "respondidas": 5,
-  "ocultas": 186
+  "ocultas": 185
  },
  "chats_sin_leer": [
   {
@@ -1335,6 +1319,14 @@ window.ALERTAS_DATA = {
    "no_leidos_24h": 2,
    "mas_antiguo": "2026-12-11T01:49:09+0000",
    "url": "https://business.facebook.com/latest/inbox/all?asset_id=110427318472531"
+  },
+  {
+   "pagina_key": "autonomia",
+   "pagina": "Autonomía con Sentido",
+   "no_leidos": 1,
+   "no_leidos_24h": 1,
+   "mas_antiguo": "2026-12-11T15:00:21+0000",
+   "url": "https://business.facebook.com/latest/inbox/all?asset_id=930200630167541"
   }
  ]
 };
