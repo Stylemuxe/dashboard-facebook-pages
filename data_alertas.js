@@ -1,5 +1,5 @@
 window.ALERTAS_DATA = {
- "generado": "2026-12-12 11:16",
+ "generado": "2026-12-12 13:16",
  "ventanas": {
   "comentarios_dias": 90,
   "mensajes_dias": 90,
@@ -15,16 +15,16 @@ window.ALERTAS_DATA = {
   {
    "clave": "fb_comentarios",
    "nombre": "Comentarios de Facebook",
-   "revisados": 13382,
+   "revisados": 13373,
    "estado": "parcial",
-   "nota": "Faltó tiempo para 58 publicaciones con comentarios nuevos: se leen en la siguiente actualización"
+   "nota": "Faltó tiempo para 60 publicaciones con comentarios nuevos: se leen en la siguiente actualización"
   },
   {
    "clave": "ig_comentarios",
    "nombre": "Comentarios de Instagram",
    "revisados": 331,
    "estado": "parcial",
-   "nota": "Faltó tiempo para 12 publicaciones con comentarios nuevos: se leen en la siguiente actualización"
+   "nota": "Faltó tiempo para 10 publicaciones con comentarios nuevos: se leen en la siguiente actualización"
   },
   {
    "clave": "fb_resenas",
@@ -36,7 +36,7 @@ window.ALERTAS_DATA = {
   {
    "clave": "messenger",
    "nombre": "Mensajes de Messenger",
-   "revisados": 242,
+   "revisados": 245,
    "estado": "ok",
    "nota": null
   },
@@ -49,22 +49,6 @@ window.ALERTAS_DATA = {
   }
  ],
  "alertas": [
-  {
-   "id": "fbc_1130621919724353_4577110882501624",
-   "tipo": "comentario",
-   "red": "facebook",
-   "pagina_key": "equilibrio_total",
-   "pagina": "Equilibrio Total",
-   "pagina_id": "103426168998997",
-   "fecha": "2026-12-11T23:54:16+0000",
-   "texto": "Puro chisme con ustedes nomás sacan el puro dinero yo fui y no me hicieron ir los mandados de verdad decepcionada llegué de donde estuve yendo y son los mismos wow buenos para sacar dinero pero malos para curar",
-   "categoria": "Trato / atención",
-   "nivel": "media",
-   "origen": "anuncio",
-   "url": "https://www.facebook.com/reel/4670939303123015/?comment_id=4577110882501624",
-   "respondida": false,
-   "oculto": false
-  },
   {
    "id": "igc_18626054512067438",
    "tipo": "comentario",
@@ -81,22 +65,6 @@ window.ALERTAS_DATA = {
    "respondida": false,
    "oculto": false,
    "cuenta_ig": "17841461073417399"
-  },
-  {
-   "id": "fbc_1090197170433495_1362486265935476",
-   "tipo": "comentario",
-   "red": "facebook",
-   "pagina_key": "equilibrio_total",
-   "pagina": "Equilibrio Total",
-   "pagina_id": "103426168998997",
-   "fecha": "2026-12-10T06:07:39+0000",
-   "texto": "No me gustó... No me realizaron pruebas de postura, y de inicio me pusieron acupuntura solo en los pies aunque también llevaba mucho dolor en la cadera y cuello... No vuelvo a ir, la última sesión (segunda) me sentí muy mal de mi sistema nervioso y no logré dormir ... Aclaro que fue en Coacalco.",
-   "categoria": "Trato / atención",
-   "nivel": "media",
-   "origen": "anuncio",
-   "url": "https://www.facebook.com/reel/1442964783834040/?comment_id=1362486265935476",
-   "respondida": false,
-   "oculto": false
   },
   {
    "id": "fbc_122232005384354647_1180350171000229",
@@ -603,7 +571,8 @@ window.ALERTAS_DATA = {
    "origen": "anuncio",
    "url": "https://www.facebook.com/reel/2580101852432627/?comment_id=1490511666457979",
    "respondida": false,
-   "oculto": false
+   "oculto": false,
+   "desactualizada": true
   },
   {
    "id": "fbc_122150134215112657_1101029299203408",
@@ -683,7 +652,8 @@ window.ALERTAS_DATA = {
    "origen": "publicacion",
    "url": "https://www.facebook.com/reel/1539803607395634/?comment_id=2060786601950441",
    "respondida": false,
-   "oculto": false
+   "oculto": false,
+   "desactualizada": true
   },
   {
    "id": "fbc_122216933480369554_1554214976426408",
@@ -715,7 +685,8 @@ window.ALERTAS_DATA = {
    "origen": "anuncio",
    "url": "https://www.facebook.com/reel/2481321362392877/?comment_id=1113230824974847",
    "respondida": false,
-   "oculto": false
+   "oculto": false,
+   "desactualizada": true
   },
   {
    "id": "msg_bd101af280d4",
@@ -747,7 +718,8 @@ window.ALERTAS_DATA = {
    "origen": "anuncio",
    "url": "https://www.facebook.com/reel/1086098527131569/?comment_id=1755941682307086",
    "respondida": false,
-   "oculto": false
+   "oculto": false,
+   "desactualizada": true
   },
   {
    "id": "fbc_1062118273241675_1634504701597133",
@@ -795,7 +767,8 @@ window.ALERTAS_DATA = {
    "origen": "anuncio",
    "url": "https://www.facebook.com/reel/2262501294521641/?comment_id=1121781740781820",
    "respondida": false,
-   "oculto": false
+   "oculto": false,
+   "desactualizada": true
   },
   {
    "id": "fbc_1062118273241675_1805097207289369",
@@ -827,7 +800,8 @@ window.ALERTAS_DATA = {
    "origen": "anuncio",
    "url": "https://www.facebook.com/reel/2262501294521641/?comment_id=1294536916064830",
    "respondida": false,
-   "oculto": false
+   "oculto": false,
+   "desactualizada": true
   },
   {
    "id": "fbc_1088233333963212_1424637346281273",
@@ -939,7 +913,8 @@ window.ALERTAS_DATA = {
    "origen": "anuncio",
    "url": "https://www.facebook.com/reel/2481321362392877/?comment_id=1849695323051429",
    "respondida": false,
-   "oculto": false
+   "oculto": false,
+   "desactualizada": true
   },
   {
    "id": "fbc_122105974647335379_1620907092780987",
@@ -972,7 +947,8 @@ window.ALERTAS_DATA = {
    "url": "https://www.instagram.com/p/DdUhjLtgEut/",
    "respondida": false,
    "oculto": false,
-   "cuenta_ig": "17841469646975606"
+   "cuenta_ig": "17841469646975606",
+   "desactualizada": true
   },
   {
    "id": "fbr_122225308058444350",
@@ -1036,7 +1012,8 @@ window.ALERTAS_DATA = {
    "origen": "anuncio",
    "url": "https://www.facebook.com/reel/2481321362392877/?comment_id=1784320622884204",
    "respondida": false,
-   "oculto": false
+   "oculto": false,
+   "desactualizada": true
   },
   {
    "id": "fbc_1062118273241675_1786786675846653",
@@ -1068,7 +1045,8 @@ window.ALERTAS_DATA = {
    "origen": "anuncio",
    "url": "https://www.facebook.com/reel/1086098527131569/?comment_id=1900651267986446",
    "respondida": false,
-   "oculto": false
+   "oculto": false,
+   "desactualizada": true
   },
   {
    "id": "igc_18105461087218702",
@@ -1085,7 +1063,8 @@ window.ALERTAS_DATA = {
    "url": "https://www.instagram.com/p/DdUhjLtgEut/",
    "respondida": false,
    "oculto": false,
-   "cuenta_ig": "17841469646975606"
+   "cuenta_ig": "17841469646975606",
+   "desactualizada": true
   },
   {
    "id": "gr_11e1de3a37c8e372",
@@ -1236,25 +1215,25 @@ window.ALERTAS_DATA = {
  ],
  "atendidas": {
   "7": {
-   "respondidas": 0,
-   "ocultas": 57
+   "respondidas": 1,
+   "ocultas": 56
   },
   "30": {
-   "respondidas": 4,
-   "ocultas": 183
+   "respondidas": 5,
+   "ocultas": 184
   },
   "60": {
-   "respondidas": 27,
-   "ocultas": 357
+   "respondidas": 28,
+   "ocultas": 358
   },
   "90": {
-   "respondidas": 42,
-   "ocultas": 454
+   "respondidas": 43,
+   "ocultas": 453
   }
  },
  "atendidas_30d": {
-  "respondidas": 4,
-  "ocultas": 183
+  "respondidas": 5,
+  "ocultas": 184
  },
  "chats_sin_leer": [
   {
@@ -1268,16 +1247,16 @@ window.ALERTAS_DATA = {
   {
    "pagina_key": "equilibrio_total",
    "pagina": "Equilibrio Total",
-   "no_leidos": 4,
-   "no_leidos_24h": 1,
+   "no_leidos": 5,
+   "no_leidos_24h": 2,
    "mas_antiguo": "2026-12-11T00:00:23+0000",
    "url": "https://business.facebook.com/latest/inbox/all?asset_id=103426168998997"
   },
   {
    "pagina_key": "mexico",
    "pagina": "Equilibrio Total México",
-   "no_leidos": 2,
-   "no_leidos_24h": 1,
+   "no_leidos": 1,
+   "no_leidos_24h": 0,
    "mas_antiguo": "2026-12-11T01:42:46+0000",
    "url": "https://business.facebook.com/latest/inbox/all?asset_id=1090445990823612"
   },
@@ -1285,17 +1264,17 @@ window.ALERTAS_DATA = {
    "pagina_key": "edomex",
    "pagina": "Equilibrio Total Edomex",
    "no_leidos": 6,
-   "no_leidos_24h": 4,
+   "no_leidos_24h": 3,
    "mas_antiguo": "2026-12-11T01:49:09+0000",
    "url": "https://business.facebook.com/latest/inbox/all?asset_id=110427318472531"
   },
   {
-   "pagina_key": "cuautla",
-   "pagina": "Equilibrio Total Cuautla",
+   "pagina_key": "autonomia",
+   "pagina": "Autonomía con Sentido",
    "no_leidos": 1,
    "no_leidos_24h": 1,
-   "mas_antiguo": "2026-12-11T19:30:56+0000",
-   "url": "https://business.facebook.com/latest/inbox/all?asset_id=372206735965326"
+   "mas_antiguo": "2026-12-12T17:28:42+0000",
+   "url": "https://business.facebook.com/latest/inbox/all?asset_id=930200630167541"
   }
  ]
 };
