@@ -1,5 +1,5 @@
 window.YOUTUBE_DATA = {
- "generado": "2026-12-11 19:37",
+ "generado": "2026-12-11 20:17",
  "canales": {
   "equilibrio_total": {
    "nombre": "Equilibrio Total MX",
@@ -8,7 +8,7 @@ window.YOUTUBE_DATA = {
    "thumbnail": "https://yt3.ggpht.com/wKUE9loVkrO5_K-ejsPCVbx0hvdjg1fh5HPUv4jiFIuOrtCRahq1cFJgJVS26k3ycu5BaK3VGg=s240-c-k-c0x00ffffff-no-rj",
    "seguidores": 8450,
    "vistas_totales": 2058672,
-   "video_count": 112,
+   "video_count": 113,
    "historial_seguidores": [
     {
      "fecha": "2026-08-17",
@@ -593,6 +593,16 @@ window.YOUTUBE_DATA = {
    ],
    "videos": [
     {
+     "id": "m7iePUUBums",
+     "titulo": "\"Lo que quiero es no quedarme sentada en una silla por el dolor.\"",
+     "fecha": "2026-12-12T02:00:31Z",
+     "miniatura": "https://i.ytimg.com/vi/m7iePUUBums/mqdefault.jpg",
+     "url": "https://www.youtube.com/watch?v=m7iePUUBums",
+     "vistas": 180,
+     "likes": 2,
+     "comentarios": 0
+    },
+    {
      "id": "bC57ADrA1Mk",
      "titulo": "¿No sabes como llegar a Equilibrio Total?",
      "fecha": "2026-12-10T22:35:25Z",
@@ -608,7 +618,7 @@ window.YOUTUBE_DATA = {
      "fecha": "2026-12-10T19:24:53Z",
      "miniatura": "https://i.ytimg.com/vi/TIaTAaKG8nU/mqdefault.jpg",
      "url": "https://www.youtube.com/watch?v=TIaTAaKG8nU",
-     "vistas": 704,
+     "vistas": 726,
      "likes": 7,
      "comentarios": 0
     },
@@ -688,8 +698,8 @@ window.YOUTUBE_DATA = {
      "fecha": "2026-12-02T03:00:04Z",
      "miniatura": "https://i.ytimg.com/vi/ux1LT4B6yvs/mqdefault.jpg",
      "url": "https://www.youtube.com/watch?v=ux1LT4B6yvs",
-     "vistas": 6578,
-     "likes": 111,
+     "vistas": 6584,
+     "likes": 112,
      "comentarios": 0
     },
     {
@@ -780,16 +790,6 @@ window.YOUTUBE_DATA = {
      "url": "https://www.youtube.com/watch?v=1HLp9gBeyjU",
      "vistas": 1579,
      "likes": 60,
-     "comentarios": 0
-    },
-    {
-     "id": "3K1fuhTHfnY",
-     "titulo": "¿Hormigueo en las piernas? ⚡ Neuropatía y acupuntura",
-     "fecha": "2026-11-12T20:10:12Z",
-     "miniatura": "https://i.ytimg.com/vi/3K1fuhTHfnY/mqdefault.jpg",
-     "url": "https://www.youtube.com/watch?v=3K1fuhTHfnY",
-     "vistas": 282,
-     "likes": 4,
      "comentarios": 0
     }
    ]
