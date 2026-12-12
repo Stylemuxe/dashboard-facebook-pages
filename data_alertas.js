@@ -1,5 +1,5 @@
 window.ALERTAS_DATA = {
- "generado": "2026-12-12 09:54",
+ "generado": "2026-12-12 11:16",
  "ventanas": {
   "comentarios_dias": 90,
   "mensajes_dias": 90,
@@ -15,9 +15,9 @@ window.ALERTAS_DATA = {
   {
    "clave": "fb_comentarios",
    "nombre": "Comentarios de Facebook",
-   "revisados": 13390,
+   "revisados": 13382,
    "estado": "parcial",
-   "nota": "Faltó tiempo para 57 publicaciones con comentarios nuevos: se leen en la siguiente actualización"
+   "nota": "Faltó tiempo para 58 publicaciones con comentarios nuevos: se leen en la siguiente actualización"
   },
   {
    "clave": "ig_comentarios",
@@ -36,7 +36,7 @@ window.ALERTAS_DATA = {
   {
    "clave": "messenger",
    "nombre": "Mensajes de Messenger",
-   "revisados": 243,
+   "revisados": 242,
    "estado": "ok",
    "nota": null
   },
@@ -1245,11 +1245,11 @@ window.ALERTAS_DATA = {
   },
   "60": {
    "respondidas": 27,
-   "ocultas": 358
+   "ocultas": 357
   },
   "90": {
    "respondidas": 42,
-   "ocultas": 457
+   "ocultas": 454
   }
  },
  "atendidas_30d": {
@@ -1269,7 +1269,7 @@ window.ALERTAS_DATA = {
    "pagina_key": "equilibrio_total",
    "pagina": "Equilibrio Total",
    "no_leidos": 4,
-   "no_leidos_24h": 2,
+   "no_leidos_24h": 1,
    "mas_antiguo": "2026-12-11T00:00:23+0000",
    "url": "https://business.facebook.com/latest/inbox/all?asset_id=103426168998997"
   },
@@ -1284,7 +1284,7 @@ window.ALERTAS_DATA = {
   {
    "pagina_key": "edomex",
    "pagina": "Equilibrio Total Edomex",
-   "no_leidos": 5,
+   "no_leidos": 6,
    "no_leidos_24h": 4,
    "mas_antiguo": "2026-12-11T01:49:09+0000",
    "url": "https://business.facebook.com/latest/inbox/all?asset_id=110427318472531"
@@ -1296,14 +1296,6 @@ window.ALERTAS_DATA = {
    "no_leidos_24h": 1,
    "mas_antiguo": "2026-12-11T19:30:56+0000",
    "url": "https://business.facebook.com/latest/inbox/all?asset_id=372206735965326"
-  },
-  {
-   "pagina_key": "autonomia",
-   "pagina": "Autonomía con Sentido",
-   "no_leidos": 2,
-   "no_leidos_24h": 2,
-   "mas_antiguo": "2026-12-11T23:00:04+0000",
-   "url": "https://business.facebook.com/latest/inbox/all?asset_id=930200630167541"
   }
  ]
 };
