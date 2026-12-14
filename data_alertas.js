@@ -1,5 +1,5 @@
 window.ALERTAS_DATA = {
- "generado": "2026-12-14 10:15",
+ "generado": "2026-12-14 11:14",
  "ventanas": {
   "comentarios_dias": 90,
   "mensajes_dias": 90,
@@ -15,16 +15,16 @@ window.ALERTAS_DATA = {
   {
    "clave": "fb_comentarios",
    "nombre": "Comentarios de Facebook",
-   "revisados": 13375,
+   "revisados": 13373,
    "estado": "parcial",
-   "nota": "Faltó tiempo para 78 publicaciones con comentarios nuevos: se leen en la siguiente actualización"
+   "nota": "No se pudo leer: Equilibrio Total, Equilibrio Total Querétaro"
   },
   {
    "clave": "ig_comentarios",
    "nombre": "Comentarios de Instagram",
    "revisados": 333,
    "estado": "parcial",
-   "nota": "Faltó tiempo para 11 publicaciones con comentarios nuevos: se leen en la siguiente actualización"
+   "nota": "Faltó tiempo para 10 publicaciones con comentarios nuevos: se leen en la siguiente actualización"
   },
   {
    "clave": "fb_resenas",
@@ -36,7 +36,7 @@ window.ALERTAS_DATA = {
   {
    "clave": "messenger",
    "nombre": "Mensajes de Messenger",
-   "revisados": 265,
+   "revisados": 254,
    "estado": "ok",
    "nota": null
   },
@@ -574,22 +574,6 @@ window.ALERTAS_DATA = {
    "fecha_texto": "Hace un mes"
   },
   {
-   "id": "fbc_1086671604179020_1490511666457979",
-   "tipo": "comentario",
-   "red": "facebook",
-   "pagina_key": "edomex",
-   "pagina": "Equilibrio Total Edomex",
-   "pagina_id": "110427318472531",
-   "fecha": "2026-10-18T16:00:28+0000",
-   "texto": "Que fraude tan novedoso, vender un servicio en cuotas y pagare formado jajajaja",
-   "categoria": "Fraude o engaño",
-   "nivel": "alta",
-   "origen": "anuncio",
-   "url": "https://www.facebook.com/reel/2580101852432627/?comment_id=1490511666457979",
-   "respondida": false,
-   "oculto": false
-  },
-  {
    "id": "fbc_122150134215112657_1101029299203408",
    "tipo": "comentario",
    "red": "facebook",
@@ -670,22 +654,6 @@ window.ALERTAS_DATA = {
    "oculto": false
   },
   {
-   "id": "fbc_1083043264541854_1113230824974847",
-   "tipo": "comentario",
-   "red": "facebook",
-   "pagina_key": "edomex",
-   "pagina": "Equilibrio Total Edomex",
-   "pagina_id": "110427318472531",
-   "fecha": "2026-10-08T05:23:28+0000",
-   "texto": "Pinches mentirosos no les  crean no es es cierto",
-   "categoria": "Fraude o engaño",
-   "nivel": "alta",
-   "origen": "anuncio",
-   "url": "https://www.facebook.com/reel/2481321362392877/?comment_id=1113230824974847",
-   "respondida": false,
-   "oculto": false
-  },
-  {
    "id": "msg_bd101af280d4",
    "tipo": "mensaje",
    "red": "messenger",
@@ -698,22 +666,6 @@ window.ALERTAS_DATA = {
    "nivel": "alta",
    "origen": null,
    "url": "https://business.facebook.com/latest/inbox/all?asset_id=101140822565542",
-   "respondida": false,
-   "oculto": false
-  },
-  {
-   "id": "fbc_1083035551209292_1755941682307086",
-   "tipo": "comentario",
-   "red": "facebook",
-   "pagina_key": "edomex",
-   "pagina": "Equilibrio Total Edomex",
-   "pagina_id": "110427318472531",
-   "fecha": "2026-10-04T10:58:25+0000",
-   "texto": "No se los recomiendo , ayer estuve ahí con cita programada , en tu primera vez pagar $690 por llenar unos formatos (valoracion) y solo que te masajeen por 15 min, para que después te digan que es todo, y te quieran vender un paquete de varias seciones , se me hace \nUn robo, no lo recomiendo",
-   "categoria": "Fraude o engaño",
-   "nivel": "alta",
-   "origen": "anuncio",
-   "url": "https://www.facebook.com/reel/1086098527131569/?comment_id=1755941682307086",
    "respondida": false,
    "oculto": false
   },
@@ -858,22 +810,6 @@ window.ALERTAS_DATA = {
    "nivel": "alta",
    "origen": "anuncio",
    "url": "https://www.facebook.com/reel/1184452850333942/?comment_id=1497911522176755",
-   "respondida": false,
-   "oculto": false
-  },
-  {
-   "id": "fbc_1083043264541854_1849695323051429",
-   "tipo": "comentario",
-   "red": "facebook",
-   "pagina_key": "edomex",
-   "pagina": "Equilibrio Total Edomex",
-   "pagina_id": "110427318472531",
-   "fecha": "2026-09-25T19:29:32+0000",
-   "texto": "la neta fui me  dejaron peor",
-   "categoria": "Daño o negligencia",
-   "nivel": "alta",
-   "origen": "anuncio",
-   "url": "https://www.facebook.com/reel/2481321362392877/?comment_id=1849695323051429",
    "respondida": false,
    "oculto": false
   },
@@ -1149,11 +1085,11 @@ window.ALERTAS_DATA = {
   },
   "60": {
    "respondidas": 26,
-   "ocultas": 347
+   "ocultas": 348
   },
   "90": {
    "respondidas": 43,
-   "ocultas": 454
+   "ocultas": 458
   }
  },
  "atendidas_30d": {
@@ -1170,14 +1106,6 @@ window.ALERTAS_DATA = {
    "url": "https://business.facebook.com/latest/inbox/all?asset_id=101140822565542"
   },
   {
-   "pagina_key": "equilibrio_total",
-   "pagina": "Equilibrio Total",
-   "no_leidos": 6,
-   "no_leidos_24h": 2,
-   "mas_antiguo": "2026-12-11T00:00:23+0000",
-   "url": "https://business.facebook.com/latest/inbox/all?asset_id=103426168998997"
-  },
-  {
    "pagina_key": "mexico",
    "pagina": "Equilibrio Total México",
    "no_leidos": 2,
@@ -1186,28 +1114,20 @@ window.ALERTAS_DATA = {
    "url": "https://business.facebook.com/latest/inbox/all?asset_id=1090445990823612"
   },
   {
-   "pagina_key": "cuautla",
-   "pagina": "Equilibrio Total Cuautla",
-   "no_leidos": 3,
-   "no_leidos_24h": 0,
-   "mas_antiguo": "2026-12-12T21:26:16+0000",
-   "url": "https://business.facebook.com/latest/inbox/all?asset_id=372206735965326"
-  },
-  {
-   "pagina_key": "tepeyac",
-   "pagina": "Equilibrio Total Tepeyac",
-   "no_leidos": 1,
-   "no_leidos_24h": 1,
-   "mas_antiguo": "2026-12-14T15:03:17+0000",
-   "url": "https://business.facebook.com/latest/inbox/all?asset_id=369505499570832"
-  },
-  {
    "pagina_key": "autonomia",
    "pagina": "Autonomía con Sentido",
    "no_leidos": 1,
    "no_leidos_24h": 1,
    "mas_antiguo": "2026-12-14T15:21:58+0000",
    "url": "https://business.facebook.com/latest/inbox/all?asset_id=930200630167541"
+  },
+  {
+   "pagina_key": "equilibrio_total",
+   "pagina": "Equilibrio Total",
+   "no_leidos": 1,
+   "no_leidos_24h": 1,
+   "mas_antiguo": "2026-12-14T16:45:10+0000",
+   "url": "https://business.facebook.com/latest/inbox/all?asset_id=103426168998997"
   }
  ]
 };
