@@ -1,5 +1,5 @@
 window.ALERTAS_DATA = {
- "generado": "2026-12-12 13:16",
+ "generado": "2026-12-14 08:20",
  "ventanas": {
   "comentarios_dias": 90,
   "mensajes_dias": 90,
@@ -15,16 +15,16 @@ window.ALERTAS_DATA = {
   {
    "clave": "fb_comentarios",
    "nombre": "Comentarios de Facebook",
-   "revisados": 13373,
+   "revisados": 13376,
    "estado": "parcial",
-   "nota": "Faltó tiempo para 60 publicaciones con comentarios nuevos: se leen en la siguiente actualización"
+   "nota": "Faltó tiempo para 78 publicaciones con comentarios nuevos: se leen en la siguiente actualización"
   },
   {
    "clave": "ig_comentarios",
    "nombre": "Comentarios de Instagram",
-   "revisados": 331,
+   "revisados": 332,
    "estado": "parcial",
-   "nota": "Faltó tiempo para 10 publicaciones con comentarios nuevos: se leen en la siguiente actualización"
+   "nota": "Faltó tiempo para 11 publicaciones con comentarios nuevos: se leen en la siguiente actualización"
   },
   {
    "clave": "fb_resenas",
@@ -36,7 +36,7 @@ window.ALERTAS_DATA = {
   {
    "clave": "messenger",
    "nombre": "Mensajes de Messenger",
-   "revisados": 245,
+   "revisados": 252,
    "estado": "ok",
    "nota": null
   },
@@ -129,7 +129,8 @@ window.ALERTAS_DATA = {
    "origen": "anuncio",
    "url": "https://www.facebook.com/reel/1872168360798404/?comment_id=1143442261605538",
    "respondida": false,
-   "oculto": false
+   "oculto": false,
+   "desactualizada": true
   },
   {
    "id": "msg_c4bd4f6f9fc0",
@@ -161,7 +162,8 @@ window.ALERTAS_DATA = {
    "origen": "publicacion",
    "url": "https://www.facebook.com/1115433417534478/posts/1138532875224532?comment_id=947783921598535",
    "respondida": false,
-   "oculto": false
+   "oculto": false,
+   "desactualizada": true
   },
   {
    "id": "msg_faaa5a8e8f31",
@@ -247,7 +249,8 @@ window.ALERTAS_DATA = {
    "origen": "anuncio",
    "url": "https://www.facebook.com/122226872816369965/posts/122214096524369965?comment_id=1157092360601248",
    "respondida": false,
-   "oculto": false
+   "oculto": false,
+   "desactualizada": true
   },
   {
    "id": "gr_a0673921d5ecd13f",
@@ -669,7 +672,8 @@ window.ALERTAS_DATA = {
    "origen": "publicacion",
    "url": "https://www.facebook.com/reel/914291621334583/?comment_id=1554214976426408",
    "respondida": false,
-   "oculto": false
+   "oculto": false,
+   "desactualizada": true
   },
   {
    "id": "fbc_1083043264541854_1113230824974847",
@@ -881,7 +885,8 @@ window.ALERTAS_DATA = {
    "origen": "anuncio",
    "url": "https://www.facebook.com/122122446681335379/posts/122105974647335379?comment_id=1676987197351620",
    "respondida": false,
-   "oculto": false
+   "oculto": false,
+   "desactualizada": true
   },
   {
    "id": "fbc_844387018347846_1497911522176755",
@@ -930,7 +935,8 @@ window.ALERTAS_DATA = {
    "origen": "anuncio",
    "url": "https://www.facebook.com/122122446681335379/posts/122105974647335379?comment_id=1620907092780987",
    "respondida": false,
-   "oculto": false
+   "oculto": false,
+   "desactualizada": true
   },
   {
    "id": "igc_17896371120653632",
@@ -1216,7 +1222,7 @@ window.ALERTAS_DATA = {
  "atendidas": {
   "7": {
    "respondidas": 1,
-   "ocultas": 56
+   "ocultas": 55
   },
   "30": {
    "respondidas": 5,
@@ -1269,12 +1275,12 @@ window.ALERTAS_DATA = {
    "url": "https://business.facebook.com/latest/inbox/all?asset_id=110427318472531"
   },
   {
-   "pagina_key": "autonomia",
-   "pagina": "Autonomía con Sentido",
+   "pagina_key": "tepeyac",
+   "pagina": "Equilibrio Total Tepeyac",
    "no_leidos": 1,
    "no_leidos_24h": 1,
-   "mas_antiguo": "2026-12-12T17:28:42+0000",
-   "url": "https://business.facebook.com/latest/inbox/all?asset_id=930200630167541"
+   "mas_antiguo": "2026-12-12T19:38:05+0000",
+   "url": "https://business.facebook.com/latest/inbox/all?asset_id=369505499570832"
   }
  ]
 };
