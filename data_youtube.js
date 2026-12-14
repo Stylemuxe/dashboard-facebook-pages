@@ -1,5 +1,5 @@
 window.YOUTUBE_DATA = {
- "generado": "2026-12-14 15:16",
+ "generado": "2026-12-14 16:15",
  "canales": {
   "equilibrio_total": {
    "nombre": "Equilibrio Total MX",
@@ -8,7 +8,7 @@ window.YOUTUBE_DATA = {
    "thumbnail": "https://yt3.ggpht.com/wKUE9loVkrO5_K-ejsPCVbx0hvdjg1fh5HPUv4jiFIuOrtCRahq1cFJgJVS26k3ycu5BaK3VGg=s240-c-k-c0x00ffffff-no-rj",
    "seguidores": 8470,
    "vistas_totales": 2065584,
-   "video_count": 124,
+   "video_count": 125,
    "historial_seguidores": [
     {
      "fecha": "2026-08-17",
@@ -603,6 +603,16 @@ window.YOUTUBE_DATA = {
    ],
    "videos": [
     {
+     "id": "NiAERPKuvYc",
+     "titulo": "A veces, dejar de salir a caminar significa mucho más que dejar de hacer ejercicio.",
+     "fecha": "2026-12-14T21:32:38Z",
+     "miniatura": "https://i.ytimg.com/vi/NiAERPKuvYc/mqdefault.jpg",
+     "url": "https://www.youtube.com/watch?v=NiAERPKuvYc",
+     "vistas": 317,
+     "likes": 8,
+     "comentarios": 0
+    },
+    {
      "id": "KrabNMRnN0E",
      "titulo": "RODILLAS FUERTES | Ejercicios de fuerza y movilidad en casa | Día 10/10",
      "fecha": "2026-12-14T17:30:00Z",
@@ -638,7 +648,7 @@ window.YOUTUBE_DATA = {
      "fecha": "2026-12-14T17:28:23Z",
      "miniatura": "https://i.ytimg.com/vi/mBCbdd9zGco/mqdefault.jpg",
      "url": "https://www.youtube.com/watch?v=mBCbdd9zGco",
-     "vistas": 0,
+     "vistas": 1,
      "likes": 0,
      "comentarios": 0
     },
@@ -648,7 +658,7 @@ window.YOUTUBE_DATA = {
      "fecha": "2026-12-14T17:27:58Z",
      "miniatura": "https://i.ytimg.com/vi/s6z_Kw5L7gw/mqdefault.jpg",
      "url": "https://www.youtube.com/watch?v=s6z_Kw5L7gw",
-     "vistas": 0,
+     "vistas": 1,
      "likes": 0,
      "comentarios": 0
     },
@@ -688,8 +698,8 @@ window.YOUTUBE_DATA = {
      "fecha": "2026-12-14T14:00:09Z",
      "miniatura": "https://i.ytimg.com/vi/_kEkV3hoEnE/mqdefault.jpg",
      "url": "https://www.youtube.com/watch?v=_kEkV3hoEnE",
-     "vistas": 1103,
-     "likes": 17,
+     "vistas": 1126,
+     "likes": 18,
      "comentarios": 0
     },
     {
@@ -778,7 +788,7 @@ window.YOUTUBE_DATA = {
      "fecha": "2026-12-08T16:49:16Z",
      "miniatura": "https://i.ytimg.com/vi/jy2Qy0DmG9M/mqdefault.jpg",
      "url": "https://www.youtube.com/watch?v=jy2Qy0DmG9M",
-     "vistas": 892,
+     "vistas": 893,
      "likes": 8,
      "comentarios": 0
     },
@@ -790,16 +800,6 @@ window.YOUTUBE_DATA = {
      "url": "https://www.youtube.com/watch?v=aNAtZnr1X48",
      "vistas": 58,
      "likes": 1,
-     "comentarios": 0
-    },
-    {
-     "id": "md2-5PZT9o4",
-     "titulo": "Así de grandes son los avances cuando no te rindes. 💪",
-     "fecha": "2026-12-04T15:00:25Z",
-     "miniatura": "https://i.ytimg.com/vi/md2-5PZT9o4/mqdefault.jpg",
-     "url": "https://www.youtube.com/watch?v=md2-5PZT9o4",
-     "vistas": 1047,
-     "likes": 6,
      "comentarios": 0
     }
    ]
