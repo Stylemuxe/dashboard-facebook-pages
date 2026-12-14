@@ -1,5 +1,5 @@
 window.ALERTAS_DATA = {
- "generado": "2026-12-14 13:48",
+ "generado": "2026-12-14 14:15",
  "ventanas": {
   "comentarios_dias": 90,
   "mensajes_dias": 90,
@@ -15,9 +15,9 @@ window.ALERTAS_DATA = {
   {
    "clave": "fb_comentarios",
    "nombre": "Comentarios de Facebook",
-   "revisados": 13327,
+   "revisados": 13328,
    "estado": "parcial",
-   "nota": "Faltó tiempo para 74 publicaciones con comentarios nuevos: se leen en la siguiente actualización"
+   "nota": "No se pudo leer: Ser Humano Beth"
   },
   {
    "clave": "ig_comentarios",
@@ -1045,7 +1045,7 @@ window.ALERTAS_DATA = {
  "atendidas": {
   "7": {
    "respondidas": 1,
-   "ocultas": 36
+   "ocultas": 35
   },
   "30": {
    "respondidas": 4,
