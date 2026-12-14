@@ -1,5 +1,5 @@
 window.YOUTUBE_DATA = {
- "generado": "2026-12-14 08:20",
+ "generado": "2026-12-14 08:36",
  "canales": {
   "equilibrio_total": {
    "nombre": "Equilibrio Total MX",
@@ -608,7 +608,7 @@ window.YOUTUBE_DATA = {
      "fecha": "2026-12-14T14:00:09Z",
      "miniatura": "https://i.ytimg.com/vi/_kEkV3hoEnE/mqdefault.jpg",
      "url": "https://www.youtube.com/watch?v=_kEkV3hoEnE",
-     "vistas": 83,
+     "vistas": 162,
      "likes": 3,
      "comentarios": 0
     },
@@ -659,7 +659,7 @@ window.YOUTUBE_DATA = {
      "miniatura": "https://i.ytimg.com/vi/m7iePUUBums/mqdefault.jpg",
      "url": "https://www.youtube.com/watch?v=m7iePUUBums",
      "vistas": 1060,
-     "likes": 12,
+     "likes": 13,
      "comentarios": 0
     },
     {
