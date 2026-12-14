@@ -1,5 +1,5 @@
 window.ALERTAS_DATA = {
- "generado": "2026-12-14 12:14",
+ "generado": "2026-12-14 13:15",
  "ventanas": {
   "comentarios_dias": 90,
   "mensajes_dias": 90,
@@ -15,14 +15,14 @@ window.ALERTAS_DATA = {
   {
    "clave": "fb_comentarios",
    "nombre": "Comentarios de Facebook",
-   "revisados": 13344,
+   "revisados": 13328,
    "estado": "parcial",
-   "nota": "No se pudo leer: Equilibrio Total"
+   "nota": "No se pudo leer: Ser Humano Beth"
   },
   {
    "clave": "ig_comentarios",
    "nombre": "Comentarios de Instagram",
-   "revisados": 334,
+   "revisados": 335,
    "estado": "parcial",
    "nota": "Faltó tiempo para 10 publicaciones con comentarios nuevos: se leen en la siguiente actualización"
   },
@@ -36,7 +36,7 @@ window.ALERTAS_DATA = {
   {
    "clave": "messenger",
    "nombre": "Mensajes de Messenger",
-   "revisados": 255,
+   "revisados": 274,
    "estado": "ok",
    "nota": null
   },
@@ -1045,7 +1045,7 @@ window.ALERTAS_DATA = {
  "atendidas": {
   "7": {
    "respondidas": 1,
-   "ocultas": 37
+   "ocultas": 36
   },
   "30": {
    "respondidas": 4,
@@ -1053,7 +1053,7 @@ window.ALERTAS_DATA = {
   },
   "60": {
    "respondidas": 26,
-   "ocultas": 348
+   "ocultas": 347
   },
   "90": {
    "respondidas": 43,
@@ -1068,34 +1068,18 @@ window.ALERTAS_DATA = {
   {
    "pagina_key": "beth",
    "pagina": "Ser Humano Beth",
-   "no_leidos": 4,
-   "no_leidos_24h": 1,
+   "no_leidos": 5,
+   "no_leidos_24h": 2,
    "mas_antiguo": "2026-12-05T01:33:53+0000",
    "url": "https://business.facebook.com/latest/inbox/all?asset_id=101140822565542"
   },
   {
    "pagina_key": "mexico",
    "pagina": "Equilibrio Total México",
-   "no_leidos": 2,
-   "no_leidos_24h": 0,
+   "no_leidos": 3,
+   "no_leidos_24h": 2,
    "mas_antiguo": "2026-12-11T01:42:46+0000",
    "url": "https://business.facebook.com/latest/inbox/all?asset_id=1090445990823612"
-  },
-  {
-   "pagina_key": "autonomia",
-   "pagina": "Autonomía con Sentido",
-   "no_leidos": 1,
-   "no_leidos_24h": 1,
-   "mas_antiguo": "2026-12-14T15:21:58+0000",
-   "url": "https://business.facebook.com/latest/inbox/all?asset_id=930200630167541"
-  },
-  {
-   "pagina_key": "equilibrio_total",
-   "pagina": "Equilibrio Total",
-   "no_leidos": 1,
-   "no_leidos_24h": 1,
-   "mas_antiguo": "2026-12-14T17:59:38+0000",
-   "url": "https://business.facebook.com/latest/inbox/all?asset_id=103426168998997"
   }
  ]
 };
