@@ -1,5 +1,5 @@
 window.ALERTAS_DATA = {
- "generado": "2026-12-14 09:41",
+ "generado": "2026-12-14 10:15",
  "ventanas": {
   "comentarios_dias": 90,
   "mensajes_dias": 90,
@@ -15,16 +15,16 @@ window.ALERTAS_DATA = {
   {
    "clave": "fb_comentarios",
    "nombre": "Comentarios de Facebook",
-   "revisados": 13374,
+   "revisados": 13375,
    "estado": "parcial",
-   "nota": "Faltó tiempo para 62 publicaciones con comentarios nuevos: se leen en la siguiente actualización"
+   "nota": "Faltó tiempo para 78 publicaciones con comentarios nuevos: se leen en la siguiente actualización"
   },
   {
    "clave": "ig_comentarios",
    "nombre": "Comentarios de Instagram",
-   "revisados": 332,
+   "revisados": 333,
    "estado": "parcial",
-   "nota": "Faltó tiempo para 7 publicaciones con comentarios nuevos: se leen en la siguiente actualización"
+   "nota": "Faltó tiempo para 11 publicaciones con comentarios nuevos: se leen en la siguiente actualización"
   },
   {
    "clave": "fb_resenas",
@@ -36,7 +36,7 @@ window.ALERTAS_DATA = {
   {
    "clave": "messenger",
    "nombre": "Mensajes de Messenger",
-   "revisados": 268,
+   "revisados": 265,
    "estado": "ok",
    "nota": null
   },
@@ -1144,12 +1144,12 @@ window.ALERTAS_DATA = {
    "ocultas": 37
   },
   "30": {
-   "respondidas": 5,
-   "ocultas": 175
+   "respondidas": 4,
+   "ocultas": 174
   },
   "60": {
    "respondidas": 26,
-   "ocultas": 348
+   "ocultas": 347
   },
   "90": {
    "respondidas": 43,
@@ -1157,8 +1157,8 @@ window.ALERTAS_DATA = {
   }
  },
  "atendidas_30d": {
-  "respondidas": 5,
-  "ocultas": 175
+  "respondidas": 4,
+  "ocultas": 174
  },
  "chats_sin_leer": [
   {
@@ -1172,8 +1172,8 @@ window.ALERTAS_DATA = {
   {
    "pagina_key": "equilibrio_total",
    "pagina": "Equilibrio Total",
-   "no_leidos": 15,
-   "no_leidos_24h": 6,
+   "no_leidos": 6,
+   "no_leidos_24h": 2,
    "mas_antiguo": "2026-12-11T00:00:23+0000",
    "url": "https://business.facebook.com/latest/inbox/all?asset_id=103426168998997"
   },
@@ -1184,14 +1184,6 @@ window.ALERTAS_DATA = {
    "no_leidos_24h": 1,
    "mas_antiguo": "2026-12-11T01:42:46+0000",
    "url": "https://business.facebook.com/latest/inbox/all?asset_id=1090445990823612"
-  },
-  {
-   "pagina_key": "edomex",
-   "pagina": "Equilibrio Total Edomex",
-   "no_leidos": 10,
-   "no_leidos_24h": 4,
-   "mas_antiguo": "2026-12-11T04:35:30+0000",
-   "url": "https://business.facebook.com/latest/inbox/all?asset_id=110427318472531"
   },
   {
    "pagina_key": "cuautla",
