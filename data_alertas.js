@@ -1,5 +1,5 @@
 window.ALERTAS_DATA = {
- "generado": "2026-12-14 11:14",
+ "generado": "2026-12-14 12:14",
  "ventanas": {
   "comentarios_dias": 90,
   "mensajes_dias": 90,
@@ -15,14 +15,14 @@ window.ALERTAS_DATA = {
   {
    "clave": "fb_comentarios",
    "nombre": "Comentarios de Facebook",
-   "revisados": 13373,
+   "revisados": 13344,
    "estado": "parcial",
-   "nota": "No se pudo leer: Equilibrio Total, Equilibrio Total Querétaro"
+   "nota": "No se pudo leer: Equilibrio Total"
   },
   {
    "clave": "ig_comentarios",
    "nombre": "Comentarios de Instagram",
-   "revisados": 333,
+   "revisados": 334,
    "estado": "parcial",
    "nota": "Faltó tiempo para 10 publicaciones con comentarios nuevos: se leen en la siguiente actualización"
   },
@@ -36,7 +36,7 @@ window.ALERTAS_DATA = {
   {
    "clave": "messenger",
    "nombre": "Mensajes de Messenger",
-   "revisados": 254,
+   "revisados": 255,
    "estado": "ok",
    "nota": null
   },
@@ -895,22 +895,6 @@ window.ALERTAS_DATA = {
    "oculto": false
   },
   {
-   "id": "fbc_1083043264541854_1784320622884204",
-   "tipo": "comentario",
-   "red": "facebook",
-   "pagina_key": "edomex",
-   "pagina": "Equilibrio Total Edomex",
-   "pagina_id": "110427318472531",
-   "fecha": "2026-09-20T14:01:31+0000",
-   "texto": "Pues la verdad ,no quita el dolor lo q si quita el el varo ,no me funcionó",
-   "categoria": "Resultado del tratamiento",
-   "nivel": "media",
-   "origen": "anuncio",
-   "url": "https://www.facebook.com/reel/2481321362392877/?comment_id=1784320622884204",
-   "respondida": false,
-   "oculto": false
-  },
-  {
    "id": "fbc_1062118273241675_1786786675846653",
    "tipo": "comentario",
    "red": "facebook",
@@ -923,22 +907,6 @@ window.ALERTAS_DATA = {
    "nivel": "baja",
    "origen": "publicacion",
    "url": "https://www.facebook.com/reel/2077380936506525/?comment_id=1786786675846653",
-   "respondida": false,
-   "oculto": false
-  },
-  {
-   "id": "fbc_1083035551209292_1900651267986446",
-   "tipo": "comentario",
-   "red": "facebook",
-   "pagina_key": "edomex",
-   "pagina": "Equilibrio Total Edomex",
-   "pagina_id": "110427318472531",
-   "fecha": "2026-09-19T17:28:33+0000",
-   "texto": "No contestan ni abren",
-   "categoria": "No contestan / seguimiento",
-   "nivel": "media",
-   "origen": "anuncio",
-   "url": "https://www.facebook.com/reel/1086098527131569/?comment_id=1900651267986446",
    "respondida": false,
    "oculto": false
   },
@@ -1081,7 +1049,7 @@ window.ALERTAS_DATA = {
   },
   "30": {
    "respondidas": 4,
-   "ocultas": 174
+   "ocultas": 173
   },
   "60": {
    "respondidas": 26,
@@ -1089,12 +1057,12 @@ window.ALERTAS_DATA = {
   },
   "90": {
    "respondidas": 43,
-   "ocultas": 458
+   "ocultas": 460
   }
  },
  "atendidas_30d": {
   "respondidas": 4,
-  "ocultas": 174
+  "ocultas": 173
  },
  "chats_sin_leer": [
   {
@@ -1109,7 +1077,7 @@ window.ALERTAS_DATA = {
    "pagina_key": "mexico",
    "pagina": "Equilibrio Total México",
    "no_leidos": 2,
-   "no_leidos_24h": 1,
+   "no_leidos_24h": 0,
    "mas_antiguo": "2026-12-11T01:42:46+0000",
    "url": "https://business.facebook.com/latest/inbox/all?asset_id=1090445990823612"
   },
@@ -1126,7 +1094,7 @@ window.ALERTAS_DATA = {
    "pagina": "Equilibrio Total",
    "no_leidos": 1,
    "no_leidos_24h": 1,
-   "mas_antiguo": "2026-12-14T16:45:10+0000",
+   "mas_antiguo": "2026-12-14T17:59:38+0000",
    "url": "https://business.facebook.com/latest/inbox/all?asset_id=103426168998997"
   }
  ]
