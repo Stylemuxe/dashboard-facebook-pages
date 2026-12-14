@@ -1,5 +1,5 @@
 window.ALERTAS_DATA = {
- "generado": "2026-12-14 08:36",
+ "generado": "2026-12-14 09:15",
  "ventanas": {
   "comentarios_dias": 90,
   "mensajes_dias": 90,
@@ -15,14 +15,14 @@ window.ALERTAS_DATA = {
   {
    "clave": "fb_comentarios",
    "nombre": "Comentarios de Facebook",
-   "revisados": 13370,
+   "revisados": 13373,
    "estado": "parcial",
-   "nota": "Faltó tiempo para 78 publicaciones con comentarios nuevos: se leen en la siguiente actualización"
+   "nota": "Faltó tiempo para 77 publicaciones con comentarios nuevos: se leen en la siguiente actualización"
   },
   {
    "clave": "ig_comentarios",
    "nombre": "Comentarios de Instagram",
-   "revisados": 333,
+   "revisados": 332,
    "estado": "parcial",
    "nota": "Faltó tiempo para 11 publicaciones con comentarios nuevos: se leen en la siguiente actualización"
   },
@@ -36,7 +36,7 @@ window.ALERTAS_DATA = {
   {
    "clave": "messenger",
    "nombre": "Mensajes de Messenger",
-   "revisados": 261,
+   "revisados": 268,
    "estado": "ok",
    "nota": null
   },
@@ -61,7 +61,7 @@ window.ALERTAS_DATA = {
    "categoria": "Fraude o engaño",
    "nivel": "alta",
    "origen": "anuncio",
-   "url": "https://www.facebook.com/reel/1545066184345572/?comment_id=1190907210000630",
+   "url": "https://www.facebook.com/reel/1705420344516373/?comment_id=1190907210000630",
    "respondida": false,
    "oculto": false
   },
@@ -1136,22 +1136,6 @@ window.ALERTAS_DATA = {
    "oculto": false,
    "fecha_aprox": true,
    "fecha_texto": "Hace 2 meses"
-  },
-  {
-   "id": "msg_6ad7948299bc",
-   "tipo": "mensaje",
-   "red": "messenger",
-   "pagina_key": "equilibrio_total",
-   "pagina": "Equilibrio Total",
-   "pagina_id": "103426168998997",
-   "fecha": "2026-09-15T14:35:56+0000",
-   "texto": null,
-   "categoria": "Resultado del tratamiento",
-   "nivel": "media",
-   "origen": null,
-   "url": "https://business.facebook.com/latest/inbox/all?asset_id=103426168998997",
-   "respondida": false,
-   "oculto": false
   }
  ],
  "atendidas": {
@@ -1161,7 +1145,7 @@ window.ALERTAS_DATA = {
   },
   "30": {
    "respondidas": 5,
-   "ocultas": 177
+   "ocultas": 175
   },
   "60": {
    "respondidas": 26,
@@ -1174,14 +1158,14 @@ window.ALERTAS_DATA = {
  },
  "atendidas_30d": {
   "respondidas": 5,
-  "ocultas": 177
+  "ocultas": 175
  },
  "chats_sin_leer": [
   {
    "pagina_key": "beth",
    "pagina": "Ser Humano Beth",
-   "no_leidos": 3,
-   "no_leidos_24h": 0,
+   "no_leidos": 4,
+   "no_leidos_24h": 1,
    "mas_antiguo": "2026-12-05T01:33:53+0000",
    "url": "https://business.facebook.com/latest/inbox/all?asset_id=101140822565542"
   },
@@ -1189,7 +1173,7 @@ window.ALERTAS_DATA = {
    "pagina_key": "equilibrio_total",
    "pagina": "Equilibrio Total",
    "no_leidos": 15,
-   "no_leidos_24h": 7,
+   "no_leidos_24h": 6,
    "mas_antiguo": "2026-12-11T00:00:23+0000",
    "url": "https://business.facebook.com/latest/inbox/all?asset_id=103426168998997"
   },
@@ -1208,14 +1192,6 @@ window.ALERTAS_DATA = {
    "no_leidos_24h": 4,
    "mas_antiguo": "2026-12-11T01:49:09+0000",
    "url": "https://business.facebook.com/latest/inbox/all?asset_id=110427318472531"
-  },
-  {
-   "pagina_key": "autonomia",
-   "pagina": "Autonomía con Sentido",
-   "no_leidos": 4,
-   "no_leidos_24h": 2,
-   "mas_antiguo": "2026-12-12T20:36:58+0000",
-   "url": "https://business.facebook.com/latest/inbox/all?asset_id=930200630167541"
   },
   {
    "pagina_key": "cuautla",
