@@ -1,14 +1,14 @@
 window.YOUTUBE_DATA = {
- "generado": "2026-12-12 13:16",
+ "generado": "2026-12-14 08:20",
  "canales": {
   "equilibrio_total": {
    "nombre": "Equilibrio Total MX",
    "handle": "EquilibrioTotalmx",
    "channel_id": "UCn6XCXHFXnr5-UqiH4s9QMA",
    "thumbnail": "https://yt3.ggpht.com/wKUE9loVkrO5_K-ejsPCVbx0hvdjg1fh5HPUv4jiFIuOrtCRahq1cFJgJVS26k3ycu5BaK3VGg=s240-c-k-c0x00ffffff-no-rj",
-   "seguidores": 8460,
-   "vistas_totales": 2061306,
-   "video_count": 113,
+   "seguidores": 8470,
+   "vistas_totales": 2064734,
+   "video_count": 116,
    "historial_seguidores": [
     {
      "fecha": "2026-08-17",
@@ -594,17 +594,72 @@ window.YOUTUBE_DATA = {
      "fecha": "2026-12-12",
      "seguidores": 8460,
      "vistas_totales": 2061306
+    },
+    {
+     "fecha": "2026-12-14",
+     "seguidores": 8470,
+     "vistas_totales": 2064734
     }
    ],
    "videos": [
+    {
+     "id": "_kEkV3hoEnE",
+     "titulo": "¿Dolor lumbar? 🛑",
+     "fecha": "2026-12-14T14:00:09Z",
+     "miniatura": "https://i.ytimg.com/vi/_kEkV3hoEnE/mqdefault.jpg",
+     "url": "https://www.youtube.com/watch?v=_kEkV3hoEnE",
+     "vistas": 83,
+     "likes": 3,
+     "comentarios": 0
+    },
+    {
+     "id": "HI8UbcclHMo",
+     "titulo": "BRAZOS DE ACERO 💪 Ejercicios para fortalecer tus brazos en casa | 18 min | Día 2/10",
+     "fecha": "2026-12-14T01:00:06Z",
+     "miniatura": "https://i.ytimg.com/vi/HI8UbcclHMo/mqdefault.jpg",
+     "url": "https://www.youtube.com/watch?v=HI8UbcclHMo",
+     "vistas": 13,
+     "likes": 0,
+     "comentarios": 0
+    },
+    {
+     "id": "hiH-WyIA3Sk",
+     "titulo": "¿Tu primera reacción cuando te duele algo es dejar de moverte? 🛑",
+     "fecha": "2026-12-13T14:00:37Z",
+     "miniatura": "https://i.ytimg.com/vi/hiH-WyIA3Sk/mqdefault.jpg",
+     "url": "https://www.youtube.com/watch?v=hiH-WyIA3Sk",
+     "vistas": 967,
+     "likes": 8,
+     "comentarios": 0
+    },
+    {
+     "id": "wfWRY41b46Y",
+     "titulo": "PIERNAS DE ACERO 💪 Rutina completa para fortalecer tus piernas en casa | 18 min | Día 1/10",
+     "fecha": "2026-12-13T14:00:05Z",
+     "miniatura": "https://i.ytimg.com/vi/wfWRY41b46Y/mqdefault.jpg",
+     "url": "https://www.youtube.com/watch?v=wfWRY41b46Y",
+     "vistas": 25,
+     "likes": 1,
+     "comentarios": 0
+    },
+    {
+     "id": "E4HMCZWzXwY",
+     "titulo": "¿A ti también te duele la espalda… o eres de los que dice \"nomás tantito\"? 😅",
+     "fecha": "2026-12-12T20:18:44Z",
+     "miniatura": "https://i.ytimg.com/vi/E4HMCZWzXwY/mqdefault.jpg",
+     "url": "https://www.youtube.com/watch?v=E4HMCZWzXwY",
+     "vistas": 1003,
+     "likes": 14,
+     "comentarios": 0
+    },
     {
      "id": "m7iePUUBums",
      "titulo": "\"Lo que quiero es no quedarme sentada en una silla por el dolor.\"",
      "fecha": "2026-12-12T02:00:31Z",
      "miniatura": "https://i.ytimg.com/vi/m7iePUUBums/mqdefault.jpg",
      "url": "https://www.youtube.com/watch?v=m7iePUUBums",
-     "vistas": 939,
-     "likes": 11,
+     "vistas": 1060,
+     "likes": 12,
      "comentarios": 0
     },
     {
@@ -613,7 +668,7 @@ window.YOUTUBE_DATA = {
      "fecha": "2026-12-10T22:35:25Z",
      "miniatura": "https://i.ytimg.com/vi/bC57ADrA1Mk/mqdefault.jpg",
      "url": "https://www.youtube.com/watch?v=bC57ADrA1Mk",
-     "vistas": 1013,
+     "vistas": 1019,
      "likes": 3,
      "comentarios": 0
     },
@@ -623,7 +678,7 @@ window.YOUTUBE_DATA = {
      "fecha": "2026-12-10T19:24:53Z",
      "miniatura": "https://i.ytimg.com/vi/TIaTAaKG8nU/mqdefault.jpg",
      "url": "https://www.youtube.com/watch?v=TIaTAaKG8nU",
-     "vistas": 766,
+     "vistas": 777,
      "likes": 7,
      "comentarios": 0
     },
@@ -633,8 +688,8 @@ window.YOUTUBE_DATA = {
      "fecha": "2026-12-09T01:43:48Z",
      "miniatura": "https://i.ytimg.com/vi/0HUxjgA_fPc/mqdefault.jpg",
      "url": "https://www.youtube.com/watch?v=0HUxjgA_fPc",
-     "vistas": 1280,
-     "likes": 23,
+     "vistas": 1296,
+     "likes": 24,
      "comentarios": 0
     },
     {
@@ -643,7 +698,7 @@ window.YOUTUBE_DATA = {
      "fecha": "2026-12-08T16:49:16Z",
      "miniatura": "https://i.ytimg.com/vi/jy2Qy0DmG9M/mqdefault.jpg",
      "url": "https://www.youtube.com/watch?v=jy2Qy0DmG9M",
-     "vistas": 887,
+     "vistas": 892,
      "likes": 8,
      "comentarios": 0
     },
@@ -653,7 +708,7 @@ window.YOUTUBE_DATA = {
      "fecha": "2026-12-07T23:31:23Z",
      "miniatura": "https://i.ytimg.com/vi/aNAtZnr1X48/mqdefault.jpg",
      "url": "https://www.youtube.com/watch?v=aNAtZnr1X48",
-     "vistas": 46,
+     "vistas": 58,
      "likes": 1,
      "comentarios": 0
     },
@@ -663,7 +718,7 @@ window.YOUTUBE_DATA = {
      "fecha": "2026-12-04T15:00:25Z",
      "miniatura": "https://i.ytimg.com/vi/md2-5PZT9o4/mqdefault.jpg",
      "url": "https://www.youtube.com/watch?v=md2-5PZT9o4",
-     "vistas": 1039,
+     "vistas": 1046,
      "likes": 6,
      "comentarios": 0
     },
@@ -673,7 +728,7 @@ window.YOUTUBE_DATA = {
      "fecha": "2026-12-03T15:00:04Z",
      "miniatura": "https://i.ytimg.com/vi/IfGjCv_EnE8/mqdefault.jpg",
      "url": "https://www.youtube.com/watch?v=IfGjCv_EnE8",
-     "vistas": 1114,
+     "vistas": 1117,
      "likes": 14,
      "comentarios": 2
     },
@@ -683,8 +738,8 @@ window.YOUTUBE_DATA = {
      "fecha": "2026-12-02T23:44:20Z",
      "miniatura": "https://i.ytimg.com/vi/rfoqNBEyPQY/mqdefault.jpg",
      "url": "https://www.youtube.com/watch?v=rfoqNBEyPQY",
-     "vistas": 3061,
-     "likes": 68,
+     "vistas": 3068,
+     "likes": 69,
      "comentarios": 0
     },
     {
@@ -693,7 +748,7 @@ window.YOUTUBE_DATA = {
      "fecha": "2026-12-02T14:00:09Z",
      "miniatura": "https://i.ytimg.com/vi/_SkhIlvHYuk/mqdefault.jpg",
      "url": "https://www.youtube.com/watch?v=_SkhIlvHYuk",
-     "vistas": 1075,
+     "vistas": 1077,
      "likes": 10,
      "comentarios": 2
     },
@@ -703,8 +758,8 @@ window.YOUTUBE_DATA = {
      "fecha": "2026-12-02T03:00:04Z",
      "miniatura": "https://i.ytimg.com/vi/ux1LT4B6yvs/mqdefault.jpg",
      "url": "https://www.youtube.com/watch?v=ux1LT4B6yvs",
-     "vistas": 6653,
-     "likes": 112,
+     "vistas": 6825,
+     "likes": 113,
      "comentarios": 0
     },
     {
@@ -713,7 +768,7 @@ window.YOUTUBE_DATA = {
      "fecha": "2026-12-01T15:33:32Z",
      "miniatura": "https://i.ytimg.com/vi/iGvMvcnEFpY/mqdefault.jpg",
      "url": "https://www.youtube.com/watch?v=iGvMvcnEFpY",
-     "vistas": 562,
+     "vistas": 564,
      "likes": 5,
      "comentarios": 0
     },
@@ -723,7 +778,7 @@ window.YOUTUBE_DATA = {
      "fecha": "2026-11-30T22:33:18Z",
      "miniatura": "https://i.ytimg.com/vi/ilid13VFZAM/mqdefault.jpg",
      "url": "https://www.youtube.com/watch?v=ilid13VFZAM",
-     "vistas": 94,
+     "vistas": 99,
      "likes": 1,
      "comentarios": 0
     },
@@ -733,7 +788,7 @@ window.YOUTUBE_DATA = {
      "fecha": "2026-11-30T19:06:05Z",
      "miniatura": "https://i.ytimg.com/vi/D9ZkLZCCOcI/mqdefault.jpg",
      "url": "https://www.youtube.com/watch?v=D9ZkLZCCOcI",
-     "vistas": 1113,
+     "vistas": 1119,
      "likes": 11,
      "comentarios": 0
     },
@@ -743,58 +798,8 @@ window.YOUTUBE_DATA = {
      "fecha": "2026-11-27T00:16:40Z",
      "miniatura": "https://i.ytimg.com/vi/JfbteJOvUHg/mqdefault.jpg",
      "url": "https://www.youtube.com/watch?v=JfbteJOvUHg",
-     "vistas": 1398,
+     "vistas": 1400,
      "likes": 25,
-     "comentarios": 0
-    },
-    {
-     "id": "tPoZoRFFUdc",
-     "titulo": "¿Te dejarías enterrar agujas… gratis? 😅",
-     "fecha": "2026-11-25T01:40:46Z",
-     "miniatura": "https://i.ytimg.com/vi/tPoZoRFFUdc/mqdefault.jpg",
-     "url": "https://www.youtube.com/watch?v=tPoZoRFFUdc",
-     "vistas": 153855,
-     "likes": 2049,
-     "comentarios": 16
-    },
-    {
-     "id": "F-ceIUqtf8s",
-     "titulo": "¿Amaneciste con dolor de rodilla sin razón aparente? 🦵",
-     "fecha": "2026-11-24T00:57:18Z",
-     "miniatura": "https://i.ytimg.com/vi/F-ceIUqtf8s/mqdefault.jpg",
-     "url": "https://www.youtube.com/watch?v=F-ceIUqtf8s",
-     "vistas": 2290,
-     "likes": 20,
-     "comentarios": 0
-    },
-    {
-     "id": "9CRXUB3XTNY",
-     "titulo": "Hernia discal: no siempre significa cirugía",
-     "fecha": "2026-11-18T04:00:02Z",
-     "miniatura": "https://i.ytimg.com/vi/9CRXUB3XTNY/mqdefault.jpg",
-     "url": "https://www.youtube.com/watch?v=9CRXUB3XTNY",
-     "vistas": 1320,
-     "likes": 14,
-     "comentarios": 0
-    },
-    {
-     "id": "VGG3L3txVSk",
-     "titulo": "¿Dolor de hombro que \"ya se va a pasar\"?",
-     "fecha": "2026-11-14T20:23:17Z",
-     "miniatura": "https://i.ytimg.com/vi/VGG3L3txVSk/mqdefault.jpg",
-     "url": "https://www.youtube.com/watch?v=VGG3L3txVSk",
-     "vistas": 643,
-     "likes": 2,
-     "comentarios": 0
-    },
-    {
-     "id": "1HLp9gBeyjU",
-     "titulo": "La pastilla barata, sale cara...",
-     "fecha": "2026-11-13T23:02:19Z",
-     "miniatura": "https://i.ytimg.com/vi/1HLp9gBeyjU/mqdefault.jpg",
-     "url": "https://www.youtube.com/watch?v=1HLp9gBeyjU",
-     "vistas": 1581,
-     "likes": 60,
      "comentarios": 0
     }
    ]
