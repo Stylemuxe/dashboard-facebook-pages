@@ -1,5 +1,5 @@
 window.YOUTUBE_DATA = {
- "generado": "2026-12-14 11:14",
+ "generado": "2026-12-14 12:14",
  "canales": {
   "equilibrio_total": {
    "nombre": "Equilibrio Total MX",
@@ -8,7 +8,7 @@ window.YOUTUBE_DATA = {
    "thumbnail": "https://yt3.ggpht.com/wKUE9loVkrO5_K-ejsPCVbx0hvdjg1fh5HPUv4jiFIuOrtCRahq1cFJgJVS26k3ycu5BaK3VGg=s240-c-k-c0x00ffffff-no-rj",
    "seguidores": 8470,
    "vistas_totales": 2065584,
-   "video_count": 116,
+   "video_count": 124,
    "historial_seguidores": [
     {
      "fecha": "2026-08-17",
@@ -603,13 +603,93 @@ window.YOUTUBE_DATA = {
    ],
    "videos": [
     {
+     "id": "KrabNMRnN0E",
+     "titulo": "RODILLAS FUERTES | Ejercicios de fuerza y movilidad en casa | Día 10/10",
+     "fecha": "2026-12-14T17:30:00Z",
+     "miniatura": "https://i.ytimg.com/vi/KrabNMRnN0E/mqdefault.jpg",
+     "url": "https://www.youtube.com/watch?v=KrabNMRnN0E",
+     "vistas": 0,
+     "likes": 0,
+     "comentarios": 0
+    },
+    {
+     "id": "aua8Mz7qJrA",
+     "titulo": "RELAJA TU ESPALDA Y HOMBROS | 15 minutos de movilidad suave en casa | Día 9/10",
+     "fecha": "2026-12-14T17:29:30Z",
+     "miniatura": "https://i.ytimg.com/vi/aua8Mz7qJrA/mqdefault.jpg",
+     "url": "https://www.youtube.com/watch?v=aua8Mz7qJrA",
+     "vistas": 0,
+     "likes": 0,
+     "comentarios": 0
+    },
+    {
+     "id": "NdxZpeIlmxE",
+     "titulo": "BRAZOS Y HOMBROS FUERTES | Rutina de fuerza y movilidad en casa | 18 min | Día 8/10",
+     "fecha": "2026-12-14T17:29:02Z",
+     "miniatura": "https://i.ytimg.com/vi/NdxZpeIlmxE/mqdefault.jpg",
+     "url": "https://www.youtube.com/watch?v=NdxZpeIlmxE",
+     "vistas": 0,
+     "likes": 0,
+     "comentarios": 0
+    },
+    {
+     "id": "mBCbdd9zGco",
+     "titulo": "PIERNAS Y CADERA DE ACERO | Rutina de fortalecimiento en casa | 20 min | Día 7/10",
+     "fecha": "2026-12-14T17:28:23Z",
+     "miniatura": "https://i.ytimg.com/vi/mBCbdd9zGco/mqdefault.jpg",
+     "url": "https://www.youtube.com/watch?v=mBCbdd9zGco",
+     "vistas": 0,
+     "likes": 0,
+     "comentarios": 0
+    },
+    {
+     "id": "s6z_Kw5L7gw",
+     "titulo": "ACTIVA TODO TU CUERPO | Rutina completa para principiantes en casa | 18 min | Día 6/10",
+     "fecha": "2026-12-14T17:27:58Z",
+     "miniatura": "https://i.ytimg.com/vi/s6z_Kw5L7gw/mqdefault.jpg",
+     "url": "https://www.youtube.com/watch?v=s6z_Kw5L7gw",
+     "vistas": 0,
+     "likes": 0,
+     "comentarios": 0
+    },
+    {
+     "id": "dZrFGXID__Y",
+     "titulo": "PIES Y TOBILLOS FUERTES | Ejercicios de movilidad y equilibrio en casa | 15 min | Día 5/10",
+     "fecha": "2026-12-14T17:27:33Z",
+     "miniatura": "https://i.ytimg.com/vi/dZrFGXID__Y/mqdefault.jpg",
+     "url": "https://www.youtube.com/watch?v=dZrFGXID__Y",
+     "vistas": 0,
+     "likes": 0,
+     "comentarios": 0
+    },
+    {
+     "id": "l5TmKxCubHQ",
+     "titulo": "ABDOMEN Y ESPALDA FUERTES | Fortalece el centro de tu cuerpo | 18 min | Día 4/10",
+     "fecha": "2026-12-14T17:27:03Z",
+     "miniatura": "https://i.ytimg.com/vi/l5TmKxCubHQ/mqdefault.jpg",
+     "url": "https://www.youtube.com/watch?v=l5TmKxCubHQ",
+     "vistas": 0,
+     "likes": 0,
+     "comentarios": 0
+    },
+    {
+     "id": "wI70axiMoc8",
+     "titulo": "MOVILIDAD ARTICULAR | Ejercicios para mover todo tu cuerpo en casa | 15 min | Día 3/10",
+     "fecha": "2026-12-14T17:26:47Z",
+     "miniatura": "https://i.ytimg.com/vi/wI70axiMoc8/mqdefault.jpg",
+     "url": "https://www.youtube.com/watch?v=wI70axiMoc8",
+     "vistas": 1,
+     "likes": 0,
+     "comentarios": 0
+    },
+    {
      "id": "_kEkV3hoEnE",
      "titulo": "¿Dolor lumbar? 🛑",
      "fecha": "2026-12-14T14:00:09Z",
      "miniatura": "https://i.ytimg.com/vi/_kEkV3hoEnE/mqdefault.jpg",
      "url": "https://www.youtube.com/watch?v=_kEkV3hoEnE",
-     "vistas": 648,
-     "likes": 14,
+     "vistas": 743,
+     "likes": 16,
      "comentarios": 0
     },
     {
@@ -638,7 +718,7 @@ window.YOUTUBE_DATA = {
      "fecha": "2026-12-13T14:00:05Z",
      "miniatura": "https://i.ytimg.com/vi/wfWRY41b46Y/mqdefault.jpg",
      "url": "https://www.youtube.com/watch?v=wfWRY41b46Y",
-     "vistas": 26,
+     "vistas": 27,
      "likes": 2,
      "comentarios": 0
     },
@@ -720,86 +800,6 @@ window.YOUTUBE_DATA = {
      "url": "https://www.youtube.com/watch?v=md2-5PZT9o4",
      "vistas": 1046,
      "likes": 6,
-     "comentarios": 0
-    },
-    {
-     "id": "IfGjCv_EnE8",
-     "titulo": "¿Te identificaste? ¿Cuántas de estas señales cumpliste? 👀",
-     "fecha": "2026-12-03T15:00:04Z",
-     "miniatura": "https://i.ytimg.com/vi/IfGjCv_EnE8/mqdefault.jpg",
-     "url": "https://www.youtube.com/watch?v=IfGjCv_EnE8",
-     "vistas": 1117,
-     "likes": 14,
-     "comentarios": 2
-    },
-    {
-     "id": "rfoqNBEyPQY",
-     "titulo": "¿Te duele el hombro? ¡Cuidado con el manguito rotador! 🎄",
-     "fecha": "2026-12-02T23:44:20Z",
-     "miniatura": "https://i.ytimg.com/vi/rfoqNBEyPQY/mqdefault.jpg",
-     "url": "https://www.youtube.com/watch?v=rfoqNBEyPQY",
-     "vistas": 3068,
-     "likes": 69,
-     "comentarios": 0
-    },
-    {
-     "id": "_SkhIlvHYuk",
-     "titulo": "¿Sabías que no todas las molestias se tratan de la misma manera?",
-     "fecha": "2026-12-02T14:00:09Z",
-     "miniatura": "https://i.ytimg.com/vi/_SkhIlvHYuk/mqdefault.jpg",
-     "url": "https://www.youtube.com/watch?v=_SkhIlvHYuk",
-     "vistas": 1077,
-     "likes": 10,
-     "comentarios": 2
-    },
-    {
-     "id": "ux1LT4B6yvs",
-     "titulo": "¿Qué es la neuropatía diabética? Pies dormidos y ardor",
-     "fecha": "2026-12-02T03:00:04Z",
-     "miniatura": "https://i.ytimg.com/vi/ux1LT4B6yvs/mqdefault.jpg",
-     "url": "https://www.youtube.com/watch?v=ux1LT4B6yvs",
-     "vistas": 6833,
-     "likes": 113,
-     "comentarios": 0
-    },
-    {
-     "id": "iGvMvcnEFpY",
-     "titulo": "Si ya te acostumbraste al cuello tenso y a la espalda cargada, a lo mejor ya ni lo notas.",
-     "fecha": "2026-12-01T15:33:32Z",
-     "miniatura": "https://i.ytimg.com/vi/iGvMvcnEFpY/mqdefault.jpg",
-     "url": "https://www.youtube.com/watch?v=iGvMvcnEFpY",
-     "vistas": 564,
-     "likes": 5,
-     "comentarios": 0
-    },
-    {
-     "id": "ilid13VFZAM",
-     "titulo": "Me quitaron un dolor de cuello que no sabía que tenía | Testimonio de Laura · Equilibrio Total",
-     "fecha": "2026-11-30T22:33:18Z",
-     "miniatura": "https://i.ytimg.com/vi/ilid13VFZAM/mqdefault.jpg",
-     "url": "https://www.youtube.com/watch?v=ilid13VFZAM",
-     "vistas": 99,
-     "likes": 1,
-     "comentarios": 0
-    },
-    {
-     "id": "D9ZkLZCCOcI",
-     "titulo": "Alejandra, otra vez la cadera…🎸",
-     "fecha": "2026-11-30T19:06:05Z",
-     "miniatura": "https://i.ytimg.com/vi/D9ZkLZCCOcI/mqdefault.jpg",
-     "url": "https://www.youtube.com/watch?v=D9ZkLZCCOcI",
-     "vistas": 1119,
-     "likes": 11,
-     "comentarios": 0
-    },
-    {
-     "id": "JfbteJOvUHg",
-     "titulo": "¿Te duele la espalda y crees que necesitas un ajuste? 👀",
-     "fecha": "2026-11-27T00:16:40Z",
-     "miniatura": "https://i.ytimg.com/vi/JfbteJOvUHg/mqdefault.jpg",
-     "url": "https://www.youtube.com/watch?v=JfbteJOvUHg",
-     "vistas": 1400,
-     "likes": 25,
      "comentarios": 0
     }
    ]
