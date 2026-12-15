@@ -1,5 +1,5 @@
 window.YOUTUBE_DATA = {
- "generado": "2026-12-15 03:15",
+ "generado": "2026-12-15 04:15",
  "canales": {
   "equilibrio_total": {
    "nombre": "Equilibrio Total MX",
@@ -7,7 +7,7 @@ window.YOUTUBE_DATA = {
    "channel_id": "UCn6XCXHFXnr5-UqiH4s9QMA",
    "thumbnail": "https://yt3.ggpht.com/wKUE9loVkrO5_K-ejsPCVbx0hvdjg1fh5HPUv4jiFIuOrtCRahq1cFJgJVS26k3ycu5BaK3VGg=s240-c-k-c0x00ffffff-no-rj",
    "seguidores": 8480,
-   "vistas_totales": 2065584,
+   "vistas_totales": 2067368,
    "video_count": 126,
    "historial_seguidores": [
     {
@@ -603,7 +603,7 @@ window.YOUTUBE_DATA = {
     {
      "fecha": "2026-12-15",
      "seguidores": 8480,
-     "vistas_totales": 2065584
+     "vistas_totales": 2067368
     }
    ],
    "videos": [
@@ -623,7 +623,7 @@ window.YOUTUBE_DATA = {
      "fecha": "2026-12-14T21:32:38Z",
      "miniatura": "https://i.ytimg.com/vi/NiAERPKuvYc/mqdefault.jpg",
      "url": "https://www.youtube.com/watch?v=NiAERPKuvYc",
-     "vistas": 1191,
+     "vistas": 1211,
      "likes": 29,
      "comentarios": 0
     },
@@ -663,7 +663,7 @@ window.YOUTUBE_DATA = {
      "fecha": "2026-12-14T17:28:23Z",
      "miniatura": "https://i.ytimg.com/vi/mBCbdd9zGco/mqdefault.jpg",
      "url": "https://www.youtube.com/watch?v=mBCbdd9zGco",
-     "vistas": 8,
+     "vistas": 9,
      "likes": 0,
      "comentarios": 0
     },
@@ -675,7 +675,7 @@ window.YOUTUBE_DATA = {
      "url": "https://www.youtube.com/watch?v=s6z_Kw5L7gw",
      "vistas": 9,
      "likes": 0,
-     "comentarios": 0
+     "comentarios": 1
     },
     {
      "id": "dZrFGXID__Y",
@@ -753,7 +753,7 @@ window.YOUTUBE_DATA = {
      "fecha": "2026-12-12T20:18:44Z",
      "miniatura": "https://i.ytimg.com/vi/E4HMCZWzXwY/mqdefault.jpg",
      "url": "https://www.youtube.com/watch?v=E4HMCZWzXwY",
-     "vistas": 1011,
+     "vistas": 1013,
      "likes": 14,
      "comentarios": 0
     },
@@ -773,7 +773,7 @@ window.YOUTUBE_DATA = {
      "fecha": "2026-12-10T22:35:25Z",
      "miniatura": "https://i.ytimg.com/vi/bC57ADrA1Mk/mqdefault.jpg",
      "url": "https://www.youtube.com/watch?v=bC57ADrA1Mk",
-     "vistas": 1022,
+     "vistas": 1025,
      "likes": 3,
      "comentarios": 0
     },
