@@ -1,5 +1,5 @@
 window.ALERTAS_DATA = {
- "generado": "2026-12-15 01:21",
+ "generado": "2026-12-15 02:17",
  "ventanas": {
   "comentarios_dias": 90,
   "mensajes_dias": 90,
@@ -36,7 +36,7 @@ window.ALERTAS_DATA = {
   {
    "clave": "messenger",
    "nombre": "Mensajes de Messenger",
-   "revisados": 273,
+   "revisados": 271,
    "estado": "ok",
    "nota": null
   },
