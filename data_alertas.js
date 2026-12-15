@@ -1,5 +1,5 @@
 window.ALERTAS_DATA = {
- "generado": "2026-12-14 23:16",
+ "generado": "2026-12-15 00:16",
  "ventanas": {
   "comentarios_dias": 90,
   "mensajes_dias": 90,
@@ -22,9 +22,9 @@ window.ALERTAS_DATA = {
   {
    "clave": "ig_comentarios",
    "nombre": "Comentarios de Instagram",
-   "revisados": 340,
+   "revisados": 339,
    "estado": "parcial",
-   "nota": "Faltó tiempo para 11 publicaciones con comentarios nuevos: se leen en la siguiente actualización"
+   "nota": "Faltó tiempo para 10 publicaciones con comentarios nuevos: se leen en la siguiente actualización"
   },
   {
    "clave": "fb_resenas",
@@ -860,7 +860,8 @@ window.ALERTAS_DATA = {
    "url": "https://www.instagram.com/p/DdUhjLtgEut/",
    "respondida": false,
    "oculto": false,
-   "cuenta_ig": "17841469646975606"
+   "cuenta_ig": "17841469646975606",
+   "desactualizada": true
   },
   {
    "id": "fbr_122225308058444350",
@@ -941,7 +942,8 @@ window.ALERTAS_DATA = {
    "url": "https://www.instagram.com/p/DdUhjLtgEut/",
    "respondida": false,
    "oculto": false,
-   "cuenta_ig": "17841469646975606"
+   "cuenta_ig": "17841469646975606",
+   "desactualizada": true
   },
   {
    "id": "gr_11e1de3a37c8e372",
@@ -1065,7 +1067,7 @@ window.ALERTAS_DATA = {
   },
   "30": {
    "respondidas": 4,
-   "ocultas": 170
+   "ocultas": 169
   },
   "60": {
    "respondidas": 26,
@@ -1078,7 +1080,7 @@ window.ALERTAS_DATA = {
  },
  "atendidas_30d": {
   "respondidas": 4,
-  "ocultas": 170
+  "ocultas": 169
  },
  "chats_sin_leer": [
   {
