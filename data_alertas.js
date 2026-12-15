@@ -1,5 +1,5 @@
 window.ALERTAS_DATA = {
- "generado": "2026-12-15 08:43",
+ "generado": "2026-12-15 09:16",
  "ventanas": {
   "comentarios_dias": 90,
   "mensajes_dias": 90,
@@ -15,16 +15,16 @@ window.ALERTAS_DATA = {
   {
    "clave": "fb_comentarios",
    "nombre": "Comentarios de Facebook",
-   "revisados": 13269,
+   "revisados": 13326,
    "estado": "parcial",
-   "nota": "No se pudo leer: Autonomía con Sentido"
+   "nota": "Faltó tiempo para 69 publicaciones con comentarios nuevos: se leen en la siguiente actualización"
   },
   {
    "clave": "ig_comentarios",
    "nombre": "Comentarios de Instagram",
    "revisados": 339,
    "estado": "parcial",
-   "nota": "Faltó tiempo para 11 publicaciones con comentarios nuevos: se leen en la siguiente actualización"
+   "nota": "Faltó tiempo para 8 publicaciones con comentarios nuevos: se leen en la siguiente actualización"
   },
   {
    "clave": "fb_resenas",
@@ -36,7 +36,7 @@ window.ALERTAS_DATA = {
   {
    "clave": "messenger",
    "nombre": "Mensajes de Messenger",
-   "revisados": 277,
+   "revisados": 280,
    "estado": "ok",
    "nota": null
   },
@@ -50,18 +50,18 @@ window.ALERTAS_DATA = {
  ],
  "alertas": [
   {
-   "id": "fbc_122162766897112657_1681437856781130",
+   "id": "fbc_122232005384354647_1807731390314040",
    "tipo": "comentario",
    "red": "facebook",
-   "pagina_key": "autonomia",
-   "pagina": "Autonomía con Sentido",
-   "pagina_id": "930200630167541",
-   "fecha": "2026-12-15T05:00:54+0000",
-   "texto": "Yo hago lo mismo y no cobro\nHay cosas que la misma gente puede hacer sin ir a un lugar donde les cobren por únicamente pasar el tiempo.\n🤬🤬🤬🤬🤬🤬\nAutonomía con Sentido",
-   "categoria": "Enojo",
-   "nivel": "baja",
-   "origen": "anuncio",
-   "url": "https://www.facebook.com/reel/1171982888615577/?comment_id=1681437856781130",
+   "pagina_key": "pachuca",
+   "pagina": "Equilibrio Total Pachuca",
+   "pagina_id": "340314712498666",
+   "fecha": "2026-12-15T06:43:31+0000",
+   "texto": "Eso no resulta es fraude 🙄🙄🙄🙄🙄",
+   "categoria": "Fraude o engaño",
+   "nivel": "alta",
+   "origen": "publicacion",
+   "url": "https://www.facebook.com/reel/1197346542975366/?comment_id=1807731390314040",
    "respondida": false,
    "oculto": false
   },
@@ -82,6 +82,38 @@ window.ALERTAS_DATA = {
    "oculto": false
   },
   {
+   "id": "fbc_122218881284354647_1467672645521868",
+   "tipo": "comentario",
+   "red": "facebook",
+   "pagina_key": "pachuca",
+   "pagina": "Equilibrio Total Pachuca",
+   "pagina_id": "340314712498666",
+   "fecha": "2026-12-13T17:26:22+0000",
+   "texto": "Muy mala atención...",
+   "categoria": "Trato / atención",
+   "nivel": "media",
+   "origen": "anuncio",
+   "url": "https://www.facebook.com/reel/1421711170011444/?comment_id=1467672645521868",
+   "respondida": false,
+   "oculto": false
+  },
+  {
+   "id": "fbc_122232005384354647_1112268238514723",
+   "tipo": "comentario",
+   "red": "facebook",
+   "pagina_key": "pachuca",
+   "pagina": "Equilibrio Total Pachuca",
+   "pagina_id": "340314712498666",
+   "fecha": "2026-12-13T17:22:14+0000",
+   "texto": "Muy mala atención",
+   "categoria": "Trato / atención",
+   "nivel": "media",
+   "origen": "publicacion",
+   "url": "https://www.facebook.com/reel/1197346542975366/?comment_id=1112268238514723",
+   "respondida": false,
+   "oculto": false
+  },
+  {
    "id": "fbc_1169329969187171_1190907210000630",
    "tipo": "comentario",
    "red": "facebook",
@@ -94,6 +126,22 @@ window.ALERTAS_DATA = {
    "nivel": "alta",
    "origen": "anuncio",
    "url": "https://www.facebook.com/reel/1424686453076075/?comment_id=1190907210000630",
+   "respondida": false,
+   "oculto": false
+  },
+  {
+   "id": "fbc_122210144480354647_2184231162193633",
+   "tipo": "comentario",
+   "red": "facebook",
+   "pagina_key": "pachuca",
+   "pagina": "Equilibrio Total Pachuca",
+   "pagina_id": "340314712498666",
+   "fecha": "2026-12-13T00:09:49+0000",
+   "texto": "Tuvimos una experiencia muy desagradable en ese lugar yo iba por acupuntura y recibí un masaje horrible me lastimaron mucho y a mi esposo igual. Al salir y pagar nos ofrecieron un paquete por 10 sesiones por el costo de 13,500 pesos a pagar en una sola exhibición en efectivo o tarjeta la persona se veía desesperada y nos hablaba de una forma muy agresiva se molesto cuando le dijimos que  no podíam",
+   "categoria": "Daño o negligencia",
+   "nivel": "alta",
+   "origen": "anuncio",
+   "url": "https://www.facebook.com/122227345484354647/posts/122210144480354647?comment_id=2184231162193633",
    "respondida": false,
    "oculto": false
   },
@@ -113,23 +161,6 @@ window.ALERTAS_DATA = {
    "respondida": false,
    "oculto": false,
    "cuenta_ig": "17841461073417399"
-  },
-  {
-   "id": "fbc_122232005384354647_1180350171000229",
-   "tipo": "comentario",
-   "red": "facebook",
-   "pagina_key": "pachuca",
-   "pagina": "Equilibrio Total Pachuca",
-   "pagina_id": "340314712498666",
-   "fecha": "2026-12-10T03:49:33+0000",
-   "texto": "Cero recomendado 👎",
-   "categoria": "Enojo",
-   "nivel": "baja",
-   "origen": "publicacion",
-   "url": "https://www.facebook.com/reel/1197346542975366/?comment_id=1180350171000229",
-   "respondida": false,
-   "oculto": false,
-   "desactualizada": true
   },
   {
    "id": "msg_ad26a718cc9d",
@@ -876,8 +907,7 @@ window.ALERTAS_DATA = {
    "url": "https://www.instagram.com/p/DdUhjLtgEut/",
    "respondida": false,
    "oculto": false,
-   "cuenta_ig": "17841469646975606",
-   "desactualizada": true
+   "cuenta_ig": "17841469646975606"
   },
   {
    "id": "fbr_122225308058444350",
@@ -958,8 +988,7 @@ window.ALERTAS_DATA = {
    "url": "https://www.instagram.com/p/DdUhjLtgEut/",
    "respondida": false,
    "oculto": false,
-   "cuenta_ig": "17841469646975606",
-   "desactualizada": true
+   "cuenta_ig": "17841469646975606"
   },
   {
    "id": "gr_11e1de3a37c8e372",
@@ -1087,11 +1116,11 @@ window.ALERTAS_DATA = {
   },
   "60": {
    "respondidas": 26,
-   "ocultas": 343
+   "ocultas": 344
   },
   "90": {
    "respondidas": 43,
-   "ocultas": 459
+   "ocultas": 460
   }
  },
  "atendidas_30d": {
