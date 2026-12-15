@@ -1,5 +1,5 @@
 window.ALERTAS_DATA = {
- "generado": "2026-12-15 10:19",
+ "generado": "2026-12-15 11:14",
  "ventanas": {
   "comentarios_dias": 90,
   "mensajes_dias": 90,
@@ -15,7 +15,7 @@ window.ALERTAS_DATA = {
   {
    "clave": "fb_comentarios",
    "nombre": "Comentarios de Facebook",
-   "revisados": 13323,
+   "revisados": 13326,
    "estado": "parcial",
    "nota": "Faltó tiempo para 70 publicaciones con comentarios nuevos: se leen en la siguiente actualización"
   },
@@ -36,7 +36,7 @@ window.ALERTAS_DATA = {
   {
    "clave": "messenger",
    "nombre": "Mensajes de Messenger",
-   "revisados": 283,
+   "revisados": 282,
    "estado": "ok",
    "nota": null
   },
@@ -110,6 +110,22 @@ window.ALERTAS_DATA = {
    "nivel": "media",
    "origen": "publicacion",
    "url": "https://www.facebook.com/reel/1197346542975366/?comment_id=1112268238514723",
+   "respondida": false,
+   "oculto": false
+  },
+  {
+   "id": "fbc_1110839485035930_1128909256872702",
+   "tipo": "comentario",
+   "red": "facebook",
+   "pagina_key": "equilibrio_total",
+   "pagina": "Equilibrio Total",
+   "pagina_id": "103426168998997",
+   "fecha": "2026-12-13T16:47:52+0000",
+   "texto": "Esencialmente digan PRECIOS es Carisimo y Está Cabrón Piensen den Crédito van Acaparar Gente OK Piensen Saludos desdé CDMX antes D.F",
+   "categoria": "Precio",
+   "nivel": "baja",
+   "origen": "anuncio",
+   "url": "https://www.facebook.com/reel/1910451393498103/?comment_id=1128909256872702",
    "respondida": false,
    "oculto": false
   },
@@ -1157,7 +1173,7 @@ window.ALERTAS_DATA = {
    "pagina": "Equilibrio Total",
    "no_leidos": 1,
    "no_leidos_24h": 1,
-   "mas_antiguo": "2026-12-15T16:03:47+0000",
+   "mas_antiguo": "2026-12-15T16:58:18+0000",
    "url": "https://business.facebook.com/latest/inbox/all?asset_id=103426168998997"
   }
  ]
