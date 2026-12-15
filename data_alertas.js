@@ -1,5 +1,5 @@
 window.ALERTAS_DATA = {
- "generado": "2026-12-15 00:16",
+ "generado": "2026-12-15 00:44",
  "ventanas": {
   "comentarios_dias": 90,
   "mensajes_dias": 90,
@@ -15,7 +15,7 @@ window.ALERTAS_DATA = {
   {
    "clave": "fb_comentarios",
    "nombre": "Comentarios de Facebook",
-   "revisados": 13253,
+   "revisados": 13251,
    "estado": "parcial",
    "nota": "No se pudo leer: Equilibrio Total, Autonomía con Sentido"
   },
