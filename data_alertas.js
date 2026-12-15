@@ -1,5 +1,5 @@
 window.ALERTAS_DATA = {
- "generado": "2026-12-15 02:17",
+ "generado": "2026-12-15 03:15",
  "ventanas": {
   "comentarios_dias": 90,
   "mensajes_dias": 90,
@@ -15,16 +15,16 @@ window.ALERTAS_DATA = {
   {
    "clave": "fb_comentarios",
    "nombre": "Comentarios de Facebook",
-   "revisados": 13258,
+   "revisados": 13271,
    "estado": "parcial",
-   "nota": "No se pudo leer: Autonomía con Sentido"
+   "nota": "Faltó tiempo para 76 publicaciones con comentarios nuevos: se leen en la siguiente actualización"
   },
   {
    "clave": "ig_comentarios",
    "nombre": "Comentarios de Instagram",
    "revisados": 339,
    "estado": "parcial",
-   "nota": "Faltó tiempo para 10 publicaciones con comentarios nuevos: se leen en la siguiente actualización"
+   "nota": "Faltó tiempo para 11 publicaciones con comentarios nuevos: se leen en la siguiente actualización"
   },
   {
    "clave": "fb_resenas",
@@ -49,6 +49,22 @@ window.ALERTAS_DATA = {
   }
  ],
  "alertas": [
+  {
+   "id": "fbc_122162766897112657_1681437856781130",
+   "tipo": "comentario",
+   "red": "facebook",
+   "pagina_key": "autonomia",
+   "pagina": "Autonomía con Sentido",
+   "pagina_id": "930200630167541",
+   "fecha": "2026-12-15T05:00:54+0000",
+   "texto": "Yo hago lo mismo y no cobro\nHay cosas que la misma gente puede hacer sin ir a un lugar donde les cobren por únicamente pasar el tiempo.\n🤬🤬🤬🤬🤬🤬\nAutonomía con Sentido",
+   "categoria": "Enojo",
+   "nivel": "baja",
+   "origen": "anuncio",
+   "url": "https://www.facebook.com/reel/1171982888615577/?comment_id=1681437856781130",
+   "respondida": false,
+   "oculto": false
+  },
   {
    "id": "fbc_1169326375854197_1881946352953688",
    "tipo": "comentario",
@@ -1065,7 +1081,7 @@ window.ALERTAS_DATA = {
   },
   "30": {
    "respondidas": 4,
-   "ocultas": 169
+   "ocultas": 168
   },
   "60": {
    "respondidas": 26,
@@ -1078,7 +1094,7 @@ window.ALERTAS_DATA = {
  },
  "atendidas_30d": {
   "respondidas": 4,
-  "ocultas": 169
+  "ocultas": 168
  },
  "chats_sin_leer": [
   {
