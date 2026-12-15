@@ -1,5 +1,5 @@
 window.YOUTUBE_DATA = {
- "generado": "2026-12-15 06:16",
+ "generado": "2026-12-15 08:30",
  "canales": {
   "equilibrio_total": {
    "nombre": "Equilibrio Total MX",
@@ -8,7 +8,7 @@ window.YOUTUBE_DATA = {
    "thumbnail": "https://yt3.ggpht.com/wKUE9loVkrO5_K-ejsPCVbx0hvdjg1fh5HPUv4jiFIuOrtCRahq1cFJgJVS26k3ycu5BaK3VGg=s240-c-k-c0x00ffffff-no-rj",
    "seguidores": 8480,
    "vistas_totales": 2067368,
-   "video_count": 126,
+   "video_count": 127,
    "historial_seguidores": [
     {
      "fecha": "2026-08-17",
@@ -608,12 +608,22 @@ window.YOUTUBE_DATA = {
    ],
    "videos": [
     {
+     "id": "XFPwIca6Sjs",
+     "titulo": "Si estás leyendo esto con la cabeza agachada… endereza el cuello 👀📱",
+     "fecha": "2026-12-15T14:00:07Z",
+     "miniatura": "https://i.ytimg.com/vi/XFPwIca6Sjs/mqdefault.jpg",
+     "url": "https://www.youtube.com/watch?v=XFPwIca6Sjs",
+     "vistas": 12,
+     "likes": 0,
+     "comentarios": 0
+    },
+    {
      "id": "cvcMyE0djng",
      "titulo": "¿Levantarte de la silla se ha convertido en todo un desafío?",
      "fecha": "2026-12-15T04:00:37Z",
      "miniatura": "https://i.ytimg.com/vi/cvcMyE0djng/mqdefault.jpg",
      "url": "https://www.youtube.com/watch?v=cvcMyE0djng",
-     "vistas": 921,
+     "vistas": 922,
      "likes": 11,
      "comentarios": 0
     },
@@ -623,7 +633,7 @@ window.YOUTUBE_DATA = {
      "fecha": "2026-12-14T21:32:38Z",
      "miniatura": "https://i.ytimg.com/vi/NiAERPKuvYc/mqdefault.jpg",
      "url": "https://www.youtube.com/watch?v=NiAERPKuvYc",
-     "vistas": 1211,
+     "vistas": 1213,
      "likes": 29,
      "comentarios": 0
     },
@@ -713,8 +723,8 @@ window.YOUTUBE_DATA = {
      "fecha": "2026-12-14T14:00:09Z",
      "miniatura": "https://i.ytimg.com/vi/_kEkV3hoEnE/mqdefault.jpg",
      "url": "https://www.youtube.com/watch?v=_kEkV3hoEnE",
-     "vistas": 1537,
-     "likes": 23,
+     "vistas": 1540,
+     "likes": 24,
      "comentarios": 0
     },
     {
@@ -763,7 +773,7 @@ window.YOUTUBE_DATA = {
      "fecha": "2026-12-12T02:00:31Z",
      "miniatura": "https://i.ytimg.com/vi/m7iePUUBums/mqdefault.jpg",
      "url": "https://www.youtube.com/watch?v=m7iePUUBums",
-     "vistas": 1065,
+     "vistas": 1066,
      "likes": 13,
      "comentarios": 0
     },
@@ -795,16 +805,6 @@ window.YOUTUBE_DATA = {
      "url": "https://www.youtube.com/watch?v=0HUxjgA_fPc",
      "vistas": 1300,
      "likes": 24,
-     "comentarios": 0
-    },
-    {
-     "id": "jy2Qy0DmG9M",
-     "titulo": "Levantarse de la cama no debería ser la parte más difícil del día.",
-     "fecha": "2026-12-08T16:49:16Z",
-     "miniatura": "https://i.ytimg.com/vi/jy2Qy0DmG9M/mqdefault.jpg",
-     "url": "https://www.youtube.com/watch?v=jy2Qy0DmG9M",
-     "vistas": 895,
-     "likes": 8,
      "comentarios": 0
     }
    ]
