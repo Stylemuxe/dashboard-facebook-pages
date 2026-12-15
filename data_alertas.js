@@ -1,5 +1,5 @@
 window.ALERTAS_DATA = {
- "generado": "2026-12-15 06:16",
+ "generado": "2026-12-15 08:30",
  "ventanas": {
   "comentarios_dias": 90,
   "mensajes_dias": 90,
@@ -17,7 +17,7 @@ window.ALERTAS_DATA = {
    "nombre": "Comentarios de Facebook",
    "revisados": 13269,
    "estado": "parcial",
-   "nota": "No se pudo leer: Equilibrio Total, Autonomía con Sentido"
+   "nota": "Faltó tiempo para 79 publicaciones con comentarios nuevos: se leen en la siguiente actualización"
   },
   {
    "clave": "ig_comentarios",
@@ -36,7 +36,7 @@ window.ALERTAS_DATA = {
   {
    "clave": "messenger",
    "nombre": "Mensajes de Messenger",
-   "revisados": 270,
+   "revisados": 247,
    "estado": "ok",
    "nota": null
   },
@@ -63,7 +63,8 @@ window.ALERTAS_DATA = {
    "origen": "anuncio",
    "url": "https://www.facebook.com/reel/1171982888615577/?comment_id=1681437856781130",
    "respondida": false,
-   "oculto": false
+   "oculto": false,
+   "desactualizada": true
   },
   {
    "id": "fbc_1169326375854197_1881946352953688",
@@ -177,7 +178,8 @@ window.ALERTAS_DATA = {
    "origen": "anuncio",
    "url": "https://www.facebook.com/reel/1872168360798404/?comment_id=1143442261605538",
    "respondida": false,
-   "oculto": false
+   "oculto": false,
+   "desactualizada": true
   },
   {
    "id": "msg_c4bd4f6f9fc0",
@@ -209,7 +211,8 @@ window.ALERTAS_DATA = {
    "origen": "publicacion",
    "url": "https://www.facebook.com/1115433417534478/posts/1138532875224532?comment_id=947783921598535",
    "respondida": false,
-   "oculto": false
+   "oculto": false,
+   "desactualizada": true
   },
   {
    "id": "msg_faaa5a8e8f31",
@@ -295,7 +298,8 @@ window.ALERTAS_DATA = {
    "origen": "anuncio",
    "url": "https://www.facebook.com/122226872816369965/posts/122214096524369965?comment_id=1157092360601248",
    "respondida": false,
-   "oculto": false
+   "oculto": false,
+   "desactualizada": true
   },
   {
    "id": "gr_a0673921d5ecd13f",
@@ -419,7 +423,8 @@ window.ALERTAS_DATA = {
    "origen": "anuncio",
    "url": "https://www.facebook.com/reel/2241215039946920/?comment_id=1594202318688119",
    "respondida": false,
-   "oculto": false
+   "oculto": false,
+   "desactualizada": true
   },
   {
    "id": "gr_d5ba4b123c516948",
@@ -619,7 +624,8 @@ window.ALERTAS_DATA = {
    "origen": "anuncio",
    "url": "https://www.facebook.com/reel/1966039830735551/?comment_id=1101029299203408",
    "respondida": false,
-   "oculto": false
+   "oculto": false,
+   "desactualizada": true
   },
   {
    "id": "fbc_1098634959590006_2018208366229360",
@@ -683,7 +689,8 @@ window.ALERTAS_DATA = {
    "origen": "publicacion",
    "url": "https://www.facebook.com/reel/914291621334583/?comment_id=1554214976426408",
    "respondida": false,
-   "oculto": false
+   "oculto": false,
+   "desactualizada": true
   },
   {
    "id": "msg_bd101af280d4",
@@ -779,7 +786,8 @@ window.ALERTAS_DATA = {
    "origen": "anuncio",
    "url": "https://www.facebook.com/reel/2241215039946920/?comment_id=1663873739084896",
    "respondida": false,
-   "oculto": false
+   "oculto": false,
+   "desactualizada": true
   },
   {
    "id": "fbc_1026390860147750_1094202123445067",
@@ -827,7 +835,8 @@ window.ALERTAS_DATA = {
    "origen": "anuncio",
    "url": "https://www.facebook.com/122122446681335379/posts/122105974647335379?comment_id=1676987197351620",
    "respondida": false,
-   "oculto": false
+   "oculto": false,
+   "desactualizada": true
   },
   {
    "id": "fbc_844387018347846_1497911522176755",
@@ -859,7 +868,8 @@ window.ALERTAS_DATA = {
    "origen": "anuncio",
    "url": "https://www.facebook.com/122122446681335379/posts/122105974647335379?comment_id=1620907092780987",
    "respondida": false,
-   "oculto": false
+   "oculto": false,
+   "desactualizada": true
   },
   {
    "id": "igc_17896371120653632",
@@ -876,7 +886,8 @@ window.ALERTAS_DATA = {
    "url": "https://www.instagram.com/p/DdUhjLtgEut/",
    "respondida": false,
    "oculto": false,
-   "cuenta_ig": "17841469646975606"
+   "cuenta_ig": "17841469646975606",
+   "desactualizada": true
   },
   {
    "id": "fbr_122225308058444350",
@@ -957,7 +968,8 @@ window.ALERTAS_DATA = {
    "url": "https://www.instagram.com/p/DdUhjLtgEut/",
    "respondida": false,
    "oculto": false,
-   "cuenta_ig": "17841469646975606"
+   "cuenta_ig": "17841469646975606",
+   "desactualizada": true
   },
   {
    "id": "gr_11e1de3a37c8e372",
