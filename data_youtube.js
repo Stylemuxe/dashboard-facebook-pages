@@ -1,5 +1,5 @@
 window.YOUTUBE_DATA = {
- "generado": "2026-12-14 21:16",
+ "generado": "2026-12-14 22:17",
  "canales": {
   "equilibrio_total": {
    "nombre": "Equilibrio Total MX",
@@ -8,7 +8,7 @@ window.YOUTUBE_DATA = {
    "thumbnail": "https://yt3.ggpht.com/wKUE9loVkrO5_K-ejsPCVbx0hvdjg1fh5HPUv4jiFIuOrtCRahq1cFJgJVS26k3ycu5BaK3VGg=s240-c-k-c0x00ffffff-no-rj",
    "seguidores": 8470,
    "vistas_totales": 2065584,
-   "video_count": 125,
+   "video_count": 126,
    "historial_seguidores": [
     {
      "fecha": "2026-08-17",
@@ -603,6 +603,16 @@ window.YOUTUBE_DATA = {
    ],
    "videos": [
     {
+     "id": "cvcMyE0djng",
+     "titulo": "¿Levantarte de la silla se ha convertido en todo un desafío?",
+     "fecha": "2026-12-15T04:00:37Z",
+     "miniatura": "https://i.ytimg.com/vi/cvcMyE0djng/mqdefault.jpg",
+     "url": "https://www.youtube.com/watch?v=cvcMyE0djng",
+     "vistas": 200,
+     "likes": 1,
+     "comentarios": 0
+    },
+    {
      "id": "NiAERPKuvYc",
      "titulo": "A veces, dejar de salir a caminar significa mucho más que dejar de hacer ejercicio.",
      "fecha": "2026-12-14T21:32:38Z",
@@ -618,7 +628,7 @@ window.YOUTUBE_DATA = {
      "fecha": "2026-12-14T17:30:00Z",
      "miniatura": "https://i.ytimg.com/vi/KrabNMRnN0E/mqdefault.jpg",
      "url": "https://www.youtube.com/watch?v=KrabNMRnN0E",
-     "vistas": 0,
+     "vistas": 3,
      "likes": 0,
      "comentarios": 0
     },
@@ -638,7 +648,7 @@ window.YOUTUBE_DATA = {
      "fecha": "2026-12-14T17:29:02Z",
      "miniatura": "https://i.ytimg.com/vi/NdxZpeIlmxE/mqdefault.jpg",
      "url": "https://www.youtube.com/watch?v=NdxZpeIlmxE",
-     "vistas": 2,
+     "vistas": 3,
      "likes": 0,
      "comentarios": 0
     },
@@ -658,7 +668,7 @@ window.YOUTUBE_DATA = {
      "fecha": "2026-12-14T17:27:58Z",
      "miniatura": "https://i.ytimg.com/vi/s6z_Kw5L7gw/mqdefault.jpg",
      "url": "https://www.youtube.com/watch?v=s6z_Kw5L7gw",
-     "vistas": 3,
+     "vistas": 7,
      "likes": 0,
      "comentarios": 0
     },
@@ -698,8 +708,8 @@ window.YOUTUBE_DATA = {
      "fecha": "2026-12-14T14:00:09Z",
      "miniatura": "https://i.ytimg.com/vi/_kEkV3hoEnE/mqdefault.jpg",
      "url": "https://www.youtube.com/watch?v=_kEkV3hoEnE",
-     "vistas": 1408,
-     "likes": 20,
+     "vistas": 1444,
+     "likes": 21,
      "comentarios": 0
     },
     {
@@ -790,16 +800,6 @@ window.YOUTUBE_DATA = {
      "url": "https://www.youtube.com/watch?v=jy2Qy0DmG9M",
      "vistas": 893,
      "likes": 8,
-     "comentarios": 0
-    },
-    {
-     "id": "aNAtZnr1X48",
-     "titulo": "Tiene 85 años y lo único que quería era no quedarse sentada por el dolor",
-     "fecha": "2026-12-07T23:31:23Z",
-     "miniatura": "https://i.ytimg.com/vi/aNAtZnr1X48/mqdefault.jpg",
-     "url": "https://www.youtube.com/watch?v=aNAtZnr1X48",
-     "vistas": 58,
-     "likes": 1,
      "comentarios": 0
     }
    ]
