@@ -1,14 +1,14 @@
 window.YOUTUBE_DATA = {
- "generado": "2026-12-15 15:23",
+ "generado": "2026-12-15 21:16",
  "canales": {
   "equilibrio_total": {
    "nombre": "Equilibrio Total MX",
    "handle": "EquilibrioTotalmx",
    "channel_id": "UCn6XCXHFXnr5-UqiH4s9QMA",
    "thumbnail": "https://yt3.ggpht.com/wKUE9loVkrO5_K-ejsPCVbx0hvdjg1fh5HPUv4jiFIuOrtCRahq1cFJgJVS26k3ycu5BaK3VGg=s240-c-k-c0x00ffffff-no-rj",
-   "seguidores": 8480,
-   "vistas_totales": 2070769,
-   "video_count": 127,
+   "seguidores": 8490,
+   "vistas_totales": 2071432,
+   "video_count": 128,
    "historial_seguidores": [
     {
      "fecha": "2026-08-17",
@@ -602,18 +602,28 @@ window.YOUTUBE_DATA = {
     },
     {
      "fecha": "2026-12-15",
-     "seguidores": 8480,
-     "vistas_totales": 2070769
+     "seguidores": 8490,
+     "vistas_totales": 2071432
     }
    ],
    "videos": [
+    {
+     "id": "8T3pnd9wo74",
+     "titulo": "¿Cada vez te pesan más las bolsas del súper?",
+     "fecha": "2026-12-16T03:00:22Z",
+     "miniatura": "https://i.ytimg.com/vi/8T3pnd9wo74/mqdefault.jpg",
+     "url": "https://www.youtube.com/watch?v=8T3pnd9wo74",
+     "vistas": 166,
+     "likes": 3,
+     "comentarios": 0
+    },
     {
      "id": "XFPwIca6Sjs",
      "titulo": "Si estás leyendo esto con la cabeza agachada… endereza el cuello 👀📱",
      "fecha": "2026-12-15T14:00:07Z",
      "miniatura": "https://i.ytimg.com/vi/XFPwIca6Sjs/mqdefault.jpg",
      "url": "https://www.youtube.com/watch?v=XFPwIca6Sjs",
-     "vistas": 71,
+     "vistas": 98,
      "likes": 0,
      "comentarios": 0
     },
@@ -623,7 +633,7 @@ window.YOUTUBE_DATA = {
      "fecha": "2026-12-15T04:00:37Z",
      "miniatura": "https://i.ytimg.com/vi/cvcMyE0djng/mqdefault.jpg",
      "url": "https://www.youtube.com/watch?v=cvcMyE0djng",
-     "vistas": 927,
+     "vistas": 929,
      "likes": 12,
      "comentarios": 0
     },
@@ -633,7 +643,7 @@ window.YOUTUBE_DATA = {
      "fecha": "2026-12-14T21:32:38Z",
      "miniatura": "https://i.ytimg.com/vi/NiAERPKuvYc/mqdefault.jpg",
      "url": "https://www.youtube.com/watch?v=NiAERPKuvYc",
-     "vistas": 1220,
+     "vistas": 1232,
      "likes": 29,
      "comentarios": 0
     },
@@ -643,7 +653,7 @@ window.YOUTUBE_DATA = {
      "fecha": "2026-12-14T17:30:00Z",
      "miniatura": "https://i.ytimg.com/vi/KrabNMRnN0E/mqdefault.jpg",
      "url": "https://www.youtube.com/watch?v=KrabNMRnN0E",
-     "vistas": 17,
+     "vistas": 32,
      "likes": 1,
      "comentarios": 0
     },
@@ -653,7 +663,7 @@ window.YOUTUBE_DATA = {
      "fecha": "2026-12-14T17:29:30Z",
      "miniatura": "https://i.ytimg.com/vi/aua8Mz7qJrA/mqdefault.jpg",
      "url": "https://www.youtube.com/watch?v=aua8Mz7qJrA",
-     "vistas": 15,
+     "vistas": 18,
      "likes": 1,
      "comentarios": 0
     },
@@ -663,7 +673,7 @@ window.YOUTUBE_DATA = {
      "fecha": "2026-12-14T17:29:02Z",
      "miniatura": "https://i.ytimg.com/vi/NdxZpeIlmxE/mqdefault.jpg",
      "url": "https://www.youtube.com/watch?v=NdxZpeIlmxE",
-     "vistas": 8,
+     "vistas": 11,
      "likes": 0,
      "comentarios": 0
     },
@@ -673,7 +683,7 @@ window.YOUTUBE_DATA = {
      "fecha": "2026-12-14T17:28:23Z",
      "miniatura": "https://i.ytimg.com/vi/mBCbdd9zGco/mqdefault.jpg",
      "url": "https://www.youtube.com/watch?v=mBCbdd9zGco",
-     "vistas": 10,
+     "vistas": 11,
      "likes": 0,
      "comentarios": 0
     },
@@ -683,7 +693,7 @@ window.YOUTUBE_DATA = {
      "fecha": "2026-12-14T17:27:58Z",
      "miniatura": "https://i.ytimg.com/vi/s6z_Kw5L7gw/mqdefault.jpg",
      "url": "https://www.youtube.com/watch?v=s6z_Kw5L7gw",
-     "vistas": 14,
+     "vistas": 18,
      "likes": 0,
      "comentarios": 1
     },
@@ -693,7 +703,7 @@ window.YOUTUBE_DATA = {
      "fecha": "2026-12-14T17:27:33Z",
      "miniatura": "https://i.ytimg.com/vi/dZrFGXID__Y/mqdefault.jpg",
      "url": "https://www.youtube.com/watch?v=dZrFGXID__Y",
-     "vistas": 16,
+     "vistas": 18,
      "likes": 0,
      "comentarios": 0
     },
@@ -713,7 +723,7 @@ window.YOUTUBE_DATA = {
      "fecha": "2026-12-14T17:26:47Z",
      "miniatura": "https://i.ytimg.com/vi/wI70axiMoc8/mqdefault.jpg",
      "url": "https://www.youtube.com/watch?v=wI70axiMoc8",
-     "vistas": 8,
+     "vistas": 12,
      "likes": 0,
      "comentarios": 0
     },
@@ -723,7 +733,7 @@ window.YOUTUBE_DATA = {
      "fecha": "2026-12-14T14:00:09Z",
      "miniatura": "https://i.ytimg.com/vi/_kEkV3hoEnE/mqdefault.jpg",
      "url": "https://www.youtube.com/watch?v=_kEkV3hoEnE",
-     "vistas": 1566,
+     "vistas": 1575,
      "likes": 25,
      "comentarios": 0
     },
@@ -733,7 +743,7 @@ window.YOUTUBE_DATA = {
      "fecha": "2026-12-14T01:00:06Z",
      "miniatura": "https://i.ytimg.com/vi/HI8UbcclHMo/mqdefault.jpg",
      "url": "https://www.youtube.com/watch?v=HI8UbcclHMo",
-     "vistas": 43,
+     "vistas": 52,
      "likes": 1,
      "comentarios": 0
     },
@@ -743,7 +753,7 @@ window.YOUTUBE_DATA = {
      "fecha": "2026-12-13T14:00:37Z",
      "miniatura": "https://i.ytimg.com/vi/hiH-WyIA3Sk/mqdefault.jpg",
      "url": "https://www.youtube.com/watch?v=hiH-WyIA3Sk",
-     "vistas": 1015,
+     "vistas": 1017,
      "likes": 8,
      "comentarios": 0
     },
@@ -753,8 +763,8 @@ window.YOUTUBE_DATA = {
      "fecha": "2026-12-13T14:00:05Z",
      "miniatura": "https://i.ytimg.com/vi/wfWRY41b46Y/mqdefault.jpg",
      "url": "https://www.youtube.com/watch?v=wfWRY41b46Y",
-     "vistas": 39,
-     "likes": 2,
+     "vistas": 43,
+     "likes": 7,
      "comentarios": 0
     },
     {
@@ -773,7 +783,7 @@ window.YOUTUBE_DATA = {
      "fecha": "2026-12-12T02:00:31Z",
      "miniatura": "https://i.ytimg.com/vi/m7iePUUBums/mqdefault.jpg",
      "url": "https://www.youtube.com/watch?v=m7iePUUBums",
-     "vistas": 1066,
+     "vistas": 1068,
      "likes": 13,
      "comentarios": 0
     },
@@ -783,7 +793,7 @@ window.YOUTUBE_DATA = {
      "fecha": "2026-12-10T22:35:25Z",
      "miniatura": "https://i.ytimg.com/vi/bC57ADrA1Mk/mqdefault.jpg",
      "url": "https://www.youtube.com/watch?v=bC57ADrA1Mk",
-     "vistas": 1025,
+     "vistas": 1026,
      "likes": 3,
      "comentarios": 0
     },
@@ -793,18 +803,8 @@ window.YOUTUBE_DATA = {
      "fecha": "2026-12-10T19:24:53Z",
      "miniatura": "https://i.ytimg.com/vi/TIaTAaKG8nU/mqdefault.jpg",
      "url": "https://www.youtube.com/watch?v=TIaTAaKG8nU",
-     "vistas": 778,
+     "vistas": 779,
      "likes": 7,
-     "comentarios": 0
-    },
-    {
-     "id": "0HUxjgA_fPc",
-     "titulo": "¿Cuándo fue la última vez que te revisaste la planta de los pies?",
-     "fecha": "2026-12-09T01:43:48Z",
-     "miniatura": "https://i.ytimg.com/vi/0HUxjgA_fPc/mqdefault.jpg",
-     "url": "https://www.youtube.com/watch?v=0HUxjgA_fPc",
-     "vistas": 1300,
-     "likes": 24,
      "comentarios": 0
     }
    ]
