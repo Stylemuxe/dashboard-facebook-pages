@@ -1,14 +1,14 @@
 window.YOUTUBE_DATA = {
- "generado": "2026-12-15 22:15",
+ "generado": "2026-12-16 08:28",
  "canales": {
   "equilibrio_total": {
    "nombre": "Equilibrio Total MX",
    "handle": "EquilibrioTotalmx",
    "channel_id": "UCn6XCXHFXnr5-UqiH4s9QMA",
    "thumbnail": "https://yt3.ggpht.com/wKUE9loVkrO5_K-ejsPCVbx0hvdjg1fh5HPUv4jiFIuOrtCRahq1cFJgJVS26k3ycu5BaK3VGg=s240-c-k-c0x00ffffff-no-rj",
-   "seguidores": 8490,
+   "seguidores": 8500,
    "vistas_totales": 2071432,
-   "video_count": 128,
+   "video_count": 129,
    "historial_seguidores": [
     {
      "fecha": "2026-08-17",
@@ -604,17 +604,32 @@ window.YOUTUBE_DATA = {
      "fecha": "2026-12-15",
      "seguidores": 8490,
      "vistas_totales": 2071432
+    },
+    {
+     "fecha": "2026-12-16",
+     "seguidores": 8500,
+     "vistas_totales": 2071432
     }
    ],
    "videos": [
+    {
+     "id": "fzSJRBM9tRE",
+     "titulo": "Pasas mucho tiempo sentado y ya sientes dolor en la espalda alta?",
+     "fecha": "2026-12-16T14:00:30Z",
+     "miniatura": "https://i.ytimg.com/vi/fzSJRBM9tRE/mqdefault.jpg",
+     "url": "https://www.youtube.com/watch?v=fzSJRBM9tRE",
+     "vistas": 43,
+     "likes": 0,
+     "comentarios": 0
+    },
     {
      "id": "8T3pnd9wo74",
      "titulo": "¿Cada vez te pesan más las bolsas del súper?",
      "fecha": "2026-12-16T03:00:22Z",
      "miniatura": "https://i.ytimg.com/vi/8T3pnd9wo74/mqdefault.jpg",
      "url": "https://www.youtube.com/watch?v=8T3pnd9wo74",
-     "vistas": 381,
-     "likes": 5,
+     "vistas": 837,
+     "likes": 7,
      "comentarios": 0
     },
     {
@@ -623,8 +638,8 @@ window.YOUTUBE_DATA = {
      "fecha": "2026-12-15T14:00:07Z",
      "miniatura": "https://i.ytimg.com/vi/XFPwIca6Sjs/mqdefault.jpg",
      "url": "https://www.youtube.com/watch?v=XFPwIca6Sjs",
-     "vistas": 115,
-     "likes": 1,
+     "vistas": 127,
+     "likes": 0,
      "comentarios": 0
     },
     {
@@ -633,8 +648,8 @@ window.YOUTUBE_DATA = {
      "fecha": "2026-12-15T04:00:37Z",
      "miniatura": "https://i.ytimg.com/vi/cvcMyE0djng/mqdefault.jpg",
      "url": "https://www.youtube.com/watch?v=cvcMyE0djng",
-     "vistas": 932,
-     "likes": 12,
+     "vistas": 1009,
+     "likes": 13,
      "comentarios": 0
     },
     {
@@ -643,7 +658,7 @@ window.YOUTUBE_DATA = {
      "fecha": "2026-12-14T21:32:38Z",
      "miniatura": "https://i.ytimg.com/vi/NiAERPKuvYc/mqdefault.jpg",
      "url": "https://www.youtube.com/watch?v=NiAERPKuvYc",
-     "vistas": 1230,
+     "vistas": 1236,
      "likes": 29,
      "comentarios": 0
     },
@@ -653,7 +668,7 @@ window.YOUTUBE_DATA = {
      "fecha": "2026-12-14T17:30:00Z",
      "miniatura": "https://i.ytimg.com/vi/KrabNMRnN0E/mqdefault.jpg",
      "url": "https://www.youtube.com/watch?v=KrabNMRnN0E",
-     "vistas": 35,
+     "vistas": 42,
      "likes": 1,
      "comentarios": 0
     },
@@ -673,7 +688,7 @@ window.YOUTUBE_DATA = {
      "fecha": "2026-12-14T17:29:02Z",
      "miniatura": "https://i.ytimg.com/vi/NdxZpeIlmxE/mqdefault.jpg",
      "url": "https://www.youtube.com/watch?v=NdxZpeIlmxE",
-     "vistas": 11,
+     "vistas": 12,
      "likes": 0,
      "comentarios": 0
     },
@@ -693,7 +708,7 @@ window.YOUTUBE_DATA = {
      "fecha": "2026-12-14T17:27:58Z",
      "miniatura": "https://i.ytimg.com/vi/s6z_Kw5L7gw/mqdefault.jpg",
      "url": "https://www.youtube.com/watch?v=s6z_Kw5L7gw",
-     "vistas": 18,
+     "vistas": 19,
      "likes": 0,
      "comentarios": 1
     },
@@ -733,8 +748,8 @@ window.YOUTUBE_DATA = {
      "fecha": "2026-12-14T14:00:09Z",
      "miniatura": "https://i.ytimg.com/vi/_kEkV3hoEnE/mqdefault.jpg",
      "url": "https://www.youtube.com/watch?v=_kEkV3hoEnE",
-     "vistas": 1579,
-     "likes": 25,
+     "vistas": 1606,
+     "likes": 26,
      "comentarios": 0
     },
     {
@@ -743,7 +758,7 @@ window.YOUTUBE_DATA = {
      "fecha": "2026-12-14T01:00:06Z",
      "miniatura": "https://i.ytimg.com/vi/HI8UbcclHMo/mqdefault.jpg",
      "url": "https://www.youtube.com/watch?v=HI8UbcclHMo",
-     "vistas": 53,
+     "vistas": 54,
      "likes": 1,
      "comentarios": 0
     },
@@ -763,7 +778,7 @@ window.YOUTUBE_DATA = {
      "fecha": "2026-12-13T14:00:05Z",
      "miniatura": "https://i.ytimg.com/vi/wfWRY41b46Y/mqdefault.jpg",
      "url": "https://www.youtube.com/watch?v=wfWRY41b46Y",
-     "vistas": 57,
+     "vistas": 61,
      "likes": 9,
      "comentarios": 0
     },
@@ -795,16 +810,6 @@ window.YOUTUBE_DATA = {
      "url": "https://www.youtube.com/watch?v=bC57ADrA1Mk",
      "vistas": 1026,
      "likes": 3,
-     "comentarios": 0
-    },
-    {
-     "id": "TIaTAaKG8nU",
-     "titulo": "Si vas a viajar esta navidad, ¡Este video te interesa! 🚗",
-     "fecha": "2026-12-10T19:24:53Z",
-     "miniatura": "https://i.ytimg.com/vi/TIaTAaKG8nU/mqdefault.jpg",
-     "url": "https://www.youtube.com/watch?v=TIaTAaKG8nU",
-     "vistas": 779,
-     "likes": 7,
      "comentarios": 0
     }
    ]
