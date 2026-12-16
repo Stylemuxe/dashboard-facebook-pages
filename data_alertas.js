@@ -1,5 +1,5 @@
 window.ALERTAS_DATA = {
- "generado": "2026-12-16 10:14",
+ "generado": "2026-12-16 11:14",
  "ventanas": {
   "comentarios_dias": 90,
   "mensajes_dias": 90,
@@ -15,9 +15,9 @@ window.ALERTAS_DATA = {
   {
    "clave": "fb_comentarios",
    "nombre": "Comentarios de Facebook",
-   "revisados": 13562,
+   "revisados": 13563,
    "estado": "parcial",
-   "nota": "Faltó tiempo para 30 publicaciones con comentarios nuevos: se leen en la siguiente actualización"
+   "nota": "Faltó tiempo para 31 publicaciones con comentarios nuevos: se leen en la siguiente actualización"
   },
   {
    "clave": "ig_comentarios",
@@ -36,7 +36,7 @@ window.ALERTAS_DATA = {
   {
    "clave": "messenger",
    "nombre": "Mensajes de Messenger",
-   "revisados": 279,
+   "revisados": 273,
    "estado": "ok",
    "nota": null
   },
@@ -733,22 +733,6 @@ window.ALERTAS_DATA = {
    "oculto": false
   },
   {
-   "id": "fbc_1102557452530800_1060061603678290",
-   "tipo": "comentario",
-   "red": "facebook",
-   "pagina_key": "equilibrio_total",
-   "pagina": "Equilibrio Total",
-   "pagina_id": "103426168998997",
-   "fecha": "2026-10-13T22:10:50+0000",
-   "texto": "Puro cuento",
-   "categoria": "Fraude o engaño",
-   "nivel": "alta",
-   "origen": "anuncio",
-   "url": "https://www.facebook.com/reel/1094188636939754/?comment_id=1060061603678290",
-   "respondida": false,
-   "oculto": false
-  },
-  {
    "id": "fbc_122216933480369554_1554214976426408",
    "tipo": "comentario",
    "red": "facebook",
@@ -958,22 +942,6 @@ window.ALERTAS_DATA = {
    "oculto": false
   },
   {
-   "id": "fbc_1081127661340446_1649184939878618",
-   "tipo": "comentario",
-   "red": "facebook",
-   "pagina_key": "equilibrio_total",
-   "pagina": "Equilibrio Total",
-   "pagina_id": "103426168998997",
-   "fecha": "2026-09-20T14:58:04+0000",
-   "texto": "Estuve llamando y llamando para cambiar mi cita y nunca contestaron pésimo servicios.\nTe hacen pagar un tratamiento completo para que finalmente no te contesten y se pierda la cita",
-   "categoria": "No contestan / seguimiento",
-   "nivel": "media",
-   "origen": "anuncio",
-   "url": "https://www.facebook.com/reel/1352424950004519/?comment_id=1649184939878618",
-   "respondida": false,
-   "oculto": false
-  },
-  {
    "id": "fbc_1062118273241675_1786786675846653",
    "tipo": "comentario",
    "red": "facebook",
@@ -1124,11 +1092,11 @@ window.ALERTAS_DATA = {
  "atendidas": {
   "7": {
    "respondidas": 4,
-   "ocultas": 25
+   "ocultas": 24
   },
   "30": {
    "respondidas": 7,
-   "ocultas": 172
+   "ocultas": 169
   },
   "60": {
    "respondidas": 29,
@@ -1136,12 +1104,12 @@ window.ALERTAS_DATA = {
   },
   "90": {
    "respondidas": 45,
-   "ocultas": 473
+   "ocultas": 474
   }
  },
  "atendidas_30d": {
   "respondidas": 7,
-  "ocultas": 172
+  "ocultas": 169
  },
  "chats_sin_leer": [
   {
@@ -1167,6 +1135,14 @@ window.ALERTAS_DATA = {
    "no_leidos_24h": 1,
    "mas_antiguo": "2026-12-16T15:59:18+0000",
    "url": "https://business.facebook.com/latest/inbox/all?asset_id=180328660730418"
+  },
+  {
+   "pagina_key": "edomex",
+   "pagina": "Equilibrio Total Edomex",
+   "no_leidos": 1,
+   "no_leidos_24h": 1,
+   "mas_antiguo": "2026-12-16T16:58:49+0000",
+   "url": "https://business.facebook.com/latest/inbox/all?asset_id=110427318472531"
   }
  ]
 };
