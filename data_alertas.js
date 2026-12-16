@@ -1,5 +1,5 @@
 window.ALERTAS_DATA = {
- "generado": "2026-12-16 09:14",
+ "generado": "2026-12-16 09:38",
  "ventanas": {
   "comentarios_dias": 90,
   "mensajes_dias": 90,
@@ -15,14 +15,14 @@ window.ALERTAS_DATA = {
   {
    "clave": "fb_comentarios",
    "nombre": "Comentarios de Facebook",
-   "revisados": 13423,
+   "revisados": 13560,
    "estado": "parcial",
-   "nota": "Faltó tiempo para 65 publicaciones con comentarios nuevos: se leen en la siguiente actualización"
+   "nota": "Faltó tiempo para 31 publicaciones con comentarios nuevos: se leen en la siguiente actualización"
   },
   {
    "clave": "ig_comentarios",
    "nombre": "Comentarios de Instagram",
-   "revisados": 353,
+   "revisados": 352,
    "estado": "parcial",
    "nota": "Faltó tiempo para 8 publicaciones con comentarios nuevos: se leen en la siguiente actualización"
   },
@@ -1123,32 +1123,32 @@ window.ALERTAS_DATA = {
  ],
  "atendidas": {
   "7": {
-   "respondidas": 3,
-   "ocultas": 18
+   "respondidas": 4,
+   "ocultas": 25
   },
   "30": {
-   "respondidas": 6,
-   "ocultas": 163
+   "respondidas": 7,
+   "ocultas": 172
   },
   "60": {
-   "respondidas": 28,
-   "ocultas": 337
+   "respondidas": 29,
+   "ocultas": 346
   },
   "90": {
-   "respondidas": 44,
-   "ocultas": 464
+   "respondidas": 45,
+   "ocultas": 473
   }
  },
  "atendidas_30d": {
-  "respondidas": 6,
-  "ocultas": 163
+  "respondidas": 7,
+  "ocultas": 172
  },
  "chats_sin_leer": [
   {
    "pagina_key": "beth",
    "pagina": "Ser Humano Beth",
-   "no_leidos": 6,
-   "no_leidos_24h": 1,
+   "no_leidos": 7,
+   "no_leidos_24h": 2,
    "mas_antiguo": "2026-12-05T01:33:53+0000",
    "url": "https://business.facebook.com/latest/inbox/all?asset_id=101140822565542"
   },
