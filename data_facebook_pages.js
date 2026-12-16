@@ -1,10 +1,10 @@
 window.FB_PAGES_DATA = {
-  "generado": "2026-12-16 09:27",
+  "generado": "2026-12-16 10:03",
   "paginas": {
     "equilibrio_total": {
       "nombre": "Equilibrio Total",
       "id": "103426168998997",
-      "seguidores": 27589,
+      "seguidores": 27590,
       "categoria": "Medical & health",
       "engagement_diario": [
         {
@@ -725,7 +725,7 @@ window.FB_PAGES_DATA = {
         },
         {
           "fecha": "2026-12-17",
-          "valor": 1210
+          "valor": 1583
         }
       ],
       "vistas_diario": [
@@ -1447,7 +1447,7 @@ window.FB_PAGES_DATA = {
         },
         {
           "fecha": "2026-12-17",
-          "valor": 171
+          "valor": 238
         }
       ],
       "video_views_diario": [
@@ -2165,11 +2165,11 @@ window.FB_PAGES_DATA = {
         },
         {
           "fecha": "2026-12-16",
-          "valor": 153067
+          "valor": 153083
         },
         {
           "fecha": "2026-12-17",
-          "valor": 20086
+          "valor": 25203
         }
       ],
       "video_view_time_horas_diario": [
@@ -2887,11 +2887,11 @@ window.FB_PAGES_DATA = {
         },
         {
           "fecha": "2026-12-16",
-          "valor": 717.4
+          "valor": 717.5
         },
         {
           "fecha": "2026-12-17",
-          "valor": 99.2
+          "valor": 123.8
         }
       ],
       "calificacion": {
@@ -3025,24 +3025,24 @@ window.FB_PAGES_DATA = {
           }
         ],
         "estado": "ok",
-        "actualizado": "2026-12-16 09:25"
+        "actualizado": "2026-12-16 10:00"
       },
       "mejor_horario": {
         "por_dia": [
           {
             "label": "Miércoles",
             "posts": 8,
-            "engagement_prom": 231.2
+            "engagement_prom": 231.4
           },
           {
             "label": "Lunes",
             "posts": 6,
-            "engagement_prom": 155.3
+            "engagement_prom": 155.7
           },
           {
             "label": "Jueves",
             "posts": 13,
-            "engagement_prom": 65.3
+            "engagement_prom": 65.5
           },
           {
             "label": "Viernes",
@@ -3069,17 +3069,17 @@ window.FB_PAGES_DATA = {
           {
             "label": "Mediodía (11-14h)",
             "posts": 4,
-            "engagement_prom": 499.2
+            "engagement_prom": 499.5
           },
           {
             "label": "Mañana (06-11h)",
             "posts": 10,
-            "engagement_prom": 113.4
+            "engagement_prom": 113.7
           },
           {
             "label": "Tarde (14-18h)",
             "posts": 24,
-            "engagement_prom": 42.9
+            "engagement_prom": 43.0
           },
           {
             "label": "Noche (18-21h)",
@@ -3097,12 +3097,12 @@ window.FB_PAGES_DATA = {
         {
           "label": "Ubicación / Sucursal",
           "posts": 4,
-          "engagement_prom": 232.8
+          "engagement_prom": 233.2
         },
         {
           "label": "Promoción / Precio",
           "posts": 7,
-          "engagement_prom": 157.3
+          "engagement_prom": 157.7
         },
         {
           "label": "Dolor / Padecimiento",
@@ -3141,7 +3141,7 @@ window.FB_PAGES_DATA = {
           "comentarios": 0,
           "shares": 0,
           "clics": 0,
-          "video_views": 45,
+          "video_views": 46,
           "comentarios_preview": [],
           "con_pauta": false,
           "pauta": null,
@@ -3179,7 +3179,7 @@ window.FB_PAGES_DATA = {
           "comentarios": 0,
           "shares": 0,
           "clics": 5,
-          "video_views": 266,
+          "video_views": 267,
           "comentarios_preview": [],
           "con_pauta": false,
           "pauta": null,
@@ -3198,7 +3198,7 @@ window.FB_PAGES_DATA = {
           "comentarios": 1,
           "shares": 0,
           "clics": 2,
-          "video_views": 137,
+          "video_views": 138,
           "comentarios_preview": [],
           "con_pauta": false,
           "pauta": null,
@@ -3217,7 +3217,7 @@ window.FB_PAGES_DATA = {
           "comentarios": 1,
           "shares": 1,
           "clics": 13,
-          "video_views": 428,
+          "video_views": 430,
           "comentarios_preview": [
             {
               "id": "1168976775888867_1037171449434270",
@@ -3280,7 +3280,7 @@ window.FB_PAGES_DATA = {
           "comentarios": 0,
           "shares": 0,
           "clics": 33,
-          "video_views": 523,
+          "video_views": 524,
           "comentarios_preview": [],
           "con_pauta": false,
           "pauta": null,
@@ -3295,11 +3295,11 @@ window.FB_PAGES_DATA = {
           "mensaje": "📍 Equilibrio Total Coacalco\n👵👴 ¿A tus papás ya les cuesta levantarse de la silla o subir escaleras?\nRegálales bienestar esta temporada: con fisioterapia recuperan fuerza, equilibrio y movilidad para seguir haciendo lo qu",
           "fecha": "2026-12-10T16:39:23+0000",
           "url": "https://www.facebook.com/reel/1563367118924351/",
-          "reacciones": 128,
+          "reacciones": 129,
           "comentarios": 5,
           "shares": 14,
           "clics": 1183,
-          "video_views": 18457,
+          "video_views": 18566,
           "comentarios_preview": [
             {
               "id": "1166549446131600_2620076915171542",
@@ -3348,7 +3348,7 @@ window.FB_PAGES_DATA = {
           "comentarios": 1,
           "shares": 0,
           "clics": 200,
-          "video_views": 3374,
+          "video_views": 3375,
           "comentarios_preview": [
             {
               "id": "1166414836145061_2277280496535657",
@@ -3377,7 +3377,7 @@ window.FB_PAGES_DATA = {
           "comentarios": 3,
           "shares": 1,
           "clics": 376,
-          "video_views": 8983,
+          "video_views": 9033,
           "comentarios_preview": [
             {
               "id": "1166413476145197_4454269684796519",
@@ -3397,12 +3397,12 @@ window.FB_PAGES_DATA = {
           ],
           "con_pauta": true,
           "pauta": {
-            "reacciones": 73,
+            "reacciones": 75,
             "comentarios": 3,
             "shares": 0
           },
           "organico": {
-            "reacciones": 4,
+            "reacciones": 2,
             "comentarios": 0,
             "shares": 1
           }
@@ -3412,12 +3412,18 @@ window.FB_PAGES_DATA = {
           "mensaje": "📍 Equilibrio Total Ajusco\n🏔️ ¿Eres de Ajusco y te duele la espalda, la rodilla o los hombros?\nTienes una clínica muy cerca de tu casa, con especialistas titulados que te ayudan a recuperar tu movilidad.\n\n📍 Nunkiní 604, J",
           "fecha": "2026-12-10T14:21:12+0000",
           "url": "https://www.facebook.com/reel/1200940912614564/",
-          "reacciones": 91,
-          "comentarios": 0,
+          "reacciones": 92,
+          "comentarios": 1,
           "shares": 1,
-          "clics": 249,
-          "video_views": 6296,
-          "comentarios_preview": [],
+          "clics": 250,
+          "video_views": 6355,
+          "comentarios_preview": [
+            {
+              "id": "1166412216145323_1170661098794153",
+              "mensaje": "Hola,ubicación",
+              "fecha": "2026-12-16T15:49:04+0000"
+            }
+          ],
           "con_pauta": true,
           "pauta": {
             "reacciones": 94,
@@ -3426,7 +3432,7 @@ window.FB_PAGES_DATA = {
           },
           "organico": {
             "reacciones": 0,
-            "comentarios": 0,
+            "comentarios": 1,
             "shares": 0
           }
         },
@@ -3439,7 +3445,7 @@ window.FB_PAGES_DATA = {
           "comentarios": 1,
           "shares": 0,
           "clics": 2,
-          "video_views": 202,
+          "video_views": 203,
           "comentarios_preview": [
             {
               "id": "1166411449478733_1710719590734467",
@@ -3464,7 +3470,7 @@ window.FB_PAGES_DATA = {
           "comentarios": 4,
           "shares": 1,
           "clics": 1132,
-          "video_views": 10910,
+          "video_views": 10911,
           "comentarios_preview": [
             {
               "id": "1166409662812245_2054686905222498",
@@ -3508,7 +3514,7 @@ window.FB_PAGES_DATA = {
           "comentarios": 0,
           "shares": 0,
           "clics": 13,
-          "video_views": 293,
+          "video_views": 294,
           "comentarios_preview": [],
           "con_pauta": false,
           "pauta": null,
@@ -5697,40 +5703,40 @@ window.FB_PAGES_DATA = {
           "fecha": "2026-12-16",
           "engagement": 9451,
           "vistas": 1341,
-          "video_views": 153067,
-          "video_view_time_horas": 717.4,
+          "video_views": 153083,
+          "video_view_time_horas": 717.5,
           "vv_org": 1386,
-          "vv_pauta": 151681,
+          "vv_pauta": 151697,
           "sn_org": 17,
           "sn_pauta": 35,
           "vc_org": 5272,
-          "vc_pauta": 733539,
-          "seguidores": 27589
+          "vc_pauta": 733589,
+          "seguidores": 27590
         },
         {
           "fecha": "2026-12-17",
-          "engagement": 1210,
-          "vistas": 171,
-          "video_views": 20086,
-          "video_view_time_horas": 99.2,
-          "vv_org": 188,
-          "vv_pauta": 19898,
+          "engagement": 1583,
+          "vistas": 238,
+          "video_views": 25203,
+          "video_view_time_horas": 123.8,
+          "vv_org": 250,
+          "vv_pauta": 24953,
           "sn_org": 2,
-          "sn_pauta": 5,
-          "vc_org": 526,
-          "vc_pauta": 91205
+          "sn_pauta": 7,
+          "vc_org": 621,
+          "vc_pauta": 109785
         }
       ],
       "instagram": {
         "username": "equilibriototalmx",
-        "seguidores": 13296,
+        "seguidores": 13298,
         "sigue_a": 6,
         "media_count": 391,
         "reach_diario": [],
-        "profile_views_28d": 6560,
-        "website_clicks_28d": 266,
+        "profile_views_28d": 6568,
+        "website_clicks_28d": 267,
         "accounts_engaged_28d": 10088,
-        "total_interactions_28d": 12084,
+        "total_interactions_28d": 12097,
         "mejor_horario": {
           "por_dia": [
             {
@@ -5845,8 +5851,8 @@ window.FB_PAGES_DATA = {
             "comentarios": 0,
             "shares": 0,
             "clics": 0,
-            "video_views": 307,
-            "alcance": 218,
+            "video_views": 314,
+            "alcance": 224,
             "guardados": 1,
             "media_type": "VIDEO",
             "comentarios_preview": []
@@ -5860,8 +5866,8 @@ window.FB_PAGES_DATA = {
             "comentarios": 0,
             "shares": 3,
             "clics": 0,
-            "video_views": 734,
-            "alcance": 285,
+            "video_views": 746,
+            "alcance": 294,
             "guardados": 4,
             "media_type": "CAROUSEL_ALBUM",
             "comentarios_preview": []
@@ -5920,8 +5926,8 @@ window.FB_PAGES_DATA = {
             "comentarios": 0,
             "shares": 0,
             "clics": 0,
-            "video_views": 544,
-            "alcance": 404,
+            "video_views": 545,
+            "alcance": 407,
             "guardados": 2,
             "media_type": "VIDEO",
             "comentarios_preview": []
@@ -5935,7 +5941,7 @@ window.FB_PAGES_DATA = {
             "comentarios": 0,
             "shares": 0,
             "clics": 0,
-            "video_views": 1047,
+            "video_views": 1049,
             "alcance": 703,
             "guardados": 0,
             "media_type": "VIDEO",
@@ -6025,7 +6031,7 @@ window.FB_PAGES_DATA = {
             "comentarios": 0,
             "shares": 1,
             "clics": 0,
-            "video_views": 845,
+            "video_views": 846,
             "alcance": 612,
             "guardados": 6,
             "media_type": "VIDEO",
@@ -6040,7 +6046,7 @@ window.FB_PAGES_DATA = {
             "comentarios": 0,
             "shares": 2,
             "clics": 0,
-            "video_views": 1038,
+            "video_views": 1039,
             "alcance": 436,
             "guardados": 3,
             "media_type": "CAROUSEL_ALBUM",
@@ -6055,8 +6061,8 @@ window.FB_PAGES_DATA = {
             "comentarios": 19,
             "shares": 9,
             "clics": 0,
-            "video_views": 4724,
-            "alcance": 1775,
+            "video_views": 4726,
+            "alcance": 1777,
             "guardados": 4,
             "media_type": "CAROUSEL_ALBUM",
             "comentarios_preview": [
@@ -6591,7 +6597,7 @@ window.FB_PAGES_DATA = {
           },
           {
             "fecha": "2026-12-16",
-            "seguidores": 13296
+            "seguidores": 13298
           }
         ]
       },
@@ -7142,7 +7148,7 @@ window.FB_PAGES_DATA = {
         },
         {
           "fecha": "2026-12-17",
-          "valor": 526
+          "valor": 621
         }
       ],
       "vistas_contenido_pauta_diario": [
@@ -7688,11 +7694,11 @@ window.FB_PAGES_DATA = {
         },
         {
           "fecha": "2026-12-16",
-          "valor": 733539
+          "valor": 733589
         },
         {
           "fecha": "2026-12-17",
-          "valor": 91205
+          "valor": 109785
         }
       ],
       "video_views_organico_diario": [
@@ -8238,7 +8244,7 @@ window.FB_PAGES_DATA = {
         },
         {
           "fecha": "2026-12-17",
-          "valor": 188
+          "valor": 250
         }
       ],
       "video_views_pauta_diario": [
@@ -8780,11 +8786,11 @@ window.FB_PAGES_DATA = {
         },
         {
           "fecha": "2026-12-16",
-          "valor": 151681
+          "valor": 151697
         },
         {
           "fecha": "2026-12-17",
-          "valor": 19898
+          "valor": 24953
         }
       ],
       "seguidores_nuevos_organico_diario": [
@@ -9876,7 +9882,7 @@ window.FB_PAGES_DATA = {
         },
         {
           "fecha": "2026-12-17",
-          "valor": 5
+          "valor": 7
         }
       ],
       "mejor_horario_organico": {
@@ -9904,7 +9910,7 @@ window.FB_PAGES_DATA = {
           {
             "label": "Jueves",
             "posts": 13,
-            "engagement_prom": 4.1
+            "engagement_prom": 4.0
           },
           {
             "label": "Sábado",
@@ -9921,7 +9927,7 @@ window.FB_PAGES_DATA = {
           {
             "label": "Mañana (06-11h)",
             "posts": 10,
-            "engagement_prom": 33.8
+            "engagement_prom": 33.7
           },
           {
             "label": "Mediodía (11-14h)",
@@ -10028,7 +10034,7 @@ window.FB_PAGES_DATA = {
         },
         {
           "fecha": "2026-12-10",
-          "total": 147,
+          "total": 148,
           "organico": 0,
           "con_pauta": true
         },
@@ -10041,13 +10047,13 @@ window.FB_PAGES_DATA = {
         {
           "fecha": "2026-12-10",
           "total": 81,
-          "organico": 5,
+          "organico": 3,
           "con_pauta": true
         },
         {
           "fecha": "2026-12-10",
-          "total": 92,
-          "organico": 0,
+          "total": 94,
+          "organico": 1,
           "con_pauta": true
         },
         {
@@ -10226,7 +10232,7 @@ window.FB_PAGES_DATA = {
         },
         {
           "fecha": "2026-11-18",
-          "total": 1797,
+          "total": 1798,
           "organico": 16,
           "con_pauta": true
         },
@@ -10304,7 +10310,7 @@ window.FB_PAGES_DATA = {
         },
         {
           "fecha": "2026-11-09",
-          "total": 505,
+          "total": 507,
           "organico": 5,
           "con_pauta": true
         },
@@ -11065,7 +11071,7 @@ window.FB_PAGES_DATA = {
         },
         {
           "fecha": "2026-12-17",
-          "valor": 680
+          "valor": 891
         }
       ],
       "vistas_diario": [
@@ -11787,7 +11793,7 @@ window.FB_PAGES_DATA = {
         },
         {
           "fecha": "2026-12-17",
-          "valor": 134
+          "valor": 173
         }
       ],
       "video_views_diario": [
@@ -12505,11 +12511,11 @@ window.FB_PAGES_DATA = {
         },
         {
           "fecha": "2026-12-16",
-          "valor": 114217
+          "valor": 114233
         },
         {
           "fecha": "2026-12-17",
-          "valor": 16261
+          "valor": 19121
         }
       ],
       "video_view_time_horas_diario": [
@@ -13231,7 +13237,7 @@ window.FB_PAGES_DATA = {
         },
         {
           "fecha": "2026-12-17",
-          "valor": 83.0
+          "valor": 98.1
         }
       ],
       "calificacion": {
@@ -13248,8 +13254,8 @@ window.FB_PAGES_DATA = {
         "anger": 16
       },
       "mensajes": {
-        "conversaciones_28d": 149,
-        "mensajes_28d": 1250,
+        "conversaciones_28d": 148,
+        "mensajes_28d": 1242,
         "no_leidos": 0,
         "no_leidos_24h": 0,
         "no_leidos_mas_antiguo": null,
@@ -13257,7 +13263,7 @@ window.FB_PAGES_DATA = {
         "serie_diaria": [
           {
             "fecha": "2026-11-18",
-            "valor": 2
+            "valor": 1
           },
           {
             "fecha": "2026-11-19",
@@ -13365,15 +13371,10 @@ window.FB_PAGES_DATA = {
           }
         ],
         "estado": "ok",
-        "actualizado": "2026-12-16 09:25"
+        "actualizado": "2026-12-16 10:00"
       },
       "mejor_horario": {
         "por_dia": [
-          {
-            "label": "Miércoles",
-            "posts": 10,
-            "engagement_prom": 607.1
-          },
           {
             "label": "Viernes",
             "posts": 6,
@@ -13382,7 +13383,7 @@ window.FB_PAGES_DATA = {
           {
             "label": "Sábado",
             "posts": 8,
-            "engagement_prom": 333.2
+            "engagement_prom": 333.4
           },
           {
             "label": "Lunes",
@@ -13393,6 +13394,11 @@ window.FB_PAGES_DATA = {
             "label": "Martes",
             "posts": 9,
             "engagement_prom": 160.8
+          },
+          {
+            "label": "Miércoles",
+            "posts": 10,
+            "engagement_prom": 160.0
           },
           {
             "label": "Jueves",
@@ -13412,19 +13418,19 @@ window.FB_PAGES_DATA = {
             "engagement_prom": 1214.5
           },
           {
-            "label": "Tarde (14-18h)",
-            "posts": 18,
-            "engagement_prom": 401.3
-          },
-          {
             "label": "Mediodía (11-14h)",
             "posts": 15,
             "engagement_prom": 168.6
           },
           {
+            "label": "Tarde (14-18h)",
+            "posts": 17,
+            "engagement_prom": 162.0
+          },
+          {
             "label": "Mañana (06-11h)",
-            "posts": 20,
-            "engagement_prom": 133.4
+            "posts": 21,
+            "engagement_prom": 127.0
           },
           {
             "label": "Noche (18-21h)",
@@ -13440,24 +13446,24 @@ window.FB_PAGES_DATA = {
       },
       "temas_contenido": [
         {
-          "label": "Ubicación / Sucursal",
-          "posts": 6,
-          "engagement_prom": 984.0
-        },
-        {
-          "label": "Promoción / Precio",
-          "posts": 11,
-          "engagement_prom": 686.9
-        },
-        {
           "label": "Llamado a agendar",
           "posts": 2,
           "engagement_prom": 624.5
         },
         {
+          "label": "Promoción / Precio",
+          "posts": 10,
+          "engagement_prom": 308.5
+        },
+        {
+          "label": "Ubicación / Sucursal",
+          "posts": 5,
+          "engagement_prom": 286.6
+        },
+        {
           "label": "Dolor / Padecimiento",
           "posts": 46,
-          "engagement_prom": 303.8
+          "engagement_prom": 206.6
         },
         {
           "label": "Otro / sin clasificar",
@@ -13471,12 +13477,31 @@ window.FB_PAGES_DATA = {
         }
       ],
       "frecuencia_publicacion": {
-        "dias_desde_ultima": 2,
-        "frecuencia_dias": 2.1,
+        "dias_desde_ultima": 0,
+        "frecuencia_dias": 2.0,
         "muestra": 60,
-        "ultima_publicacion": "2026-12-14T16:00:07+0000"
+        "ultima_publicacion": "2026-12-16T16:00:02+0000"
       },
       "posts": [
+        {
+          "id": "110427318472531_1158736503639196",
+          "mensaje": "📍 Equilibrio Total Neza\n🎄 Entre posadas, compras y horas de pie en la cocina, ¿quién termina pagando? Tu espalda.\nEntre tanta fiesta, date un espacio para ti en Equilibrio Total Neza: fisioterapia, quiropráctica profesio",
+          "fecha": "2026-12-16T16:00:02+0000",
+          "url": "https://www.facebook.com/reel/1101557166253633/",
+          "reacciones": 0,
+          "comentarios": 0,
+          "shares": 0,
+          "clics": 0,
+          "video_views": 0,
+          "comentarios_preview": [],
+          "con_pauta": false,
+          "pauta": null,
+          "organico": {
+            "reacciones": 0,
+            "comentarios": 0,
+            "shares": 0
+          }
+        },
         {
           "id": "110427318472531_1158735706972609",
           "mensaje": "📍 Equilibrio Total Plaza Neza\n🙏 ¿Terminaste la peregrinación con dolor de espalda o de rodilla?\nNo te preocupes: en Equilibrio Total Plaza Neza tenemos fisioterapia, quiropráctica profesional y acupuntura clínica en un s",
@@ -13573,7 +13598,7 @@ window.FB_PAGES_DATA = {
           "comentarios": 10,
           "shares": 9,
           "clics": 1107,
-          "video_views": 20983,
+          "video_views": 21167,
           "comentarios_preview": [
             {
               "id": "1164148549764658_1634504381813929",
@@ -13628,7 +13653,7 @@ window.FB_PAGES_DATA = {
           ],
           "con_pauta": true,
           "pauta": {
-            "reacciones": 189,
+            "reacciones": 190,
             "comentarios": 9,
             "shares": 9
           },
@@ -13647,7 +13672,7 @@ window.FB_PAGES_DATA = {
           "comentarios": 6,
           "shares": 4,
           "clics": 256,
-          "video_views": 4393,
+          "video_views": 4414,
           "comentarios_preview": [
             {
               "id": "1164147906431389_1441992081252923",
@@ -13701,7 +13726,7 @@ window.FB_PAGES_DATA = {
           "comentarios": 0,
           "shares": 3,
           "clics": 268,
-          "video_views": 4321,
+          "video_views": 4330,
           "comentarios_preview": [],
           "con_pauta": true,
           "pauta": {
@@ -13724,7 +13749,7 @@ window.FB_PAGES_DATA = {
           "comentarios": 7,
           "shares": 8,
           "clics": 730,
-          "video_views": 15591,
+          "video_views": 15655,
           "comentarios_preview": [
             {
               "id": "1164146729764840_2623294298140185",
@@ -13783,7 +13808,7 @@ window.FB_PAGES_DATA = {
           "comentarios": 3,
           "shares": 8,
           "clics": 423,
-          "video_views": 12376,
+          "video_views": 12377,
           "comentarios_preview": [
             {
               "id": "1164145536431626_1569201724969497",
@@ -13840,8 +13865,8 @@ window.FB_PAGES_DATA = {
           "reacciones": 35,
           "comentarios": 0,
           "shares": 1,
-          "clics": 265,
-          "video_views": 2935,
+          "clics": 266,
+          "video_views": 2938,
           "comentarios_preview": [],
           "con_pauta": true,
           "pauta": {
@@ -13927,45 +13952,6 @@ window.FB_PAGES_DATA = {
           },
           "organico": {
             "reacciones": 1,
-            "comentarios": 0,
-            "shares": 0
-          }
-        },
-        {
-          "id": "110427318472531_1158732533639593",
-          "mensaje": "📍 Equilibrio Total Plaza Neza\n🎄 ¿Llevas todo el año ignorando ese dolor de hombro?\nNo esperes más. En Equilibrio Total Plaza Neza nuestros especialistas titulados te ayudan a mejorar tu movilidad y tu calidad de vida.\n\n📍",
-          "fecha": "2026-12-06T00:00:01+0000",
-          "url": "https://www.facebook.com/reel/1672226280957549/",
-          "reacciones": 82,
-          "comentarios": 3,
-          "shares": 3,
-          "clics": 282,
-          "video_views": 5147,
-          "comentarios_preview": [
-            {
-              "id": "1158732533639593_1167677126124585",
-              "mensaje": "Ya envié mensaje pero no contestan",
-              "fecha": "2026-12-08T19:56:55+0000"
-            },
-            {
-              "id": "1158732533639593_1728003155428872",
-              "mensaje": "Aguas porque en lugar de componerte te friegan más en mi en experiencia propia a mí me dejaron peor después de 10 seciones y tuve que pagar como 6000 pesos y aparte atienden 3 a la",
-              "fecha": "2026-12-07T23:59:45+0000"
-            },
-            {
-              "id": "1158732533639593_974430968881029",
-              "mensaje": "Hola me interesa \nPero deseo saber de que escuela están titulados ????",
-              "fecha": "2026-12-06T21:34:42+0000"
-            }
-          ],
-          "con_pauta": true,
-          "pauta": {
-            "reacciones": 80,
-            "comentarios": 3,
-            "shares": 4
-          },
-          "organico": {
-            "reacciones": 2,
             "comentarios": 0,
             "shares": 0
           }
@@ -16138,7 +16124,7 @@ window.FB_PAGES_DATA = {
           "video_views": 109939,
           "video_view_time_horas": 523.9,
           "vc_org": 2816,
-          "vc_pauta": 560741,
+          "vc_pauta": 560742,
           "vv_org": 902,
           "vv_pauta": 109037,
           "sn_org": 10,
@@ -16149,40 +16135,40 @@ window.FB_PAGES_DATA = {
           "fecha": "2026-12-16",
           "engagement": 6070,
           "vistas": 981,
-          "video_views": 114217,
+          "video_views": 114233,
           "video_view_time_horas": 551.6,
           "vv_org": 772,
-          "vv_pauta": 113445,
+          "vv_pauta": 113461,
           "sn_org": 15,
           "sn_pauta": 15,
           "vc_org": 2092,
-          "vc_pauta": 577913,
+          "vc_pauta": 577953,
           "seguidores": 17722
         },
         {
           "fecha": "2026-12-17",
-          "engagement": 680,
-          "vistas": 134,
-          "video_views": 16261,
-          "video_view_time_horas": 83.0,
-          "vv_org": 90,
-          "vv_pauta": 16171,
+          "engagement": 891,
+          "vistas": 173,
+          "video_views": 19121,
+          "video_view_time_horas": 98.1,
+          "vv_org": 106,
+          "vv_pauta": 19015,
           "sn_org": 0,
           "sn_pauta": 4,
-          "vc_org": 200,
-          "vc_pauta": 74401
+          "vc_org": 238,
+          "vc_pauta": 88702
         }
       ],
       "instagram": {
         "username": "equilibriototaledomex",
-        "seguidores": 5406,
+        "seguidores": 5407,
         "sigue_a": 0,
         "media_count": 39,
         "reach_diario": [],
-        "profile_views_28d": 1930,
+        "profile_views_28d": 1937,
         "website_clicks_28d": 0,
-        "accounts_engaged_28d": 3880,
-        "total_interactions_28d": 4298,
+        "accounts_engaged_28d": 3887,
+        "total_interactions_28d": 4302,
         "mejor_horario": {
           "por_dia": [
             {
@@ -16292,9 +16278,9 @@ window.FB_PAGES_DATA = {
             "comentarios": 0,
             "shares": 7,
             "clics": 0,
-            "video_views": 1010,
+            "video_views": 1011,
             "alcance": 858,
-            "guardados": 44,
+            "guardados": 45,
             "media_type": "VIDEO",
             "comentarios_preview": []
           },
@@ -16307,7 +16293,7 @@ window.FB_PAGES_DATA = {
             "comentarios": 0,
             "shares": 1,
             "clics": 0,
-            "video_views": 931,
+            "video_views": 933,
             "alcance": 893,
             "guardados": 12,
             "media_type": "VIDEO",
@@ -16322,8 +16308,8 @@ window.FB_PAGES_DATA = {
             "comentarios": 0,
             "shares": 0,
             "clics": 0,
-            "video_views": 1489,
-            "alcance": 945,
+            "video_views": 1491,
+            "alcance": 947,
             "guardados": 15,
             "media_type": "CAROUSEL_ALBUM",
             "comentarios_preview": []
@@ -16337,7 +16323,7 @@ window.FB_PAGES_DATA = {
             "comentarios": 6,
             "shares": 5,
             "clics": 0,
-            "video_views": 2244,
+            "video_views": 2245,
             "alcance": 1732,
             "guardados": 41,
             "media_type": "VIDEO",
@@ -16368,7 +16354,7 @@ window.FB_PAGES_DATA = {
             "comentarios": 0,
             "shares": 1,
             "clics": 0,
-            "video_views": 1637,
+            "video_views": 1638,
             "alcance": 1460,
             "guardados": 20,
             "media_type": "VIDEO",
@@ -16383,7 +16369,7 @@ window.FB_PAGES_DATA = {
             "comentarios": 0,
             "shares": 2,
             "clics": 0,
-            "video_views": 1666,
+            "video_views": 1667,
             "alcance": 1434,
             "guardados": 6,
             "media_type": "VIDEO",
@@ -16398,8 +16384,8 @@ window.FB_PAGES_DATA = {
             "comentarios": 0,
             "shares": 0,
             "clics": 0,
-            "video_views": 1678,
-            "alcance": 1091,
+            "video_views": 1679,
+            "alcance": 1093,
             "guardados": 6,
             "media_type": "CAROUSEL_ALBUM",
             "comentarios_preview": []
@@ -16413,7 +16399,7 @@ window.FB_PAGES_DATA = {
             "comentarios": 4,
             "shares": 7,
             "clics": 0,
-            "video_views": 1937,
+            "video_views": 1938,
             "alcance": 1558,
             "guardados": 25,
             "media_type": "VIDEO",
@@ -16439,8 +16425,8 @@ window.FB_PAGES_DATA = {
             "comentarios": 2,
             "shares": 0,
             "clics": 0,
-            "video_views": 2251,
-            "alcance": 1562,
+            "video_views": 2253,
+            "alcance": 1565,
             "guardados": 9,
             "media_type": "IMAGE",
             "comentarios_preview": [
@@ -16460,7 +16446,7 @@ window.FB_PAGES_DATA = {
             "comentarios": 2,
             "shares": 3,
             "clics": 0,
-            "video_views": 2757,
+            "video_views": 2759,
             "alcance": 2357,
             "guardados": 17,
             "media_type": "VIDEO",
@@ -16481,8 +16467,8 @@ window.FB_PAGES_DATA = {
             "comentarios": 0,
             "shares": 2,
             "clics": 0,
-            "video_views": 1992,
-            "alcance": 1448,
+            "video_views": 1993,
+            "alcance": 1450,
             "guardados": 10,
             "media_type": "IMAGE",
             "comentarios_preview": []
@@ -17037,7 +17023,7 @@ window.FB_PAGES_DATA = {
           },
           {
             "fecha": "2026-12-16",
-            "seguidores": 5406
+            "seguidores": 5407
           }
         ]
       },
@@ -17588,7 +17574,7 @@ window.FB_PAGES_DATA = {
         },
         {
           "fecha": "2026-12-17",
-          "valor": 200
+          "valor": 238
         }
       ],
       "vistas_contenido_pauta_diario": [
@@ -18130,15 +18116,15 @@ window.FB_PAGES_DATA = {
         },
         {
           "fecha": "2026-12-15",
-          "valor": 560741
+          "valor": 560742
         },
         {
           "fecha": "2026-12-16",
-          "valor": 577913
+          "valor": 577953
         },
         {
           "fecha": "2026-12-17",
-          "valor": 74401
+          "valor": 88702
         }
       ],
       "video_views_organico_diario": [
@@ -18684,7 +18670,7 @@ window.FB_PAGES_DATA = {
         },
         {
           "fecha": "2026-12-17",
-          "valor": 90
+          "valor": 106
         }
       ],
       "video_views_pauta_diario": [
@@ -19226,11 +19212,11 @@ window.FB_PAGES_DATA = {
         },
         {
           "fecha": "2026-12-16",
-          "valor": 113445
+          "valor": 113461
         },
         {
           "fecha": "2026-12-17",
-          "valor": 16171
+          "valor": 19015
         }
       ],
       "seguidores_nuevos_organico_diario": [
@@ -20366,13 +20352,13 @@ window.FB_PAGES_DATA = {
         "por_franja": [
           {
             "label": "Tarde (14-18h)",
-            "posts": 18,
-            "engagement_prom": 65.3
+            "posts": 17,
+            "engagement_prom": 69.2
           },
           {
             "label": "Mañana (06-11h)",
-            "posts": 20,
-            "engagement_prom": 3.6
+            "posts": 21,
+            "engagement_prom": 3.4
           },
           {
             "label": "Mediodía (11-14h)",
@@ -20409,8 +20395,8 @@ window.FB_PAGES_DATA = {
         },
         {
           "label": "Ubicación / Sucursal",
-          "posts": 6,
-          "engagement_prom": 6.8
+          "posts": 5,
+          "engagement_prom": 8.2
         },
         {
           "label": "Educativo / Tips",
@@ -20419,8 +20405,8 @@ window.FB_PAGES_DATA = {
         },
         {
           "label": "Promoción / Precio",
-          "posts": 11,
-          "engagement_prom": 1.9
+          "posts": 10,
+          "engagement_prom": 2.1
         },
         {
           "label": "Llamado a agendar",
@@ -20429,6 +20415,12 @@ window.FB_PAGES_DATA = {
         }
       ],
       "interacciones_por_post": [
+        {
+          "fecha": "2026-12-16",
+          "total": 0,
+          "organico": 0,
+          "con_pauta": false
+        },
         {
           "fecha": "2026-12-14",
           "total": 2,
@@ -20521,7 +20513,7 @@ window.FB_PAGES_DATA = {
         },
         {
           "fecha": "2026-12-05",
-          "total": 304,
+          "total": 305,
           "organico": 2,
           "con_pauta": true
         },
@@ -20782,12 +20774,6 @@ window.FB_PAGES_DATA = {
           "total": 6,
           "organico": 6,
           "con_pauta": false
-        },
-        {
-          "fecha": "2026-08-12",
-          "total": 4471,
-          "organico": 0,
-          "con_pauta": true
         }
       ],
       "pauta_estado": "ok"
@@ -21516,7 +21502,7 @@ window.FB_PAGES_DATA = {
         },
         {
           "fecha": "2026-12-17",
-          "valor": 192
+          "valor": 231
         }
       ],
       "vistas_diario": [
@@ -22238,7 +22224,7 @@ window.FB_PAGES_DATA = {
         },
         {
           "fecha": "2026-12-17",
-          "valor": 36
+          "valor": 45
         }
       ],
       "video_views_diario": [
@@ -22956,11 +22942,11 @@ window.FB_PAGES_DATA = {
         },
         {
           "fecha": "2026-12-16",
-          "valor": 36952
+          "valor": 36954
         },
         {
           "fecha": "2026-12-17",
-          "valor": 5623
+          "valor": 6604
         }
       ],
       "video_view_time_horas_diario": [
@@ -23682,7 +23668,7 @@ window.FB_PAGES_DATA = {
         },
         {
           "fecha": "2026-12-17",
-          "valor": 29.0
+          "valor": 33.8
         }
       ],
       "calificacion": {
@@ -23812,14 +23798,14 @@ window.FB_PAGES_DATA = {
           }
         ],
         "estado": "ok",
-        "actualizado": "2026-12-16 09:25"
+        "actualizado": "2026-12-16 10:01"
       },
       "mejor_horario": {
         "por_dia": [
           {
             "label": "Lunes",
             "posts": 10,
-            "engagement_prom": 1491.6
+            "engagement_prom": 1491.7
           },
           {
             "label": "Jueves",
@@ -23861,7 +23847,7 @@ window.FB_PAGES_DATA = {
           {
             "label": "Tarde (14-18h)",
             "posts": 10,
-            "engagement_prom": 1001.7
+            "engagement_prom": 1001.8
           },
           {
             "label": "Mediodía (11-14h)",
@@ -24657,11 +24643,11 @@ window.FB_PAGES_DATA = {
           "mensaje": "¿Eres de Milpa Alta? y ese dolor todavía no desaparece...🌿\nEs momento de atenderlo con un tratamiento integral.\nAquí encontrarás todo lo que necesitas para recuperar tu bienestar en un solo lugar:\n🦵 Fisioterapia.\n🦴 Quiro",
           "fecha": "2026-07-13T20:49:37+0000",
           "url": "https://www.facebook.com/reel/2532981323880740/",
-          "reacciones": 8084,
+          "reacciones": 8085,
           "comentarios": 133,
           "shares": 459,
           "clics": 46706,
-          "video_views": 843422,
+          "video_views": 843600,
           "comentarios_preview": [
             {
               "id": "1026390860147750_1494722436172863",
@@ -26905,28 +26891,28 @@ window.FB_PAGES_DATA = {
           "fecha": "2026-12-16",
           "engagement": 1780,
           "vistas": 228,
-          "video_views": 36952,
+          "video_views": 36954,
           "video_view_time_horas": 180.7,
           "vv_org": 131,
-          "vv_pauta": 36821,
+          "vv_pauta": 36823,
           "sn_org": 0,
           "sn_pauta": 3,
           "vc_org": 432,
-          "vc_pauta": 202071,
+          "vc_pauta": 202094,
           "seguidores": 9936
         },
         {
           "fecha": "2026-12-17",
-          "engagement": 192,
-          "vistas": 36,
-          "video_views": 5623,
-          "video_view_time_horas": 29.0,
-          "vv_org": 20,
-          "vv_pauta": 5603,
+          "engagement": 231,
+          "vistas": 45,
+          "video_views": 6604,
+          "video_view_time_horas": 33.8,
+          "vv_org": 23,
+          "vv_pauta": 6581,
           "sn_org": 0,
           "sn_pauta": 2,
-          "vc_org": 55,
-          "vc_pauta": 29528
+          "vc_org": 69,
+          "vc_pauta": 35345
         }
       ],
       "instagram": {
@@ -26935,9 +26921,9 @@ window.FB_PAGES_DATA = {
         "sigue_a": 7,
         "media_count": 35,
         "reach_diario": [],
-        "profile_views_28d": 332,
+        "profile_views_28d": 333,
         "website_clicks_28d": 0,
-        "accounts_engaged_28d": 832,
+        "accounts_engaged_28d": 834,
         "total_interactions_28d": 960,
         "mejor_horario": {
           "por_dia": [
@@ -28314,7 +28300,7 @@ window.FB_PAGES_DATA = {
         },
         {
           "fecha": "2026-12-17",
-          "valor": 55
+          "valor": 69
         }
       ],
       "vistas_contenido_pauta_diario": [
@@ -28860,11 +28846,11 @@ window.FB_PAGES_DATA = {
         },
         {
           "fecha": "2026-12-16",
-          "valor": 202071
+          "valor": 202094
         },
         {
           "fecha": "2026-12-17",
-          "valor": 29528
+          "valor": 35345
         }
       ],
       "video_views_organico_diario": [
@@ -29410,7 +29396,7 @@ window.FB_PAGES_DATA = {
         },
         {
           "fecha": "2026-12-17",
-          "valor": 20
+          "valor": 23
         }
       ],
       "video_views_pauta_diario": [
@@ -29952,11 +29938,11 @@ window.FB_PAGES_DATA = {
         },
         {
           "fecha": "2026-12-16",
-          "valor": 36821
+          "valor": 36823
         },
         {
           "fecha": "2026-12-17",
-          "valor": 5603
+          "valor": 6581
         }
       ],
       "seguidores_nuevos_organico_diario": [
@@ -31241,7 +31227,7 @@ window.FB_PAGES_DATA = {
         },
         {
           "fecha": "2026-07-13",
-          "total": 8676,
+          "total": 8677,
           "organico": 34,
           "con_pauta": true
         },
@@ -31521,7 +31507,7 @@ window.FB_PAGES_DATA = {
     "autonomia": {
       "nombre": "Autonomía con Sentido",
       "id": "930200630167541",
-      "seguidores": 2995,
+      "seguidores": 2996,
       "categoria": "Medical & health",
       "engagement_diario": [
         {
@@ -32242,7 +32228,7 @@ window.FB_PAGES_DATA = {
         },
         {
           "fecha": "2026-12-17",
-          "valor": 219
+          "valor": 271
         }
       ],
       "vistas_diario": [
@@ -32964,7 +32950,7 @@ window.FB_PAGES_DATA = {
         },
         {
           "fecha": "2026-12-17",
-          "valor": 44
+          "valor": 54
         }
       ],
       "video_views_diario": [
@@ -33686,7 +33672,7 @@ window.FB_PAGES_DATA = {
         },
         {
           "fecha": "2026-12-17",
-          "valor": 1364
+          "valor": 1690
         }
       ],
       "video_view_time_horas_diario": [
@@ -34408,7 +34394,7 @@ window.FB_PAGES_DATA = {
         },
         {
           "fecha": "2026-12-17",
-          "valor": 9.2
+          "valor": 11.0
         }
       ],
       "calificacion": {
@@ -34521,7 +34507,7 @@ window.FB_PAGES_DATA = {
           }
         ],
         "estado": "ok",
-        "actualizado": "2026-12-16 09:26"
+        "actualizado": "2026-12-16 10:01"
       },
       "mejor_horario": {
         "por_dia": [
@@ -34538,7 +34524,7 @@ window.FB_PAGES_DATA = {
           {
             "label": "Domingo",
             "posts": 9,
-            "engagement_prom": 18.2
+            "engagement_prom": 18.3
           },
           {
             "label": "Miércoles",
@@ -34585,7 +34571,7 @@ window.FB_PAGES_DATA = {
           {
             "label": "Noche tarde (21-24h)",
             "posts": 8,
-            "engagement_prom": 13.4
+            "engagement_prom": 13.5
           }
         ]
       },
@@ -34637,7 +34623,7 @@ window.FB_PAGES_DATA = {
           "comentarios": 2,
           "shares": 0,
           "clics": 6,
-          "video_views": 292,
+          "video_views": 306,
           "comentarios_preview": [
             {
               "id": "122163356853112657_1479849443602210",
@@ -34683,7 +34669,7 @@ window.FB_PAGES_DATA = {
           "mensaje": "¡Que la edad nunca te quite las ganas de bailar! 💃🕺\nAl ritmo del Noa Noa, nos movemos, compartimos risas y disfrutamos cada paso.\n📍 ¡Nuevas clases de baile en Balbuena!\nComenta “NOA NOA” y te compartiremos toda la inform",
           "fecha": "2026-12-14T03:00:23+0000",
           "url": "https://www.facebook.com/reel/1681025343519615/",
-          "reacciones": 11,
+          "reacciones": 12,
           "comentarios": 0,
           "shares": 0,
           "clics": 8,
@@ -34692,7 +34678,7 @@ window.FB_PAGES_DATA = {
           "con_pauta": false,
           "pauta": null,
           "organico": {
-            "reacciones": 11,
+            "reacciones": 12,
             "comentarios": 0,
             "shares": 0
           }
@@ -34706,7 +34692,7 @@ window.FB_PAGES_DATA = {
           "comentarios": 2,
           "shares": 1,
           "clics": 15,
-          "video_views": 391,
+          "video_views": 392,
           "comentarios_preview": [
             {
               "id": "122162898195112657_1805414293901136",
@@ -34731,7 +34717,7 @@ window.FB_PAGES_DATA = {
           "comentarios": 0,
           "shares": 1,
           "clics": 17,
-          "video_views": 358,
+          "video_views": 359,
           "comentarios_preview": [],
           "con_pauta": false,
           "pauta": null,
@@ -34813,7 +34799,7 @@ window.FB_PAGES_DATA = {
           "comentarios": 0,
           "shares": 0,
           "clics": 4,
-          "video_views": 296,
+          "video_views": 297,
           "comentarios_preview": [],
           "con_pauta": false,
           "pauta": null,
@@ -34851,7 +34837,7 @@ window.FB_PAGES_DATA = {
           "comentarios": 1,
           "shares": 0,
           "clics": 2,
-          "video_views": 332,
+          "video_views": 333,
           "comentarios_preview": [
             {
               "id": "122162234061112657_1701108624874428",
@@ -34876,7 +34862,7 @@ window.FB_PAGES_DATA = {
           "comentarios": 0,
           "shares": 0,
           "clics": 6,
-          "video_views": 228,
+          "video_views": 229,
           "comentarios_preview": [],
           "con_pauta": false,
           "pauta": null,
@@ -34895,7 +34881,7 @@ window.FB_PAGES_DATA = {
           "comentarios": 1,
           "shares": 2,
           "clics": 9,
-          "video_views": 280,
+          "video_views": 281,
           "comentarios_preview": [
             {
               "id": "122161971825112657_1735140257967959",
@@ -34920,7 +34906,7 @@ window.FB_PAGES_DATA = {
           "comentarios": 0,
           "shares": 1,
           "clics": 13,
-          "video_views": 948,
+          "video_views": 949,
           "comentarios_preview": [],
           "con_pauta": false,
           "pauta": null,
@@ -34964,7 +34950,7 @@ window.FB_PAGES_DATA = {
           "comentarios": 0,
           "shares": 4,
           "clics": 9,
-          "video_views": 444,
+          "video_views": 445,
           "comentarios_preview": [],
           "con_pauta": false,
           "pauta": null,
@@ -37160,21 +37146,21 @@ window.FB_PAGES_DATA = {
           "sn_org": 3,
           "sn_pauta": 13,
           "vc_org": 1712,
-          "vc_pauta": 38196,
-          "seguidores": 2995
+          "vc_pauta": 38209,
+          "seguidores": 2996
         },
         {
           "fecha": "2026-12-17",
-          "engagement": 219,
-          "vistas": 44,
-          "video_views": 1364,
-          "video_view_time_horas": 9.2,
-          "vv_org": 94,
-          "vv_pauta": 1270,
+          "engagement": 271,
+          "vistas": 54,
+          "video_views": 1690,
+          "video_view_time_horas": 11.0,
+          "vv_org": 121,
+          "vv_pauta": 1569,
           "sn_org": 1,
           "sn_pauta": 2,
-          "vc_org": 238,
-          "vc_pauta": 4020
+          "vc_org": 309,
+          "vc_pauta": 5393
         }
       ],
       "instagram": {
@@ -37183,10 +37169,10 @@ window.FB_PAGES_DATA = {
         "sigue_a": 2,
         "media_count": 204,
         "reach_diario": [],
-        "profile_views_28d": 1924,
+        "profile_views_28d": 1926,
         "website_clicks_28d": 367,
-        "accounts_engaged_28d": 1941,
-        "total_interactions_28d": 2690,
+        "accounts_engaged_28d": 1943,
+        "total_interactions_28d": 2691,
         "mejor_horario": {
           "por_dia": [
             {
@@ -37296,8 +37282,8 @@ window.FB_PAGES_DATA = {
             "comentarios": 4,
             "shares": 1,
             "clics": 0,
-            "video_views": 1689,
-            "alcance": 1427,
+            "video_views": 1691,
+            "alcance": 1429,
             "guardados": 6,
             "media_type": "VIDEO",
             "comentarios_preview": [
@@ -37332,8 +37318,8 @@ window.FB_PAGES_DATA = {
             "comentarios": 0,
             "shares": 11,
             "clics": 0,
-            "video_views": 1513,
-            "alcance": 1316,
+            "video_views": 1514,
+            "alcance": 1318,
             "guardados": 22,
             "media_type": "VIDEO",
             "comentarios_preview": []
@@ -37347,7 +37333,7 @@ window.FB_PAGES_DATA = {
             "comentarios": 2,
             "shares": 8,
             "clics": 0,
-            "video_views": 1600,
+            "video_views": 1601,
             "alcance": 1202,
             "guardados": 3,
             "media_type": "VIDEO",
@@ -37368,8 +37354,8 @@ window.FB_PAGES_DATA = {
             "comentarios": 4,
             "shares": 34,
             "clics": 0,
-            "video_views": 3930,
-            "alcance": 3085,
+            "video_views": 3940,
+            "alcance": 3090,
             "guardados": 94,
             "media_type": "VIDEO",
             "comentarios_preview": [
@@ -37394,7 +37380,7 @@ window.FB_PAGES_DATA = {
             "comentarios": 0,
             "shares": 0,
             "clics": 0,
-            "video_views": 1562,
+            "video_views": 1563,
             "alcance": 1299,
             "guardados": 2,
             "media_type": "VIDEO",
@@ -37409,8 +37395,8 @@ window.FB_PAGES_DATA = {
             "comentarios": 0,
             "shares": 0,
             "clics": 0,
-            "video_views": 240,
-            "alcance": 163,
+            "video_views": 241,
+            "alcance": 164,
             "guardados": 0,
             "media_type": "VIDEO",
             "comentarios_preview": []
@@ -37424,7 +37410,7 @@ window.FB_PAGES_DATA = {
             "comentarios": 4,
             "shares": 19,
             "clics": 0,
-            "video_views": 951,
+            "video_views": 952,
             "alcance": 649,
             "guardados": 1,
             "media_type": "VIDEO",
@@ -37450,8 +37436,8 @@ window.FB_PAGES_DATA = {
             "comentarios": 0,
             "shares": 0,
             "clics": 0,
-            "video_views": 283,
-            "alcance": 138,
+            "video_views": 284,
+            "alcance": 140,
             "guardados": 0,
             "media_type": "VIDEO",
             "comentarios_preview": []
@@ -37465,7 +37451,7 @@ window.FB_PAGES_DATA = {
             "comentarios": 2,
             "shares": 0,
             "clics": 0,
-            "video_views": 380,
+            "video_views": 381,
             "alcance": 281,
             "guardados": 0,
             "media_type": "VIDEO",
@@ -37486,7 +37472,7 @@ window.FB_PAGES_DATA = {
             "comentarios": 0,
             "shares": 2,
             "clics": 0,
-            "video_views": 393,
+            "video_views": 394,
             "alcance": 268,
             "guardados": 1,
             "media_type": "VIDEO",
@@ -37501,8 +37487,8 @@ window.FB_PAGES_DATA = {
             "comentarios": 4,
             "shares": 1,
             "clics": 0,
-            "video_views": 625,
-            "alcance": 407,
+            "video_views": 626,
+            "alcance": 408,
             "guardados": 1,
             "media_type": "VIDEO",
             "comentarios_preview": [
@@ -37527,7 +37513,7 @@ window.FB_PAGES_DATA = {
             "comentarios": 3,
             "shares": 1,
             "clics": 0,
-            "video_views": 1827,
+            "video_views": 1828,
             "alcance": 1309,
             "guardados": 0,
             "media_type": "VIDEO",
@@ -37553,8 +37539,8 @@ window.FB_PAGES_DATA = {
             "comentarios": 0,
             "shares": 0,
             "clics": 0,
-            "video_views": 615,
-            "alcance": 485,
+            "video_views": 616,
+            "alcance": 486,
             "guardados": 0,
             "media_type": "VIDEO",
             "comentarios_preview": []
@@ -37568,8 +37554,8 @@ window.FB_PAGES_DATA = {
             "comentarios": 0,
             "shares": 1,
             "clics": 0,
-            "video_views": 408,
-            "alcance": 276,
+            "video_views": 409,
+            "alcance": 277,
             "guardados": 2,
             "media_type": "VIDEO",
             "comentarios_preview": []
@@ -37583,7 +37569,7 @@ window.FB_PAGES_DATA = {
             "comentarios": 2,
             "shares": 1,
             "clics": 0,
-            "video_views": 496,
+            "video_views": 497,
             "alcance": 279,
             "guardados": 2,
             "media_type": "IMAGE",
@@ -38630,7 +38616,7 @@ window.FB_PAGES_DATA = {
         },
         {
           "fecha": "2026-12-17",
-          "valor": 238
+          "valor": 309
         }
       ],
       "vistas_contenido_pauta_diario": [
@@ -39176,11 +39162,11 @@ window.FB_PAGES_DATA = {
         },
         {
           "fecha": "2026-12-16",
-          "valor": 38196
+          "valor": 38209
         },
         {
           "fecha": "2026-12-17",
-          "valor": 4020
+          "valor": 5393
         }
       ],
       "video_views_organico_diario": [
@@ -39726,7 +39712,7 @@ window.FB_PAGES_DATA = {
         },
         {
           "fecha": "2026-12-17",
-          "valor": 94
+          "valor": 121
         }
       ],
       "video_views_pauta_diario": [
@@ -40272,7 +40258,7 @@ window.FB_PAGES_DATA = {
         },
         {
           "fecha": "2026-12-17",
-          "valor": 1270
+          "valor": 1569
         }
       ],
       "seguidores_nuevos_organico_diario": [
@@ -41382,7 +41368,7 @@ window.FB_PAGES_DATA = {
           {
             "label": "Domingo",
             "posts": 9,
-            "engagement_prom": 18.2
+            "engagement_prom": 18.3
           },
           {
             "label": "Miércoles",
@@ -41429,7 +41415,7 @@ window.FB_PAGES_DATA = {
           {
             "label": "Noche tarde (21-24h)",
             "posts": 8,
-            "engagement_prom": 13.4
+            "engagement_prom": 13.5
           }
         ]
       },
@@ -41480,8 +41466,8 @@ window.FB_PAGES_DATA = {
         },
         {
           "fecha": "2026-12-13",
-          "total": 11,
-          "organico": 11,
+          "total": 12,
+          "organico": 12,
           "con_pauta": false
         },
         {
@@ -42397,7 +42383,7 @@ window.FB_PAGES_DATA = {
         },
         {
           "fecha": "2026-12-17",
-          "valor": 93
+          "valor": 109
         }
       ],
       "vistas_diario": [
@@ -43529,7 +43515,7 @@ window.FB_PAGES_DATA = {
         },
         {
           "fecha": "2026-12-17",
-          "valor": 1501
+          "valor": 1690
         }
       ],
       "video_view_time_horas_diario": [
@@ -44095,7 +44081,7 @@ window.FB_PAGES_DATA = {
         },
         {
           "fecha": "2026-12-17",
-          "valor": 8.2
+          "valor": 9.4
         }
       ],
       "calificacion": {
@@ -44196,7 +44182,7 @@ window.FB_PAGES_DATA = {
           }
         ],
         "estado": "ok",
-        "actualizado": "2026-12-16 09:26"
+        "actualizado": "2026-12-16 10:01"
       },
       "mejor_horario": {
         "por_dia": [
@@ -44681,7 +44667,7 @@ window.FB_PAGES_DATA = {
           "comentarios": 137,
           "shares": 152,
           "clics": 18287,
-          "video_views": 293583,
+          "video_views": 293592,
           "comentarios_preview": [
             {
               "id": "122217622538369965_2210449452885266",
@@ -46726,21 +46712,21 @@ window.FB_PAGES_DATA = {
           "sn_org": 1,
           "sn_pauta": 5,
           "vc_org": 382,
-          "vc_pauta": 86633,
+          "vc_pauta": 86643,
           "seguidores": 3808
         },
         {
           "fecha": "2026-12-17",
-          "engagement": 93,
+          "engagement": 109,
           "vistas": 18,
-          "video_views": 1501,
-          "video_view_time_horas": 8.2,
+          "video_views": 1690,
+          "video_view_time_horas": 9.4,
           "vv_org": 20,
-          "vv_pauta": 1481,
+          "vv_pauta": 1670,
           "sn_org": 0,
           "sn_pauta": 0,
-          "vc_org": 107,
-          "vc_pauta": 8981
+          "vc_org": 108,
+          "vc_pauta": 10829
         }
       ],
       "instagram": null,
@@ -47291,7 +47277,7 @@ window.FB_PAGES_DATA = {
         },
         {
           "fecha": "2026-12-17",
-          "valor": 107
+          "valor": 108
         }
       ],
       "vistas_contenido_pauta_diario": [
@@ -47837,11 +47823,11 @@ window.FB_PAGES_DATA = {
         },
         {
           "fecha": "2026-12-16",
-          "valor": 86633
+          "valor": 86643
         },
         {
           "fecha": "2026-12-17",
-          "valor": 8981
+          "valor": 10829
         }
       ],
       "video_views_organico_diario": [
@@ -48933,7 +48919,7 @@ window.FB_PAGES_DATA = {
         },
         {
           "fecha": "2026-12-17",
-          "valor": 1481
+          "valor": 1670
         }
       ],
       "seguidores_nuevos_organico_diario": [
@@ -51058,7 +51044,7 @@ window.FB_PAGES_DATA = {
         },
         {
           "fecha": "2026-12-17",
-          "valor": 105
+          "valor": 120
         }
       ],
       "vistas_diario": [
@@ -52190,7 +52176,7 @@ window.FB_PAGES_DATA = {
         },
         {
           "fecha": "2026-12-17",
-          "valor": 1351
+          "valor": 1599
         }
       ],
       "video_view_time_horas_diario": [
@@ -52756,7 +52742,7 @@ window.FB_PAGES_DATA = {
         },
         {
           "fecha": "2026-12-17",
-          "valor": 6.4
+          "valor": 7.5
         }
       ],
       "calificacion": {
@@ -52866,14 +52852,14 @@ window.FB_PAGES_DATA = {
           }
         ],
         "estado": "ok",
-        "actualizado": "2026-12-16 09:26"
+        "actualizado": "2026-12-16 10:01"
       },
       "mejor_horario": {
         "por_dia": [
           {
             "label": "Sábado",
             "posts": 10,
-            "engagement_prom": 724.6
+            "engagement_prom": 724.9
           },
           {
             "label": "Jueves",
@@ -52910,7 +52896,7 @@ window.FB_PAGES_DATA = {
           {
             "label": "Mediodía (11-14h)",
             "posts": 17,
-            "engagement_prom": 436.0
+            "engagement_prom": 436.2
           },
           {
             "label": "Mañana (06-11h)",
@@ -52933,7 +52919,7 @@ window.FB_PAGES_DATA = {
         {
           "label": "Llamado a agendar",
           "posts": 9,
-          "engagement_prom": 740.4
+          "engagement_prom": 740.6
         },
         {
           "label": "Dolor / Padecimiento",
@@ -53002,11 +52988,11 @@ window.FB_PAGES_DATA = {
           "mensaje": "📍 Equilibrio Total Pachuca\n¡Atención, Pachuca!\n¿Pasas por Av. Pino Suárez y Viaducto Javier Rojo Gómez y tienes dolor de espalda, rodilla u hombro?\n\nAcompáñanos: salimos de la CFE de Cubitos, pasamos la calle de Yucatán ",
           "fecha": "2026-12-05T19:41:31+0000",
           "url": "https://www.facebook.com/reel/1197346542975366/",
-          "reacciones": 544,
+          "reacciones": 546,
           "comentarios": 13,
           "shares": 22,
           "clics": 9738,
-          "video_views": 69474,
+          "video_views": 69599,
           "comentarios_preview": [
             {
               "id": "122232005384354647_1181798268046753",
@@ -53061,7 +53047,7 @@ window.FB_PAGES_DATA = {
           ],
           "con_pauta": true,
           "pauta": {
-            "reacciones": 565,
+            "reacciones": 567,
             "comentarios": 16,
             "shares": 29
           },
@@ -53190,11 +53176,11 @@ window.FB_PAGES_DATA = {
           "mensaje": "Vecinos de Pachuca, ¡los estamos esperando! 📍\nSentir hormigueo diario no es normal. 🛑\nVen a visitarnos a la clínica.\nAgenda tu evaluación física con expertos. 📋\nRecupera tu movilidad con nuestro tratamiento.\nManda mensaj",
           "fecha": "2026-08-08T18:44:35+0000",
           "url": "https://www.facebook.com/reel/1421711170011444/",
-          "reacciones": 6009,
+          "reacciones": 6010,
           "comentarios": 195,
           "shares": 409,
           "clics": 53193,
-          "video_views": 1035409,
+          "video_views": 1035507,
           "comentarios_preview": [
             {
               "id": "122218881284354647_28454262014213413",
@@ -55264,21 +55250,21 @@ window.FB_PAGES_DATA = {
           "sn_org": 0,
           "sn_pauta": 6,
           "vc_org": 338,
-          "vc_pauta": 77931,
+          "vc_pauta": 77940,
           "seguidores": 3027
         },
         {
           "fecha": "2026-12-17",
-          "engagement": 105,
+          "engagement": 120,
           "vistas": 6,
-          "video_views": 1351,
-          "video_view_time_horas": 6.4,
-          "vv_org": 10,
-          "vv_pauta": 1341,
+          "video_views": 1599,
+          "video_view_time_horas": 7.5,
+          "vv_org": 11,
+          "vv_pauta": 1588,
           "sn_org": 0,
           "sn_pauta": 1,
-          "vc_org": 23,
-          "vc_pauta": 6378
+          "vc_org": 25,
+          "vc_pauta": 7852
         }
       ],
       "instagram": null,
@@ -55829,7 +55815,7 @@ window.FB_PAGES_DATA = {
         },
         {
           "fecha": "2026-12-17",
-          "valor": 23
+          "valor": 25
         }
       ],
       "vistas_contenido_pauta_diario": [
@@ -56375,11 +56361,11 @@ window.FB_PAGES_DATA = {
         },
         {
           "fecha": "2026-12-16",
-          "valor": 77931
+          "valor": 77940
         },
         {
           "fecha": "2026-12-17",
-          "valor": 6378
+          "valor": 7852
         }
       ],
       "video_views_organico_diario": [
@@ -56925,7 +56911,7 @@ window.FB_PAGES_DATA = {
         },
         {
           "fecha": "2026-12-17",
-          "valor": 10
+          "valor": 11
         }
       ],
       "video_views_pauta_diario": [
@@ -57471,7 +57457,7 @@ window.FB_PAGES_DATA = {
         },
         {
           "fecha": "2026-12-17",
-          "valor": 1341
+          "valor": 1588
         }
       ],
       "seguidores_nuevos_organico_diario": [
@@ -58668,7 +58654,7 @@ window.FB_PAGES_DATA = {
         },
         {
           "fecha": "2026-12-05",
-          "total": 579,
+          "total": 581,
           "organico": 0,
           "con_pauta": true
         },
@@ -58698,7 +58684,7 @@ window.FB_PAGES_DATA = {
         },
         {
           "fecha": "2026-08-08",
-          "total": 6613,
+          "total": 6614,
           "organico": 70,
           "con_pauta": true
         },
@@ -59591,7 +59577,7 @@ window.FB_PAGES_DATA = {
         },
         {
           "fecha": "2026-12-17",
-          "valor": 87
+          "valor": 110
         }
       ],
       "vistas_diario": [
@@ -60157,7 +60143,7 @@ window.FB_PAGES_DATA = {
         },
         {
           "fecha": "2026-12-17",
-          "valor": 27
+          "valor": 36
         }
       ],
       "video_views_diario": [
@@ -60719,11 +60705,11 @@ window.FB_PAGES_DATA = {
         },
         {
           "fecha": "2026-12-16",
-          "valor": 9170
+          "valor": 9171
         },
         {
           "fecha": "2026-12-17",
-          "valor": 1593
+          "valor": 1888
         }
       ],
       "video_view_time_horas_diario": [
@@ -61289,7 +61275,7 @@ window.FB_PAGES_DATA = {
         },
         {
           "fecha": "2026-12-17",
-          "valor": 9.4
+          "valor": 10.8
         }
       ],
       "calificacion": {
@@ -61387,14 +61373,14 @@ window.FB_PAGES_DATA = {
           }
         ],
         "estado": "ok",
-        "actualizado": "2026-12-16 09:26"
+        "actualizado": "2026-12-16 10:02"
       },
       "mejor_horario": {
         "por_dia": [
           {
             "label": "Jueves",
             "posts": 6,
-            "engagement_prom": 455.7
+            "engagement_prom": 455.8
           },
           {
             "label": "Miércoles",
@@ -61431,7 +61417,7 @@ window.FB_PAGES_DATA = {
           {
             "label": "Mañana (06-11h)",
             "posts": 5,
-            "engagement_prom": 650.6
+            "engagement_prom": 650.8
           },
           {
             "label": "Noche tarde (21-24h)",
@@ -61459,7 +61445,7 @@ window.FB_PAGES_DATA = {
         {
           "label": "Ubicación / Sucursal",
           "posts": 5,
-          "engagement_prom": 678.8
+          "engagement_prom": 679.0
         },
         {
           "label": "Promoción / Precio",
@@ -61637,11 +61623,11 @@ window.FB_PAGES_DATA = {
           "mensaje": "📍 ¡Atención Tepeyac y alrededores! ¿El dolor te impide disfrutar tu día a día? 🛑\n\nEncuentra el alivio que buscas muy cerca de ti. En nuestra clínica de rehabilitación, a unos pasos del Metrobús Robles Domínguez, diseñamo",
           "fecha": "2026-08-13T16:42:34+0000",
           "url": "https://www.facebook.com/reel/1739137840460702/",
-          "reacciones": 2349,
+          "reacciones": 2350,
           "comentarios": 95,
           "shares": 175,
           "clics": 21138,
-          "video_views": 217754,
+          "video_views": 217772,
           "comentarios_preview": [
             {
               "id": "122228801786373437_4644968842428781",
@@ -63761,28 +63747,28 @@ window.FB_PAGES_DATA = {
           "fecha": "2026-12-16",
           "engagement": 525,
           "vistas": 190,
-          "video_views": 9170,
+          "video_views": 9171,
           "video_view_time_horas": 44.9,
           "vv_org": 60,
-          "vv_pauta": 9110,
+          "vv_pauta": 9111,
           "sn_org": 0,
           "sn_pauta": 4,
           "vc_org": 243,
-          "vc_pauta": 44512,
+          "vc_pauta": 44515,
           "seguidores": 2537
         },
         {
           "fecha": "2026-12-17",
-          "engagement": 87,
-          "vistas": 27,
-          "video_views": 1593,
-          "video_view_time_horas": 9.4,
-          "vv_org": 6,
-          "vv_pauta": 1587,
+          "engagement": 110,
+          "vistas": 36,
+          "video_views": 1888,
+          "video_view_time_horas": 10.8,
+          "vv_org": 8,
+          "vv_pauta": 1880,
           "sn_org": 0,
           "sn_pauta": 1,
-          "vc_org": 30,
-          "vc_pauta": 6957
+          "vc_org": 36,
+          "vc_pauta": 8335
         }
       ],
       "instagram": null,
@@ -64333,7 +64319,7 @@ window.FB_PAGES_DATA = {
         },
         {
           "fecha": "2026-12-17",
-          "valor": 30
+          "valor": 36
         }
       ],
       "vistas_contenido_pauta_diario": [
@@ -64879,11 +64865,11 @@ window.FB_PAGES_DATA = {
         },
         {
           "fecha": "2026-12-16",
-          "valor": 44512
+          "valor": 44515
         },
         {
           "fecha": "2026-12-17",
-          "valor": 6957
+          "valor": 8335
         }
       ],
       "video_views_organico_diario": [
@@ -65429,7 +65415,7 @@ window.FB_PAGES_DATA = {
         },
         {
           "fecha": "2026-12-17",
-          "valor": 6
+          "valor": 8
         }
       ],
       "video_views_pauta_diario": [
@@ -65971,11 +65957,11 @@ window.FB_PAGES_DATA = {
         },
         {
           "fecha": "2026-12-16",
-          "valor": 9110
+          "valor": 9111
         },
         {
           "fecha": "2026-12-17",
-          "valor": 1587
+          "valor": 1880
         }
       ],
       "seguidores_nuevos_organico_diario": [
@@ -67194,7 +67180,7 @@ window.FB_PAGES_DATA = {
         },
         {
           "fecha": "2026-08-13",
-          "total": 2619,
+          "total": 2620,
           "organico": 0,
           "con_pauta": true
         },
@@ -68105,7 +68091,7 @@ window.FB_PAGES_DATA = {
         },
         {
           "fecha": "2026-12-17",
-          "valor": 77
+          "valor": 83
         }
       ],
       "vistas_diario": [
@@ -68671,7 +68657,7 @@ window.FB_PAGES_DATA = {
         },
         {
           "fecha": "2026-12-17",
-          "valor": 3
+          "valor": 9
         }
       ],
       "video_views_diario": [
@@ -69237,7 +69223,7 @@ window.FB_PAGES_DATA = {
         },
         {
           "fecha": "2026-12-17",
-          "valor": 832
+          "valor": 1000
         }
       ],
       "video_view_time_horas_diario": [
@@ -69803,7 +69789,7 @@ window.FB_PAGES_DATA = {
         },
         {
           "fecha": "2026-12-17",
-          "valor": 4.1
+          "valor": 5.0
         }
       ],
       "calificacion": {
@@ -69869,7 +69855,7 @@ window.FB_PAGES_DATA = {
           }
         ],
         "estado": "ok",
-        "actualizado": "2026-12-16 09:26"
+        "actualizado": "2026-12-16 10:02"
       },
       "mejor_horario": {
         "por_dia": [
@@ -69901,7 +69887,7 @@ window.FB_PAGES_DATA = {
           {
             "label": "Domingo",
             "posts": 9,
-            "engagement_prom": 25.0
+            "engagement_prom": 25.1
           },
           {
             "label": "Lunes",
@@ -69923,7 +69909,7 @@ window.FB_PAGES_DATA = {
           {
             "label": "Noche tarde (21-24h)",
             "posts": 5,
-            "engagement_prom": 66.4
+            "engagement_prom": 66.6
           },
           {
             "label": "Noche (18-21h)",
@@ -69986,11 +69972,11 @@ window.FB_PAGES_DATA = {
           "mensaje": "📍 Equilibrio Total Cuautla\n🎄 ¿El frío ya te tiene con dolor de espalda?\nEsta temporada navideña te acompañamos para que la disfrutes sin dolor. En Equilibrio Total Cuautla nuestros especialistas titulados te ayudan a rec",
           "fecha": "2026-12-07T03:08:58+0000",
           "url": "https://www.facebook.com/reel/3292158994304708/",
-          "reacciones": 184,
+          "reacciones": 185,
           "comentarios": 3,
           "shares": 3,
           "clics": 974,
-          "video_views": 21006,
+          "video_views": 21098,
           "comentarios_preview": [
             {
               "id": "122227482014369554_1723712926093422",
@@ -70005,7 +69991,7 @@ window.FB_PAGES_DATA = {
           ],
           "con_pauta": true,
           "pauta": {
-            "reacciones": 193,
+            "reacciones": 194,
             "comentarios": 3,
             "shares": 4
           },
@@ -72304,7 +72290,7 @@ window.FB_PAGES_DATA = {
           "video_views": 7925,
           "video_view_time_horas": 37.2,
           "vc_org": 330,
-          "vc_pauta": 51052,
+          "vc_pauta": 51054,
           "vv_org": 101,
           "vv_pauta": 7824,
           "sn_org": 1,
@@ -72322,21 +72308,21 @@ window.FB_PAGES_DATA = {
           "sn_org": 0,
           "sn_pauta": 1,
           "vc_org": 224,
-          "vc_pauta": 39274,
+          "vc_pauta": 39278,
           "seguidores": 2442
         },
         {
           "fecha": "2026-12-17",
-          "engagement": 77,
-          "vistas": 3,
-          "video_views": 832,
-          "video_view_time_horas": 4.1,
-          "vv_org": 0,
-          "vv_pauta": 832,
+          "engagement": 83,
+          "vistas": 9,
+          "video_views": 1000,
+          "video_view_time_horas": 5.0,
+          "vv_org": 1,
+          "vv_pauta": 999,
           "sn_org": 0,
           "sn_pauta": 0,
-          "vc_org": 0,
-          "vc_pauta": 4209
+          "vc_org": 2,
+          "vc_pauta": 5345
         }
       ],
       "instagram": null,
@@ -72887,7 +72873,7 @@ window.FB_PAGES_DATA = {
         },
         {
           "fecha": "2026-12-17",
-          "valor": 0
+          "valor": 2
         }
       ],
       "vistas_contenido_pauta_diario": [
@@ -73429,15 +73415,15 @@ window.FB_PAGES_DATA = {
         },
         {
           "fecha": "2026-12-15",
-          "valor": 51052
+          "valor": 51054
         },
         {
           "fecha": "2026-12-16",
-          "valor": 39274
+          "valor": 39278
         },
         {
           "fecha": "2026-12-17",
-          "valor": 4209
+          "valor": 5345
         }
       ],
       "video_views_organico_diario": [
@@ -73983,7 +73969,7 @@ window.FB_PAGES_DATA = {
         },
         {
           "fecha": "2026-12-17",
-          "valor": 0
+          "valor": 1
         }
       ],
       "video_views_pauta_diario": [
@@ -74529,7 +74515,7 @@ window.FB_PAGES_DATA = {
         },
         {
           "fecha": "2026-12-17",
-          "valor": 832
+          "valor": 999
         }
       ],
       "seguidores_nuevos_organico_diario": [
@@ -75730,7 +75716,7 @@ window.FB_PAGES_DATA = {
       "interacciones_por_post": [
         {
           "fecha": "2026-12-06",
-          "total": 190,
+          "total": 191,
           "organico": 0,
           "con_pauta": true
         },
@@ -76094,7 +76080,7 @@ window.FB_PAGES_DATA = {
     "mexico": {
       "nombre": "Equilibrio Total México",
       "id": "1090445990823612",
-      "seguidores": 775,
+      "seguidores": 776,
       "categoria": "Health/beauty",
       "engagement_diario": [
         {
@@ -76659,7 +76645,7 @@ window.FB_PAGES_DATA = {
         },
         {
           "fecha": "2026-12-17",
-          "valor": 96
+          "valor": 117
         }
       ],
       "vistas_diario": [
@@ -77787,11 +77773,11 @@ window.FB_PAGES_DATA = {
         },
         {
           "fecha": "2026-12-16",
-          "valor": 8586
+          "valor": 8587
         },
         {
           "fecha": "2026-12-17",
-          "valor": 1384
+          "valor": 1657
         }
       ],
       "video_view_time_horas_diario": [
@@ -78357,7 +78343,7 @@ window.FB_PAGES_DATA = {
         },
         {
           "fecha": "2026-12-17",
-          "valor": 8.2
+          "valor": 9.6
         }
       ],
       "calificacion": {
@@ -78427,7 +78413,7 @@ window.FB_PAGES_DATA = {
           }
         ],
         "estado": "ok",
-        "actualizado": "2026-12-16 09:26"
+        "actualizado": "2026-12-16 10:02"
       },
       "mejor_horario": {
         "por_dia": [
@@ -78523,7 +78509,7 @@ window.FB_PAGES_DATA = {
           "comentarios": 1,
           "shares": 2,
           "clics": 363,
-          "video_views": 5147,
+          "video_views": 5166,
           "comentarios_preview": [
             {
               "id": "122127100947335379_29740543832237138",
@@ -78597,7 +78583,7 @@ window.FB_PAGES_DATA = {
           "comentarios": 5,
           "shares": 4,
           "clics": 461,
-          "video_views": 15091,
+          "video_views": 15092,
           "comentarios_preview": [
             {
               "id": "122122047777335379_1403614001550147",
@@ -78719,7 +78705,7 @@ window.FB_PAGES_DATA = {
           "comentarios": 100,
           "shares": 152,
           "clics": 18767,
-          "video_views": 335318,
+          "video_views": 335319,
           "comentarios_preview": [
             {
               "id": "122113471743335379_3366152803582783",
@@ -80667,28 +80653,28 @@ window.FB_PAGES_DATA = {
           "fecha": "2026-12-16",
           "engagement": 748,
           "vistas": 198,
-          "video_views": 8586,
+          "video_views": 8587,
           "video_view_time_horas": 42.5,
           "vv_org": 78,
-          "vv_pauta": 8508,
+          "vv_pauta": 8509,
           "sn_org": 1,
           "sn_pauta": 5,
           "vc_org": 282,
-          "vc_pauta": 55965,
-          "seguidores": 775
+          "vc_pauta": 55977,
+          "seguidores": 776
         },
         {
           "fecha": "2026-12-17",
-          "engagement": 96,
+          "engagement": 117,
           "vistas": 25,
-          "video_views": 1384,
-          "video_view_time_horas": 8.2,
-          "vv_org": 8,
-          "vv_pauta": 1376,
+          "video_views": 1657,
+          "video_view_time_horas": 9.6,
+          "vv_org": 13,
+          "vv_pauta": 1644,
           "sn_org": 0,
           "sn_pauta": 1,
-          "vc_org": 25,
-          "vc_pauta": 7509
+          "vc_org": 29,
+          "vc_pauta": 8797
         }
       ],
       "instagram": null,
@@ -81239,7 +81225,7 @@ window.FB_PAGES_DATA = {
         },
         {
           "fecha": "2026-12-17",
-          "valor": 25
+          "valor": 29
         }
       ],
       "vistas_contenido_pauta_diario": [
@@ -81785,11 +81771,11 @@ window.FB_PAGES_DATA = {
         },
         {
           "fecha": "2026-12-16",
-          "valor": 55965
+          "valor": 55977
         },
         {
           "fecha": "2026-12-17",
-          "valor": 7509
+          "valor": 8797
         }
       ],
       "video_views_organico_diario": [
@@ -82335,7 +82321,7 @@ window.FB_PAGES_DATA = {
         },
         {
           "fecha": "2026-12-17",
-          "valor": 8
+          "valor": 13
         }
       ],
       "video_views_pauta_diario": [
@@ -82877,11 +82863,11 @@ window.FB_PAGES_DATA = {
         },
         {
           "fecha": "2026-12-16",
-          "valor": 8508
+          "valor": 8509
         },
         {
           "fecha": "2026-12-17",
-          "valor": 1376
+          "valor": 1644
         }
       ],
       "seguidores_nuevos_organico_diario": [
@@ -84674,7 +84660,7 @@ window.FB_PAGES_DATA = {
         },
         {
           "fecha": "2026-12-17",
-          "valor": 7
+          "valor": 8
         }
       ],
       "vistas_diario": [
@@ -86387,10 +86373,10 @@ window.FB_PAGES_DATA = {
       },
       "mensajes": {
         "conversaciones_28d": 35,
-        "mensajes_28d": 117,
-        "no_leidos": 0,
-        "no_leidos_24h": 0,
-        "no_leidos_mas_antiguo": null,
+        "mensajes_28d": 118,
+        "no_leidos": 1,
+        "no_leidos_24h": 1,
+        "no_leidos_mas_antiguo": "2026-12-16T15:59:18+0000",
         "conversaciones_hoy": 4,
         "serie_diaria": [
           {
@@ -86443,7 +86429,7 @@ window.FB_PAGES_DATA = {
           }
         ],
         "estado": "ok",
-        "actualizado": "2026-12-16 09:27"
+        "actualizado": "2026-12-16 10:02"
       },
       "mejor_horario": {
         "por_dia": [
@@ -88824,7 +88810,7 @@ window.FB_PAGES_DATA = {
         },
         {
           "fecha": "2026-12-17",
-          "engagement": 7,
+          "engagement": 8,
           "vistas": 10,
           "video_views": 0,
           "video_view_time_horas": 0.0,
@@ -88832,7 +88818,7 @@ window.FB_PAGES_DATA = {
           "vv_pauta": 0,
           "sn_org": 0,
           "sn_pauta": 0,
-          "vc_org": 694,
+          "vc_org": 829,
           "vc_pauta": 0
         }
       ],
@@ -89384,7 +89370,7 @@ window.FB_PAGES_DATA = {
         },
         {
           "fecha": "2026-12-17",
-          "valor": 694
+          "valor": 829
         }
       ],
       "vistas_contenido_pauta_diario": [
@@ -94867,7 +94853,7 @@ window.FB_PAGES_DATA = {
           }
         ],
         "estado": "ok",
-        "actualizado": "2026-12-16 09:27"
+        "actualizado": "2026-12-16 10:02"
       },
       "mejor_horario": {
         "por_dia": [
@@ -102578,7 +102564,7 @@ window.FB_PAGES_DATA = {
         "conversaciones_hoy": 0,
         "serie_diaria": [],
         "estado": "ok",
-        "actualizado": "2026-12-16 09:27"
+        "actualizado": "2026-12-16 10:03"
       },
       "mejor_horario": {
         "por_dia": [
@@ -107865,22 +107851,22 @@ window.FB_PAGES_DATA = {
     {
       "key": "equilibrio_total",
       "nombre": "Equilibrio Total",
-      "seguidores": 27589,
-      "engagement_28d": 196367,
-      "vistas_28d": 34055,
-      "video_views_28d": 3227302,
+      "seguidores": 27590,
+      "engagement_28d": 196740,
+      "vistas_28d": 34122,
+      "video_views_28d": 3232435,
       "conversaciones_28d": 188,
       "no_leidos": 0,
       "no_leidos_24h": 0,
       "no_leidos_mas_antiguo": null,
       "mensajes_estado": "ok",
-      "mensajes_actualizado": "2026-12-16 09:25",
+      "mensajes_actualizado": "2026-12-16 10:00",
       "rating": 4.6,
       "dias_desde_ultima": 1,
       "ultima_publicacion": "2026-12-16T04:00:17+0000",
-      "ig_seguidores": 13296,
+      "ig_seguidores": 13298,
       "ig_username": "equilibriototalmx",
-      "ig_engagement_28d": 12084,
+      "ig_engagement_28d": 12097,
       "ig_dias_desde_ultima": 1,
       "ig_ultima_publicacion": "2026-12-16T04:00:27+0000"
     },
@@ -107888,21 +107874,21 @@ window.FB_PAGES_DATA = {
       "key": "edomex",
       "nombre": "Equilibrio Total Edomex",
       "seguidores": 17722,
-      "engagement_28d": 151036,
-      "vistas_28d": 29129,
-      "video_views_28d": 2870306,
-      "conversaciones_28d": 149,
+      "engagement_28d": 151247,
+      "vistas_28d": 29168,
+      "video_views_28d": 2873182,
+      "conversaciones_28d": 148,
       "no_leidos": 0,
       "no_leidos_24h": 0,
       "no_leidos_mas_antiguo": null,
       "mensajes_estado": "ok",
-      "mensajes_actualizado": "2026-12-16 09:25",
+      "mensajes_actualizado": "2026-12-16 10:00",
       "rating": 4.2,
-      "dias_desde_ultima": 2,
-      "ultima_publicacion": "2026-12-14T16:00:07+0000",
-      "ig_seguidores": 5406,
+      "dias_desde_ultima": 0,
+      "ultima_publicacion": "2026-12-16T16:00:02+0000",
+      "ig_seguidores": 5407,
       "ig_username": "equilibriototaledomex",
-      "ig_engagement_28d": 4298,
+      "ig_engagement_28d": 4302,
       "ig_dias_desde_ultima": 70,
       "ig_ultima_publicacion": "2026-10-07T22:00:23+0000"
     },
@@ -107910,15 +107896,15 @@ window.FB_PAGES_DATA = {
       "key": "beth",
       "nombre": "Ser Humano Beth",
       "seguidores": 9936,
-      "engagement_28d": 38571,
-      "vistas_28d": 5929,
-      "video_views_28d": 767666,
+      "engagement_28d": 38610,
+      "vistas_28d": 5938,
+      "video_views_28d": 768649,
       "conversaciones_28d": 61,
       "no_leidos": 7,
       "no_leidos_24h": 2,
       "no_leidos_mas_antiguo": "2026-12-05T01:33:53+0000",
       "mensajes_estado": "ok",
-      "mensajes_actualizado": "2026-12-16 09:25",
+      "mensajes_actualizado": "2026-12-16 10:01",
       "rating": 4.5,
       "dias_desde_ultima": 11,
       "ultima_publicacion": "2026-12-05T17:07:33+0000",
@@ -107931,22 +107917,22 @@ window.FB_PAGES_DATA = {
     {
       "key": "autonomia",
       "nombre": "Autonomía con Sentido",
-      "seguidores": 2995,
-      "engagement_28d": 52406,
-      "vistas_28d": 12445,
-      "video_views_28d": 191809,
+      "seguidores": 2996,
+      "engagement_28d": 52458,
+      "vistas_28d": 12455,
+      "video_views_28d": 192135,
       "conversaciones_28d": 140,
       "no_leidos": 0,
       "no_leidos_24h": 0,
       "no_leidos_mas_antiguo": null,
       "mensajes_estado": "ok",
-      "mensajes_actualizado": "2026-12-16 09:26",
+      "mensajes_actualizado": "2026-12-16 10:01",
       "rating": 5,
       "dias_desde_ultima": 1,
       "ultima_publicacion": "2026-12-15T23:28:35+0000",
       "ig_seguidores": 1315,
       "ig_username": "autonomia_con_sentido",
-      "ig_engagement_28d": 2690,
+      "ig_engagement_28d": 2691,
       "ig_dias_desde_ultima": 1,
       "ig_ultima_publicacion": "2026-12-15T23:28:30+0000"
     },
@@ -107954,15 +107940,15 @@ window.FB_PAGES_DATA = {
       "key": "queretaro",
       "nombre": "Equilibrio Total Querétaro",
       "seguidores": 3808,
-      "engagement_28d": 25570,
+      "engagement_28d": 25586,
       "vistas_28d": 4289,
-      "video_views_28d": 319633,
+      "video_views_28d": 319822,
       "conversaciones_28d": 37,
       "no_leidos": 0,
       "no_leidos_24h": 0,
       "no_leidos_mas_antiguo": null,
       "mensajes_estado": "ok",
-      "mensajes_actualizado": "2026-12-16 09:26",
+      "mensajes_actualizado": "2026-12-16 10:01",
       "rating": 5,
       "dias_desde_ultima": 55,
       "ultima_publicacion": "2026-10-22T21:29:50+0000",
@@ -107976,15 +107962,15 @@ window.FB_PAGES_DATA = {
       "key": "pachuca",
       "nombre": "Equilibrio Total Pachuca",
       "seguidores": 3027,
-      "engagement_28d": 30931,
+      "engagement_28d": 30946,
       "vistas_28d": 4261,
-      "video_views_28d": 416059,
+      "video_views_28d": 416307,
       "conversaciones_28d": 42,
       "no_leidos": 0,
       "no_leidos_24h": 0,
       "no_leidos_mas_antiguo": null,
       "mensajes_estado": "ok",
-      "mensajes_actualizado": "2026-12-16 09:26",
+      "mensajes_actualizado": "2026-12-16 10:01",
       "rating": null,
       "dias_desde_ultima": 10,
       "ultima_publicacion": "2026-12-06T19:53:37+0000",
@@ -107998,15 +107984,15 @@ window.FB_PAGES_DATA = {
       "key": "tepeyac",
       "nombre": "Equilibrio Total Tepeyac",
       "seguidores": 2537,
-      "engagement_28d": 15657,
-      "vistas_28d": 3749,
-      "video_views_28d": 184556,
+      "engagement_28d": 15680,
+      "vistas_28d": 3758,
+      "video_views_28d": 184852,
       "conversaciones_28d": 104,
       "no_leidos": 0,
       "no_leidos_24h": 0,
       "no_leidos_mas_antiguo": null,
       "mensajes_estado": "ok",
-      "mensajes_actualizado": "2026-12-16 09:26",
+      "mensajes_actualizado": "2026-12-16 10:02",
       "rating": 4.1,
       "dias_desde_ultima": 35,
       "ultima_publicacion": "2026-11-11T21:33:42+0000",
@@ -108020,15 +108006,15 @@ window.FB_PAGES_DATA = {
       "key": "cuautla",
       "nombre": "Equilibrio Total Cuautla",
       "seguidores": 2442,
-      "engagement_28d": 9094,
-      "vistas_28d": 2045,
-      "video_views_28d": 138381,
+      "engagement_28d": 9100,
+      "vistas_28d": 2051,
+      "video_views_28d": 138549,
       "conversaciones_28d": 36,
       "no_leidos": 0,
       "no_leidos_24h": 0,
       "no_leidos_mas_antiguo": null,
       "mensajes_estado": "ok",
-      "mensajes_actualizado": "2026-12-16 09:26",
+      "mensajes_actualizado": "2026-12-16 10:02",
       "rating": 1,
       "dias_desde_ultima": 10,
       "ultima_publicacion": "2026-12-07T03:08:58+0000",
@@ -108041,16 +108027,16 @@ window.FB_PAGES_DATA = {
     {
       "key": "mexico",
       "nombre": "Equilibrio Total México",
-      "seguidores": 775,
-      "engagement_28d": 17282,
+      "seguidores": 776,
+      "engagement_28d": 17303,
       "vistas_28d": 4761,
-      "video_views_28d": 194083,
+      "video_views_28d": 194357,
       "conversaciones_28d": 14,
       "no_leidos": 3,
       "no_leidos_24h": 0,
       "no_leidos_mas_antiguo": "2026-12-11T01:42:46+0000",
       "mensajes_estado": "ok",
-      "mensajes_actualizado": "2026-12-16 09:26",
+      "mensajes_actualizado": "2026-12-16 10:02",
       "rating": null,
       "dias_desde_ultima": 6,
       "ultima_publicacion": "2026-12-10T14:28:50+0000",
@@ -108064,15 +108050,15 @@ window.FB_PAGES_DATA = {
       "key": "reclutamiento",
       "nombre": "Reclutamiento Equilibrio Total",
       "seguidores": 836,
-      "engagement_28d": 4941,
+      "engagement_28d": 4942,
       "vistas_28d": 2060,
       "video_views_28d": 57,
       "conversaciones_28d": 35,
-      "no_leidos": 0,
-      "no_leidos_24h": 0,
-      "no_leidos_mas_antiguo": null,
+      "no_leidos": 1,
+      "no_leidos_24h": 1,
+      "no_leidos_mas_antiguo": "2026-12-16T15:59:18+0000",
       "mensajes_estado": "ok",
-      "mensajes_actualizado": "2026-12-16 09:27",
+      "mensajes_actualizado": "2026-12-16 10:02",
       "rating": 5,
       "dias_desde_ultima": 8,
       "ultima_publicacion": "2026-12-08T15:42:50+0000",
@@ -108094,7 +108080,7 @@ window.FB_PAGES_DATA = {
       "no_leidos_24h": 0,
       "no_leidos_mas_antiguo": null,
       "mensajes_estado": "ok",
-      "mensajes_actualizado": "2026-12-16 09:27",
+      "mensajes_actualizado": "2026-12-16 10:02",
       "rating": null,
       "dias_desde_ultima": 210,
       "ultima_publicacion": "2026-05-20T16:21:25+0000",
@@ -108116,7 +108102,7 @@ window.FB_PAGES_DATA = {
       "no_leidos_24h": 0,
       "no_leidos_mas_antiguo": null,
       "mensajes_estado": "ok",
-      "mensajes_actualizado": "2026-12-16 09:27",
+      "mensajes_actualizado": "2026-12-16 10:03",
       "rating": null,
       "dias_desde_ultima": 899,
       "ultima_publicacion": "2024-07-01T00:30:23+0000",
