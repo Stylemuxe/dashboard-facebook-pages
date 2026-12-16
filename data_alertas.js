@@ -1,5 +1,5 @@
 window.ALERTAS_DATA = {
- "generado": "2026-12-16 08:27",
+ "generado": "2026-12-16 09:14",
  "ventanas": {
   "comentarios_dias": 90,
   "mensajes_dias": 90,
@@ -15,14 +15,14 @@ window.ALERTAS_DATA = {
   {
    "clave": "fb_comentarios",
    "nombre": "Comentarios de Facebook",
-   "revisados": 13319,
+   "revisados": 13423,
    "estado": "parcial",
-   "nota": "Faltó tiempo para 77 publicaciones con comentarios nuevos: se leen en la siguiente actualización"
+   "nota": "Faltó tiempo para 65 publicaciones con comentarios nuevos: se leen en la siguiente actualización"
   },
   {
    "clave": "ig_comentarios",
    "nombre": "Comentarios de Instagram",
-   "revisados": 349,
+   "revisados": 353,
    "estado": "parcial",
    "nota": "Faltó tiempo para 8 publicaciones con comentarios nuevos: se leen en la siguiente actualización"
   },
@@ -36,7 +36,7 @@ window.ALERTAS_DATA = {
   {
    "clave": "messenger",
    "nombre": "Mensajes de Messenger",
-   "revisados": 280,
+   "revisados": 279,
    "estado": "ok",
    "nota": null
   },
@@ -62,6 +62,22 @@ window.ALERTAS_DATA = {
    "nivel": "media",
    "origen": "anuncio",
    "url": "https://www.facebook.com/reel/1515786263800836/?comment_id=1204790568780405",
+   "respondida": false,
+   "oculto": false
+  },
+  {
+   "id": "fbc_1157075963745615_2405448066865880",
+   "tipo": "comentario",
+   "red": "facebook",
+   "pagina_key": "equilibrio_total",
+   "pagina": "Equilibrio Total",
+   "pagina_id": "103426168998997",
+   "fecha": "2026-12-16T03:17:42+0000",
+   "texto": "Mala experiencia y obvio no vuelvo a regresar ahí 😔",
+   "categoria": "Trato / atención",
+   "nivel": "media",
+   "origen": "anuncio",
+   "url": "https://www.facebook.com/reel/1175926571572314/?comment_id=2405448066865880",
    "respondida": false,
    "oculto": false
   },
@@ -142,6 +158,22 @@ window.ALERTAS_DATA = {
    "nivel": "baja",
    "origen": "anuncio",
    "url": "https://www.facebook.com/reel/1910451393498103/?comment_id=1128909256872702",
+   "respondida": false,
+   "oculto": false
+  },
+  {
+   "id": "fbc_1157075460412332_1386836213405904",
+   "tipo": "comentario",
+   "red": "facebook",
+   "pagina_key": "equilibrio_total",
+   "pagina": "Equilibrio Total",
+   "pagina_id": "103426168998997",
+   "fecha": "2026-12-13T05:08:03+0000",
+   "texto": "Pues yo fui a la de Neza ..y la verdad muy mala atención, mas de 40 minutos y no ne hicieron nada y me regresaron mi dinero",
+   "categoria": "Trato / atención",
+   "nivel": "media",
+   "origen": "anuncio",
+   "url": "https://www.facebook.com/reel/1164783272588976/?comment_id=1386836213405904",
    "respondida": false,
    "oculto": false
   },
@@ -240,8 +272,7 @@ window.ALERTAS_DATA = {
    "origen": "anuncio",
    "url": "https://www.facebook.com/reel/1872168360798404/?comment_id=1143442261605538",
    "respondida": false,
-   "oculto": false,
-   "desactualizada": true
+   "oculto": false
   },
   {
    "id": "msg_c4bd4f6f9fc0",
@@ -273,8 +304,7 @@ window.ALERTAS_DATA = {
    "origen": "publicacion",
    "url": "https://www.facebook.com/1115433417534478/posts/1138532875224532?comment_id=947783921598535",
    "respondida": false,
-   "oculto": false,
-   "desactualizada": true
+   "oculto": false
   },
   {
    "id": "msg_faaa5a8e8f31",
@@ -582,22 +612,6 @@ window.ALERTAS_DATA = {
    "fecha_texto": "Hace 3 semanas"
   },
   {
-   "id": "fbc_1110153595104519_1800011317708896",
-   "tipo": "comentario",
-   "red": "facebook",
-   "pagina_key": "equilibrio_total",
-   "pagina": "Equilibrio Total",
-   "pagina_id": "103426168998997",
-   "fecha": "2026-10-22T17:04:22+0000",
-   "texto": "No lo recomiendo \n  En mi caso no me hicieron ningún estudio en mi primera y única cita  \nMala experiencia con el según doctor q me  atendió",
-   "categoria": "Trato / atención",
-   "nivel": "media",
-   "origen": "publicacion",
-   "url": "https://www.facebook.com/reel/1456524539908955/?comment_id=1800011317708896",
-   "respondida": false,
-   "oculto": false
-  },
-  {
    "id": "msg_9be0ca5fb4a6",
    "tipo": "mensaje",
    "red": "messenger",
@@ -748,8 +762,7 @@ window.ALERTAS_DATA = {
    "origen": "publicacion",
    "url": "https://www.facebook.com/reel/914291621334583/?comment_id=1554214976426408",
    "respondida": false,
-   "oculto": false,
-   "desactualizada": true
+   "oculto": false
   },
   {
    "id": "msg_bd101af280d4",
@@ -784,22 +797,6 @@ window.ALERTAS_DATA = {
    "oculto": false
   },
   {
-   "id": "fbc_1034657662654113_1323329333096028",
-   "tipo": "comentario",
-   "red": "facebook",
-   "pagina_key": "equilibrio_total",
-   "pagina": "Equilibrio Total",
-   "pagina_id": "103426168998997",
-   "fecha": "2026-10-03T14:57:40+0000",
-   "texto": "Charlatanes a domicilio 😂",
-   "categoria": "Fraude o engaño",
-   "nivel": "alta",
-   "origen": "anuncio",
-   "url": "https://www.facebook.com/reel/2000859271304298/?comment_id=1323329333096028",
-   "respondida": false,
-   "oculto": false
-  },
-  {
    "id": "fbc_1062118273241675_1805097207289369",
    "tipo": "comentario",
    "red": "facebook",
@@ -812,22 +809,6 @@ window.ALERTAS_DATA = {
    "nivel": "media",
    "origen": "publicacion",
    "url": "https://www.facebook.com/reel/2077380936506525/?comment_id=1805097207289369",
-   "respondida": false,
-   "oculto": false
-  },
-  {
-   "id": "fbc_1088233333963212_1424637346281273",
-   "tipo": "comentario",
-   "red": "facebook",
-   "pagina_key": "equilibrio_total",
-   "pagina": "Equilibrio Total",
-   "pagina_id": "103426168998997",
-   "fecha": "2026-09-30T20:36:14+0000",
-   "texto": "En equilibrio total, no te dan seguimiento a tus terapias si no pagas al momento 10 sesiones, yo fui y al término de mi registro me dijeron tenía k pagar 10 sesiones eran más de 9 mil pesos por k querían k tomara acupuntura y otras cosas más, yo solo quería mis terapias de hombro pero ya no me contestaron, UNA MUY MALA EXPERIENCIA NOOOOOOOOOO LA RECOMIENDO",
-   "categoria": "No contestan / seguimiento",
-   "nivel": "media",
-   "origen": "publicacion",
-   "url": "https://www.facebook.com/reel/1766084214711255/?comment_id=1424637346281273",
    "respondida": false,
    "oculto": false
   },
@@ -893,8 +874,7 @@ window.ALERTAS_DATA = {
    "origen": "anuncio",
    "url": "https://www.facebook.com/122122446681335379/posts/122105974647335379?comment_id=1676987197351620",
    "respondida": false,
-   "oculto": false,
-   "desactualizada": true
+   "oculto": false
   },
   {
    "id": "fbc_844387018347846_1497911522176755",
@@ -926,8 +906,7 @@ window.ALERTAS_DATA = {
    "origen": "anuncio",
    "url": "https://www.facebook.com/122122446681335379/posts/122105974647335379?comment_id=1620907092780987",
    "respondida": false,
-   "oculto": false,
-   "desactualizada": true
+   "oculto": false
   },
   {
    "id": "igc_17896371120653632",
@@ -944,8 +923,7 @@ window.ALERTAS_DATA = {
    "url": "https://www.instagram.com/p/DdUhjLtgEut/",
    "respondida": false,
    "oculto": false,
-   "cuenta_ig": "17841469646975606",
-   "desactualizada": true
+   "cuenta_ig": "17841469646975606"
   },
   {
    "id": "fbr_122225308058444350",
@@ -1026,8 +1004,7 @@ window.ALERTAS_DATA = {
    "url": "https://www.instagram.com/p/DdUhjLtgEut/",
    "respondida": false,
    "oculto": false,
-   "cuenta_ig": "17841469646975606",
-   "desactualizada": true
+   "cuenta_ig": "17841469646975606"
   },
   {
    "id": "gr_11e1de3a37c8e372",
@@ -1146,32 +1123,32 @@ window.ALERTAS_DATA = {
  ],
  "atendidas": {
   "7": {
-   "respondidas": 1,
-   "ocultas": 20
+   "respondidas": 3,
+   "ocultas": 18
   },
   "30": {
-   "respondidas": 4,
-   "ocultas": 162
+   "respondidas": 6,
+   "ocultas": 163
   },
   "60": {
-   "respondidas": 26,
-   "ocultas": 338
+   "respondidas": 28,
+   "ocultas": 337
   },
   "90": {
-   "respondidas": 42,
-   "ocultas": 461
+   "respondidas": 44,
+   "ocultas": 464
   }
  },
  "atendidas_30d": {
-  "respondidas": 4,
-  "ocultas": 162
+  "respondidas": 6,
+  "ocultas": 163
  },
  "chats_sin_leer": [
   {
    "pagina_key": "beth",
    "pagina": "Ser Humano Beth",
-   "no_leidos": 5,
-   "no_leidos_24h": 0,
+   "no_leidos": 6,
+   "no_leidos_24h": 1,
    "mas_antiguo": "2026-12-05T01:33:53+0000",
    "url": "https://business.facebook.com/latest/inbox/all?asset_id=101140822565542"
   },
@@ -1182,38 +1159,6 @@ window.ALERTAS_DATA = {
    "no_leidos_24h": 0,
    "mas_antiguo": "2026-12-11T01:42:46+0000",
    "url": "https://business.facebook.com/latest/inbox/all?asset_id=1090445990823612"
-  },
-  {
-   "pagina_key": "reclutamiento",
-   "pagina": "Reclutamiento Equilibrio Total",
-   "no_leidos": 4,
-   "no_leidos_24h": 3,
-   "mas_antiguo": "2026-12-14T20:33:11+0000",
-   "url": "https://business.facebook.com/latest/inbox/all?asset_id=180328660730418"
-  },
-  {
-   "pagina_key": "pachuca",
-   "pagina": "Equilibrio Total Pachuca",
-   "no_leidos": 1,
-   "no_leidos_24h": 1,
-   "mas_antiguo": "2026-12-15T20:53:28+0000",
-   "url": "https://business.facebook.com/latest/inbox/all?asset_id=340314712498666"
-  },
-  {
-   "pagina_key": "edomex",
-   "pagina": "Equilibrio Total Edomex",
-   "no_leidos": 4,
-   "no_leidos_24h": 4,
-   "mas_antiguo": "2026-12-15T22:04:52+0000",
-   "url": "https://business.facebook.com/latest/inbox/all?asset_id=110427318472531"
-  },
-  {
-   "pagina_key": "equilibrio_total",
-   "pagina": "Equilibrio Total",
-   "no_leidos": 1,
-   "no_leidos_24h": 1,
-   "mas_antiguo": "2026-12-16T03:55:00+0000",
-   "url": "https://business.facebook.com/latest/inbox/all?asset_id=103426168998997"
   }
  ]
 };
