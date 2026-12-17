@@ -1,5 +1,5 @@
 window.ALERTAS_DATA = {
- "generado": "2026-12-17 13:12",
+ "generado": "2026-12-17 14:13",
  "ventanas": {
   "comentarios_dias": 90,
   "mensajes_dias": 90,
@@ -15,9 +15,9 @@ window.ALERTAS_DATA = {
   {
    "clave": "fb_comentarios",
    "nombre": "Comentarios de Facebook",
-   "revisados": 13406,
+   "revisados": 13408,
    "estado": "parcial",
-   "nota": "Faltó tiempo para 32 publicaciones con comentarios nuevos: se leen en la siguiente actualización"
+   "nota": "Faltó tiempo para 34 publicaciones con comentarios nuevos: se leen en la siguiente actualización"
   },
   {
    "clave": "ig_comentarios",
@@ -36,7 +36,7 @@ window.ALERTAS_DATA = {
   {
    "clave": "messenger",
    "nombre": "Mensajes de Messenger",
-   "revisados": 225,
+   "revisados": 226,
    "estado": "ok",
    "nota": null
   },
@@ -1005,120 +1005,6 @@ window.ALERTAS_DATA = {
    "respondida": false,
    "oculto": false,
    "cuenta_ig": "17841469646975606"
-  },
-  {
-   "id": "gr_11e1de3a37c8e372",
-   "tipo": "resena",
-   "red": "google",
-   "pagina_key": null,
-   "pagina": "Milpa Alta",
-   "pagina_id": null,
-   "fecha": "2026-09-18T19:04:09+0000",
-   "texto": "La 1er consulta se paga y piden $1,000 pesos como enganche para el tratamiento. El 26 de agosto 2026 tenia una 2da consulta, NO me la dieron Ni me avisaron previamente que no la habría. Les he estado solicitando me facturen lo que les pague y ya no contestan ni me confirman fecha para la 2da consulta. Al parecer no hay seriedad ni respeto a sus clientes o pacientes.",
-   "categoria": "No contestan / seguimiento",
-   "nivel": "media",
-   "estrellas": 1,
-   "origen": null,
-   "url": "https://maps.google.com/?cid=1366262029336340143",
-   "respondida": false,
-   "oculto": false,
-   "fecha_aprox": true,
-   "fecha_texto": "Hace 2 meses"
-  },
-  {
-   "id": "gr_029825171986a909",
-   "tipo": "resena",
-   "red": "google",
-   "pagina_key": null,
-   "pagina": "Neza",
-   "pagina_id": null,
-   "fecha": "2026-09-18T19:04:09+0000",
-   "texto": "El servicio es pésimo , dicen tener especialistas y hoy fui y lamentablemente uno de ellos me quemó con una bentoza, entonces cuál especialista ? Cual licenciado?? En qué ???? No tienen experiencia por esa razón no saben ni qué hacer y piden ayuda a otros por q no saben que necesitas y también me pasó algo similar a una señora llegue tarde por 15 minutos les fui avisando sin embargo está lloviendo y aún así no me atendieron fue un muy mal momento porq los del chat me dijeron que sin problema y al llegar fue otra la respuesta!",
-   "categoria": "Daño o negligencia",
-   "nivel": "alta",
-   "estrellas": 1,
-   "origen": null,
-   "url": "https://maps.google.com/?cid=7543884750487775471",
-   "respondida": false,
-   "oculto": false,
-   "fecha_aprox": true,
-   "fecha_texto": "Hace 2 meses"
-  },
-  {
-   "id": "gr_bd07ce0517f404c6",
-   "tipo": "resena",
-   "red": "google",
-   "pagina_key": null,
-   "pagina": "Neza",
-   "pagina_id": null,
-   "fecha": "2026-09-18T19:04:09+0000",
-   "texto": null,
-   "categoria": "Reseña negativa",
-   "nivel": "media",
-   "estrellas": 3,
-   "origen": null,
-   "url": "https://maps.google.com/?cid=7543884750487775471",
-   "respondida": false,
-   "oculto": false,
-   "fecha_aprox": true,
-   "fecha_texto": "Hace 2 meses"
-  },
-  {
-   "id": "gr_c28d4d3d9a91e4bd",
-   "tipo": "resena",
-   "red": "google",
-   "pagina_key": null,
-   "pagina": "Nicolás Romero",
-   "pagina_id": null,
-   "fecha": "2026-09-18T19:04:09+0000",
-   "texto": "Mal servicio me agendaron una cita para el día de hoy me confirmaron hoy la asistencia vía WhatsApp y cuando llegue estaba cerrado y nadie me respondió.",
-   "categoria": "No contestan / seguimiento",
-   "nivel": "media",
-   "estrellas": 1,
-   "origen": null,
-   "url": "https://maps.google.com/?cid=9619121239026349433",
-   "respondida": false,
-   "oculto": false,
-   "fecha_aprox": true,
-   "fecha_texto": "Hace 2 meses"
-  },
-  {
-   "id": "gr_44813de5992d0cd6",
-   "tipo": "resena",
-   "red": "google",
-   "pagina_key": null,
-   "pagina": "Pachuca",
-   "pagina_id": null,
-   "fecha": "2026-09-18T19:04:09+0000",
-   "texto": "Me pareció una atención por su fisioterapeuta buena y es recomendable su atención en cuanto a lo que a mí me diagnosticaron",
-   "categoria": "Reseña negativa",
-   "nivel": "media",
-   "estrellas": 3,
-   "origen": null,
-   "url": "https://maps.google.com/?cid=15907007707854826926",
-   "respondida": false,
-   "oculto": false,
-   "fecha_aprox": true,
-   "fecha_texto": "Hace 2 meses"
-  },
-  {
-   "id": "gr_32c568f3a6ac7c1f",
-   "tipo": "resena",
-   "red": "google",
-   "pagina_key": null,
-   "pagina": "Tepeyac",
-   "pagina_id": null,
-   "fecha": "2026-09-18T19:04:09+0000",
-   "texto": "La terapia es buena lo malo que te hacen comprar paquetes por qué según el quiropráctico te evalúa y te manda 15 sesiones las cuales debes de pagar en cuanto antes . Eso pasa cuando termina la terapia y te pasan a una oficina a preguntarte  si pagarás las 15 sesiones . Es un fraude",
-   "categoria": "Fraude o engaño",
-   "nivel": "alta",
-   "estrellas": 1,
-   "origen": null,
-   "url": "https://maps.google.com/?cid=339788355984622751",
-   "respondida": false,
-   "oculto": false,
-   "fecha_aprox": true,
-   "fecha_texto": "Hace 2 meses"
   }
  ],
  "atendidas": {
@@ -1131,11 +1017,11 @@ window.ALERTAS_DATA = {
    "ocultas": 167
   },
   "60": {
-   "respondidas": 28,
+   "respondidas": 17,
    "ocultas": 340
   },
   "90": {
-   "respondidas": 45,
+   "respondidas": 39,
    "ocultas": 478
   }
  },
