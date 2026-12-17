@@ -1,5 +1,5 @@
 window.YOUTUBE_DATA = {
- "generado": "2026-12-17 12:14",
+ "generado": "2026-12-17 13:12",
  "canales": {
   "equilibrio_total": {
    "nombre": "Equilibrio Total MX",
@@ -623,7 +623,7 @@ window.YOUTUBE_DATA = {
      "fecha": "2026-12-17T14:00:02Z",
      "miniatura": "https://i.ytimg.com/vi/5lUH649TJK4/mqdefault.jpg",
      "url": "https://www.youtube.com/watch?v=5lUH649TJK4",
-     "vistas": 793,
+     "vistas": 921,
      "likes": 9,
      "comentarios": 0
     },
@@ -643,7 +643,7 @@ window.YOUTUBE_DATA = {
      "fecha": "2026-12-16T03:00:22Z",
      "miniatura": "https://i.ytimg.com/vi/8T3pnd9wo74/mqdefault.jpg",
      "url": "https://www.youtube.com/watch?v=8T3pnd9wo74",
-     "vistas": 1018,
+     "vistas": 1020,
      "likes": 7,
      "comentarios": 0
     },
@@ -663,7 +663,7 @@ window.YOUTUBE_DATA = {
      "fecha": "2026-12-15T04:00:37Z",
      "miniatura": "https://i.ytimg.com/vi/cvcMyE0djng/mqdefault.jpg",
      "url": "https://www.youtube.com/watch?v=cvcMyE0djng",
-     "vistas": 1018,
+     "vistas": 1019,
      "likes": 14,
      "comentarios": 0
     },
@@ -753,7 +753,7 @@ window.YOUTUBE_DATA = {
      "fecha": "2026-12-14T17:26:47Z",
      "miniatura": "https://i.ytimg.com/vi/wI70axiMoc8/mqdefault.jpg",
      "url": "https://www.youtube.com/watch?v=wI70axiMoc8",
-     "vistas": 17,
+     "vistas": 18,
      "likes": 0,
      "comentarios": 0
     },
@@ -793,7 +793,7 @@ window.YOUTUBE_DATA = {
      "fecha": "2026-12-13T14:00:05Z",
      "miniatura": "https://i.ytimg.com/vi/wfWRY41b46Y/mqdefault.jpg",
      "url": "https://www.youtube.com/watch?v=wfWRY41b46Y",
-     "vistas": 75,
+     "vistas": 76,
      "likes": 8,
      "comentarios": 0
     },
