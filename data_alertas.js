@@ -1,5 +1,5 @@
 window.ALERTAS_DATA = {
- "generado": "2026-12-17 11:15",
+ "generado": "2026-12-17 12:14",
  "ventanas": {
   "comentarios_dias": 90,
   "mensajes_dias": 90,
@@ -15,16 +15,16 @@ window.ALERTAS_DATA = {
   {
    "clave": "fb_comentarios",
    "nombre": "Comentarios de Facebook",
-   "revisados": 13410,
+   "revisados": 13413,
    "estado": "parcial",
-   "nota": "Faltó tiempo para 37 publicaciones con comentarios nuevos: se leen en la siguiente actualización"
+   "nota": "Faltó tiempo para 39 publicaciones con comentarios nuevos: se leen en la siguiente actualización"
   },
   {
    "clave": "ig_comentarios",
    "nombre": "Comentarios de Instagram",
    "revisados": 361,
    "estado": "parcial",
-   "nota": "Faltó tiempo para 11 publicaciones con comentarios nuevos: se leen en la siguiente actualización"
+   "nota": "Faltó tiempo para 10 publicaciones con comentarios nuevos: se leen en la siguiente actualización"
   },
   {
    "clave": "fb_resenas",
@@ -36,7 +36,7 @@ window.ALERTAS_DATA = {
   {
    "clave": "messenger",
    "nombre": "Mensajes de Messenger",
-   "revisados": 224,
+   "revisados": 225,
    "estado": "ok",
    "nota": null
   },
@@ -1145,14 +1145,6 @@ window.ALERTAS_DATA = {
    "url": "https://business.facebook.com/latest/inbox/all?asset_id=1090445990823612"
   },
   {
-   "pagina_key": "autonomia",
-   "pagina": "Autonomía con Sentido",
-   "no_leidos": 1,
-   "no_leidos_24h": 1,
-   "mas_antiguo": "2026-12-16T19:07:30+0000",
-   "url": "https://business.facebook.com/latest/inbox/all?asset_id=930200630167541"
-  },
-  {
    "pagina_key": "equilibrio_total",
    "pagina": "Equilibrio Total",
    "no_leidos": 1,
@@ -1163,10 +1155,18 @@ window.ALERTAS_DATA = {
   {
    "pagina_key": "reclutamiento",
    "pagina": "Reclutamiento Equilibrio Total",
+   "no_leidos": 2,
+   "no_leidos_24h": 2,
+   "mas_antiguo": "2026-12-17T17:25:09+0000",
+   "url": "https://business.facebook.com/latest/inbox/all?asset_id=180328660730418"
+  },
+  {
+   "pagina_key": "pachuca",
+   "pagina": "Equilibrio Total Pachuca",
    "no_leidos": 1,
    "no_leidos_24h": 1,
-   "mas_antiguo": "2026-12-17T16:46:16+0000",
-   "url": "https://business.facebook.com/latest/inbox/all?asset_id=180328660730418"
+   "mas_antiguo": "2026-12-17T17:31:11+0000",
+   "url": "https://business.facebook.com/latest/inbox/all?asset_id=340314712498666"
   }
  ]
 };
