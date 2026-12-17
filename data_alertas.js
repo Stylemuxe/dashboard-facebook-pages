@@ -1,5 +1,5 @@
 window.ALERTAS_DATA = {
- "generado": "2026-12-17 15:13",
+ "generado": "2026-12-17 16:15",
  "ventanas": {
   "comentarios_dias": 90,
   "mensajes_dias": 90,
@@ -15,14 +15,14 @@ window.ALERTAS_DATA = {
   {
    "clave": "fb_comentarios",
    "nombre": "Comentarios de Facebook",
-   "revisados": 13410,
+   "revisados": 13395,
    "estado": "parcial",
-   "nota": "Faltó tiempo para 35 publicaciones con comentarios nuevos: se leen en la siguiente actualización"
+   "nota": "Faltó tiempo para 33 publicaciones con comentarios nuevos: se leen en la siguiente actualización"
   },
   {
    "clave": "ig_comentarios",
    "nombre": "Comentarios de Instagram",
-   "revisados": 361,
+   "revisados": 360,
    "estado": "parcial",
    "nota": "Faltó tiempo para 8 publicaciones con comentarios nuevos: se leen en la siguiente actualización"
   },
@@ -36,7 +36,7 @@ window.ALERTAS_DATA = {
   {
    "clave": "messenger",
    "nombre": "Mensajes de Messenger",
-   "revisados": 226,
+   "revisados": 223,
    "estado": "ok",
    "nota": null
   },
@@ -1004,29 +1004,12 @@ window.ALERTAS_DATA = {
    "url": "https://www.facebook.com/reel/2077380936506525/?comment_id=1786786675846653",
    "respondida": false,
    "oculto": false
-  },
-  {
-   "id": "igc_18105461087218702",
-   "tipo": "comentario",
-   "red": "instagram",
-   "pagina_key": "edomex",
-   "pagina": "Equilibrio Total Edomex",
-   "pagina_id": "110427318472531",
-   "fecha": "2026-09-18T21:29:54+0000",
-   "texto": "👎",
-   "categoria": "Enojo",
-   "nivel": "baja",
-   "origen": "anuncio",
-   "url": "https://www.instagram.com/p/DdUhjLtgEut/",
-   "respondida": false,
-   "oculto": false,
-   "cuenta_ig": "17841469646975606"
   }
  ],
  "atendidas": {
   "7": {
    "respondidas": 3,
-   "ocultas": 18
+   "ocultas": 17
   },
   "30": {
    "respondidas": 7,
@@ -1067,32 +1050,8 @@ window.ALERTAS_DATA = {
    "pagina": "Reclutamiento Equilibrio Total",
    "no_leidos": 2,
    "no_leidos_24h": 2,
-   "mas_antiguo": "2026-12-17T17:25:09+0000",
+   "mas_antiguo": "2026-12-17T17:27:59+0000",
    "url": "https://business.facebook.com/latest/inbox/all?asset_id=180328660730418"
-  },
-  {
-   "pagina_key": "equilibrio_total",
-   "pagina": "Equilibrio Total",
-   "no_leidos": 1,
-   "no_leidos_24h": 1,
-   "mas_antiguo": "2026-12-17T19:25:00+0000",
-   "url": "https://business.facebook.com/latest/inbox/all?asset_id=103426168998997"
-  },
-  {
-   "pagina_key": "pachuca",
-   "pagina": "Equilibrio Total Pachuca",
-   "no_leidos": 1,
-   "no_leidos_24h": 1,
-   "mas_antiguo": "2026-12-17T20:52:45+0000",
-   "url": "https://business.facebook.com/latest/inbox/all?asset_id=340314712498666"
-  },
-  {
-   "pagina_key": "autonomia",
-   "pagina": "Autonomía con Sentido",
-   "no_leidos": 1,
-   "no_leidos_24h": 1,
-   "mas_antiguo": "2026-12-17T20:58:56+0000",
-   "url": "https://business.facebook.com/latest/inbox/all?asset_id=930200630167541"
   }
  ]
 };
