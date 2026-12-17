@@ -1,5 +1,5 @@
 window.YOUTUBE_DATA = {
- "generado": "2026-12-16 16:16",
+ "generado": "2026-12-17 08:37",
  "canales": {
   "equilibrio_total": {
    "nombre": "Equilibrio Total MX",
@@ -7,8 +7,8 @@ window.YOUTUBE_DATA = {
    "channel_id": "UCn6XCXHFXnr5-UqiH4s9QMA",
    "thumbnail": "https://yt3.ggpht.com/wKUE9loVkrO5_K-ejsPCVbx0hvdjg1fh5HPUv4jiFIuOrtCRahq1cFJgJVS26k3ycu5BaK3VGg=s240-c-k-c0x00ffffff-no-rj",
    "seguidores": 8500,
-   "vistas_totales": 2073159,
-   "video_count": 129,
+   "vistas_totales": 2074951,
+   "video_count": 130,
    "historial_seguidores": [
     {
      "fecha": "2026-08-17",
@@ -609,16 +609,31 @@ window.YOUTUBE_DATA = {
      "fecha": "2026-12-16",
      "seguidores": 8500,
      "vistas_totales": 2073159
+    },
+    {
+     "fecha": "2026-12-17",
+     "seguidores": 8500,
+     "vistas_totales": 2074951
     }
    ],
    "videos": [
+    {
+     "id": "5lUH649TJK4",
+     "titulo": "¿Por qué te duele la espalda?",
+     "fecha": "2026-12-17T14:00:02Z",
+     "miniatura": "https://i.ytimg.com/vi/5lUH649TJK4/mqdefault.jpg",
+     "url": "https://www.youtube.com/watch?v=5lUH649TJK4",
+     "vistas": 364,
+     "likes": 2,
+     "comentarios": 0
+    },
     {
      "id": "fzSJRBM9tRE",
      "titulo": "Pasas mucho tiempo sentado y ya sientes dolor en la espalda alta?",
      "fecha": "2026-12-16T14:00:30Z",
      "miniatura": "https://i.ytimg.com/vi/fzSJRBM9tRE/mqdefault.jpg",
      "url": "https://www.youtube.com/watch?v=fzSJRBM9tRE",
-     "vistas": 236,
+     "vistas": 280,
      "likes": 5,
      "comentarios": 0
     },
@@ -628,7 +643,7 @@ window.YOUTUBE_DATA = {
      "fecha": "2026-12-16T03:00:22Z",
      "miniatura": "https://i.ytimg.com/vi/8T3pnd9wo74/mqdefault.jpg",
      "url": "https://www.youtube.com/watch?v=8T3pnd9wo74",
-     "vistas": 897,
+     "vistas": 1018,
      "likes": 7,
      "comentarios": 0
     },
@@ -638,8 +653,8 @@ window.YOUTUBE_DATA = {
      "fecha": "2026-12-15T14:00:07Z",
      "miniatura": "https://i.ytimg.com/vi/XFPwIca6Sjs/mqdefault.jpg",
      "url": "https://www.youtube.com/watch?v=XFPwIca6Sjs",
-     "vistas": 143,
-     "likes": 0,
+     "vistas": 176,
+     "likes": 1,
      "comentarios": 0
     },
     {
@@ -648,8 +663,8 @@ window.YOUTUBE_DATA = {
      "fecha": "2026-12-15T04:00:37Z",
      "miniatura": "https://i.ytimg.com/vi/cvcMyE0djng/mqdefault.jpg",
      "url": "https://www.youtube.com/watch?v=cvcMyE0djng",
-     "vistas": 1016,
-     "likes": 13,
+     "vistas": 1018,
+     "likes": 14,
      "comentarios": 0
     },
     {
@@ -658,8 +673,8 @@ window.YOUTUBE_DATA = {
      "fecha": "2026-12-14T21:32:38Z",
      "miniatura": "https://i.ytimg.com/vi/NiAERPKuvYc/mqdefault.jpg",
      "url": "https://www.youtube.com/watch?v=NiAERPKuvYc",
-     "vistas": 1245,
-     "likes": 29,
+     "vistas": 1257,
+     "likes": 30,
      "comentarios": 0
     },
     {
@@ -668,7 +683,7 @@ window.YOUTUBE_DATA = {
      "fecha": "2026-12-14T17:30:00Z",
      "miniatura": "https://i.ytimg.com/vi/KrabNMRnN0E/mqdefault.jpg",
      "url": "https://www.youtube.com/watch?v=KrabNMRnN0E",
-     "vistas": 45,
+     "vistas": 61,
      "likes": 2,
      "comentarios": 0
     },
@@ -708,7 +723,7 @@ window.YOUTUBE_DATA = {
      "fecha": "2026-12-14T17:27:58Z",
      "miniatura": "https://i.ytimg.com/vi/s6z_Kw5L7gw/mqdefault.jpg",
      "url": "https://www.youtube.com/watch?v=s6z_Kw5L7gw",
-     "vistas": 22,
+     "vistas": 31,
      "likes": 2,
      "comentarios": 1
     },
@@ -718,7 +733,7 @@ window.YOUTUBE_DATA = {
      "fecha": "2026-12-14T17:27:33Z",
      "miniatura": "https://i.ytimg.com/vi/dZrFGXID__Y/mqdefault.jpg",
      "url": "https://www.youtube.com/watch?v=dZrFGXID__Y",
-     "vistas": 24,
+     "vistas": 32,
      "likes": 0,
      "comentarios": 0
     },
@@ -738,7 +753,7 @@ window.YOUTUBE_DATA = {
      "fecha": "2026-12-14T17:26:47Z",
      "miniatura": "https://i.ytimg.com/vi/wI70axiMoc8/mqdefault.jpg",
      "url": "https://www.youtube.com/watch?v=wI70axiMoc8",
-     "vistas": 15,
+     "vistas": 17,
      "likes": 0,
      "comentarios": 0
     },
@@ -748,7 +763,7 @@ window.YOUTUBE_DATA = {
      "fecha": "2026-12-14T14:00:09Z",
      "miniatura": "https://i.ytimg.com/vi/_kEkV3hoEnE/mqdefault.jpg",
      "url": "https://www.youtube.com/watch?v=_kEkV3hoEnE",
-     "vistas": 1614,
+     "vistas": 1633,
      "likes": 26,
      "comentarios": 0
     },
@@ -758,7 +773,7 @@ window.YOUTUBE_DATA = {
      "fecha": "2026-12-14T01:00:06Z",
      "miniatura": "https://i.ytimg.com/vi/HI8UbcclHMo/mqdefault.jpg",
      "url": "https://www.youtube.com/watch?v=HI8UbcclHMo",
-     "vistas": 56,
+     "vistas": 57,
      "likes": 1,
      "comentarios": 0
     },
@@ -768,7 +783,7 @@ window.YOUTUBE_DATA = {
      "fecha": "2026-12-13T14:00:37Z",
      "miniatura": "https://i.ytimg.com/vi/hiH-WyIA3Sk/mqdefault.jpg",
      "url": "https://www.youtube.com/watch?v=hiH-WyIA3Sk",
-     "vistas": 1018,
+     "vistas": 1019,
      "likes": 8,
      "comentarios": 0
     },
@@ -778,8 +793,8 @@ window.YOUTUBE_DATA = {
      "fecha": "2026-12-13T14:00:05Z",
      "miniatura": "https://i.ytimg.com/vi/wfWRY41b46Y/mqdefault.jpg",
      "url": "https://www.youtube.com/watch?v=wfWRY41b46Y",
-     "vistas": 68,
-     "likes": 9,
+     "vistas": 75,
+     "likes": 8,
      "comentarios": 0
     },
     {
@@ -788,7 +803,7 @@ window.YOUTUBE_DATA = {
      "fecha": "2026-12-12T20:18:44Z",
      "miniatura": "https://i.ytimg.com/vi/E4HMCZWzXwY/mqdefault.jpg",
      "url": "https://www.youtube.com/watch?v=E4HMCZWzXwY",
-     "vistas": 1015,
+     "vistas": 1018,
      "likes": 14,
      "comentarios": 0
     },
@@ -798,18 +813,8 @@ window.YOUTUBE_DATA = {
      "fecha": "2026-12-12T02:00:31Z",
      "miniatura": "https://i.ytimg.com/vi/m7iePUUBums/mqdefault.jpg",
      "url": "https://www.youtube.com/watch?v=m7iePUUBums",
-     "vistas": 1069,
+     "vistas": 1072,
      "likes": 13,
-     "comentarios": 0
-    },
-    {
-     "id": "bC57ADrA1Mk",
-     "titulo": "¿No sabes como llegar a Equilibrio Total?",
-     "fecha": "2026-12-10T22:35:25Z",
-     "miniatura": "https://i.ytimg.com/vi/bC57ADrA1Mk/mqdefault.jpg",
-     "url": "https://www.youtube.com/watch?v=bC57ADrA1Mk",
-     "vistas": 1028,
-     "likes": 3,
      "comentarios": 0
     }
    ]
