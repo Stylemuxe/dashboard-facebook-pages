@@ -1,5 +1,5 @@
 window.ALERTAS_DATA = {
- "generado": "2026-12-16 16:15",
+ "generado": "2026-12-17 08:37",
  "ventanas": {
   "comentarios_dias": 90,
   "mensajes_dias": 90,
@@ -15,16 +15,16 @@ window.ALERTAS_DATA = {
   {
    "clave": "fb_comentarios",
    "nombre": "Comentarios de Facebook",
-   "revisados": 13525,
+   "revisados": 13429,
    "estado": "parcial",
-   "nota": "Faltó tiempo para 32 publicaciones con comentarios nuevos: se leen en la siguiente actualización"
+   "nota": "Faltó tiempo para 39 publicaciones con comentarios nuevos: se leen en la siguiente actualización"
   },
   {
    "clave": "ig_comentarios",
    "nombre": "Comentarios de Instagram",
-   "revisados": 358,
+   "revisados": 363,
    "estado": "parcial",
-   "nota": "Faltó tiempo para 8 publicaciones con comentarios nuevos: se leen en la siguiente actualización"
+   "nota": "Faltó tiempo para 11 publicaciones con comentarios nuevos: se leen en la siguiente actualización"
   },
   {
    "clave": "fb_resenas",
@@ -36,7 +36,7 @@ window.ALERTAS_DATA = {
   {
    "clave": "messenger",
    "nombre": "Mensajes de Messenger",
-   "revisados": 273,
+   "revisados": 267,
    "estado": "ok",
    "nota": null
   },
@@ -49,6 +49,22 @@ window.ALERTAS_DATA = {
   }
  ],
  "alertas": [
+  {
+   "id": "fbc_1173042882148923_2248881449028468",
+   "tipo": "comentario",
+   "red": "facebook",
+   "pagina_key": "equilibrio_total",
+   "pagina": "Equilibrio Total",
+   "pagina_id": "103426168998997",
+   "fecha": "2026-12-17T07:31:06+0000",
+   "texto": "A mi me estafaron",
+   "categoria": "Fraude o engaño",
+   "nivel": "alta",
+   "origen": "anuncio",
+   "url": "https://www.facebook.com/reel/1761496538937079/?comment_id=2248881449028468",
+   "respondida": false,
+   "oculto": false
+  },
   {
    "id": "fbc_1171402628979615_1204790568780405",
    "tipo": "comentario",
@@ -1091,7 +1107,7 @@ window.ALERTAS_DATA = {
  ],
  "atendidas": {
   "7": {
-   "respondidas": 4,
+   "respondidas": 3,
    "ocultas": 20
   },
   "30": {
@@ -1099,12 +1115,12 @@ window.ALERTAS_DATA = {
    "ocultas": 167
   },
   "60": {
-   "respondidas": 29,
-   "ocultas": 343
+   "respondidas": 28,
+   "ocultas": 344
   },
   "90": {
    "respondidas": 45,
-   "ocultas": 475
+   "ocultas": 478
   }
  },
  "atendidas_30d": {
