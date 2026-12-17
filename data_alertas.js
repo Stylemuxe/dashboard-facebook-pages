@@ -1,5 +1,5 @@
 window.ALERTAS_DATA = {
- "generado": "2026-12-17 12:14",
+ "generado": "2026-12-17 13:12",
  "ventanas": {
   "comentarios_dias": 90,
   "mensajes_dias": 90,
@@ -15,9 +15,9 @@ window.ALERTAS_DATA = {
   {
    "clave": "fb_comentarios",
    "nombre": "Comentarios de Facebook",
-   "revisados": 13413,
+   "revisados": 13406,
    "estado": "parcial",
-   "nota": "Faltó tiempo para 39 publicaciones con comentarios nuevos: se leen en la siguiente actualización"
+   "nota": "Faltó tiempo para 32 publicaciones con comentarios nuevos: se leen en la siguiente actualización"
   },
   {
    "clave": "ig_comentarios",
@@ -62,6 +62,22 @@ window.ALERTAS_DATA = {
    "nivel": "alta",
    "origen": "anuncio",
    "url": "https://www.facebook.com/reel/1761496538937079/?comment_id=2248881449028468",
+   "respondida": false,
+   "oculto": false
+  },
+  {
+   "id": "fbc_122121006135335379_1676589903952436",
+   "tipo": "comentario",
+   "red": "facebook",
+   "pagina_key": "mexico",
+   "pagina": "Equilibrio Total México",
+   "pagina_id": "1090445990823612",
+   "fecha": "2026-12-17T01:00:27+0000",
+   "texto": "No vayan a sucursal jardin balbuena son poco profesionales denuncie a sus empleados y no paso nada",
+   "categoria": "Trato / atención",
+   "nivel": "media",
+   "origen": "anuncio",
+   "url": "https://www.facebook.com/122122446681335379/posts/122121006135335379?comment_id=1676589903952436",
    "respondida": false,
    "oculto": false
   },
