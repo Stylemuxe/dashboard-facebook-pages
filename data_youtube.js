@@ -1,5 +1,5 @@
 window.YOUTUBE_DATA = {
- "generado": "2026-12-17 16:16",
+ "generado": "2026-12-17 17:26",
  "canales": {
   "equilibrio_total": {
    "nombre": "Equilibrio Total MX",
@@ -8,7 +8,7 @@ window.YOUTUBE_DATA = {
    "thumbnail": "https://yt3.ggpht.com/wKUE9loVkrO5_K-ejsPCVbx0hvdjg1fh5HPUv4jiFIuOrtCRahq1cFJgJVS26k3ycu5BaK3VGg=s240-c-k-c0x00ffffff-no-rj",
    "seguidores": 8510,
    "vistas_totales": 2074951,
-   "video_count": 130,
+   "video_count": 131,
    "historial_seguidores": [
     {
      "fecha": "2026-08-17",
@@ -618,6 +618,16 @@ window.YOUTUBE_DATA = {
    ],
    "videos": [
     {
+     "id": "XfbgI67hWfQ",
+     "titulo": "Colgar las luces y que truene el hombro",
+     "fecha": "2026-12-17T23:11:52Z",
+     "miniatura": "https://i.ytimg.com/vi/XfbgI67hWfQ/mqdefault.jpg",
+     "url": "https://www.youtube.com/watch?v=XfbgI67hWfQ",
+     "vistas": 189,
+     "likes": 5,
+     "comentarios": 1
+    },
+    {
      "id": "5lUH649TJK4",
      "titulo": "¿Por qué te duele la espalda?",
      "fecha": "2026-12-17T14:00:02Z",
@@ -633,7 +643,7 @@ window.YOUTUBE_DATA = {
      "fecha": "2026-12-16T14:00:30Z",
      "miniatura": "https://i.ytimg.com/vi/fzSJRBM9tRE/mqdefault.jpg",
      "url": "https://www.youtube.com/watch?v=fzSJRBM9tRE",
-     "vistas": 304,
+     "vistas": 317,
      "likes": 5,
      "comentarios": 0
     },
@@ -683,7 +693,7 @@ window.YOUTUBE_DATA = {
      "fecha": "2026-12-14T17:30:00Z",
      "miniatura": "https://i.ytimg.com/vi/KrabNMRnN0E/mqdefault.jpg",
      "url": "https://www.youtube.com/watch?v=KrabNMRnN0E",
-     "vistas": 67,
+     "vistas": 68,
      "likes": 2,
      "comentarios": 0
     },
@@ -703,7 +713,7 @@ window.YOUTUBE_DATA = {
      "fecha": "2026-12-14T17:29:02Z",
      "miniatura": "https://i.ytimg.com/vi/NdxZpeIlmxE/mqdefault.jpg",
      "url": "https://www.youtube.com/watch?v=NdxZpeIlmxE",
-     "vistas": 20,
+     "vistas": 21,
      "likes": 0,
      "comentarios": 0
     },
@@ -723,7 +733,7 @@ window.YOUTUBE_DATA = {
      "fecha": "2026-12-14T17:27:58Z",
      "miniatura": "https://i.ytimg.com/vi/s6z_Kw5L7gw/mqdefault.jpg",
      "url": "https://www.youtube.com/watch?v=s6z_Kw5L7gw",
-     "vistas": 41,
+     "vistas": 45,
      "likes": 2,
      "comentarios": 1
     },
@@ -763,7 +773,7 @@ window.YOUTUBE_DATA = {
      "fecha": "2026-12-14T14:00:09Z",
      "miniatura": "https://i.ytimg.com/vi/_kEkV3hoEnE/mqdefault.jpg",
      "url": "https://www.youtube.com/watch?v=_kEkV3hoEnE",
-     "vistas": 1645,
+     "vistas": 1644,
      "likes": 26,
      "comentarios": 0
     },
@@ -773,7 +783,7 @@ window.YOUTUBE_DATA = {
      "fecha": "2026-12-14T01:00:06Z",
      "miniatura": "https://i.ytimg.com/vi/HI8UbcclHMo/mqdefault.jpg",
      "url": "https://www.youtube.com/watch?v=HI8UbcclHMo",
-     "vistas": 58,
+     "vistas": 59,
      "likes": 1,
      "comentarios": 0
     },
@@ -805,16 +815,6 @@ window.YOUTUBE_DATA = {
      "url": "https://www.youtube.com/watch?v=E4HMCZWzXwY",
      "vistas": 1021,
      "likes": 14,
-     "comentarios": 0
-    },
-    {
-     "id": "m7iePUUBums",
-     "titulo": "\"Lo que quiero es no quedarme sentada en una silla por el dolor.\"",
-     "fecha": "2026-12-12T02:00:31Z",
-     "miniatura": "https://i.ytimg.com/vi/m7iePUUBums/mqdefault.jpg",
-     "url": "https://www.youtube.com/watch?v=m7iePUUBums",
-     "vistas": 1072,
-     "likes": 13,
      "comentarios": 0
     }
    ]
