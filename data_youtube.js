@@ -1,13 +1,13 @@
 window.YOUTUBE_DATA = {
- "generado": "2026-12-17 09:16",
+ "generado": "2026-12-17 09:39",
  "canales": {
   "equilibrio_total": {
    "nombre": "Equilibrio Total MX",
    "handle": "EquilibrioTotalmx",
    "channel_id": "UCn6XCXHFXnr5-UqiH4s9QMA",
    "thumbnail": "https://yt3.ggpht.com/wKUE9loVkrO5_K-ejsPCVbx0hvdjg1fh5HPUv4jiFIuOrtCRahq1cFJgJVS26k3ycu5BaK3VGg=s240-c-k-c0x00ffffff-no-rj",
-   "seguidores": 8500,
-   "vistas_totales": 2074106,
+   "seguidores": 8510,
+   "vistas_totales": 2074951,
    "video_count": 130,
    "historial_seguidores": [
     {
@@ -612,8 +612,8 @@ window.YOUTUBE_DATA = {
     },
     {
      "fecha": "2026-12-17",
-     "seguidores": 8500,
-     "vistas_totales": 2074106
+     "seguidores": 8510,
+     "vistas_totales": 2074951
     }
    ],
    "videos": [
@@ -623,8 +623,8 @@ window.YOUTUBE_DATA = {
      "fecha": "2026-12-17T14:00:02Z",
      "miniatura": "https://i.ytimg.com/vi/5lUH649TJK4/mqdefault.jpg",
      "url": "https://www.youtube.com/watch?v=5lUH649TJK4",
-     "vistas": 759,
-     "likes": 8,
+     "vistas": 793,
+     "likes": 9,
      "comentarios": 0
     },
     {
@@ -633,7 +633,7 @@ window.YOUTUBE_DATA = {
      "fecha": "2026-12-16T14:00:30Z",
      "miniatura": "https://i.ytimg.com/vi/fzSJRBM9tRE/mqdefault.jpg",
      "url": "https://www.youtube.com/watch?v=fzSJRBM9tRE",
-     "vistas": 280,
+     "vistas": 281,
      "likes": 5,
      "comentarios": 0
     },
@@ -733,7 +733,7 @@ window.YOUTUBE_DATA = {
      "fecha": "2026-12-14T17:27:33Z",
      "miniatura": "https://i.ytimg.com/vi/dZrFGXID__Y/mqdefault.jpg",
      "url": "https://www.youtube.com/watch?v=dZrFGXID__Y",
-     "vistas": 40,
+     "vistas": 34,
      "likes": 0,
      "comentarios": 0
     },
@@ -763,7 +763,7 @@ window.YOUTUBE_DATA = {
      "fecha": "2026-12-14T14:00:09Z",
      "miniatura": "https://i.ytimg.com/vi/_kEkV3hoEnE/mqdefault.jpg",
      "url": "https://www.youtube.com/watch?v=_kEkV3hoEnE",
-     "vistas": 1635,
+     "vistas": 1633,
      "likes": 26,
      "comentarios": 0
     },
