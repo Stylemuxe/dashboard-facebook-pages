@@ -1,5 +1,5 @@
 window.ALERTAS_DATA = {
- "generado": "2026-12-18 08:28",
+ "generado": "2026-12-18 08:53",
  "ventanas": {
   "comentarios_dias": 90,
   "mensajes_dias": 90,
@@ -15,14 +15,14 @@ window.ALERTAS_DATA = {
   {
    "clave": "fb_comentarios",
    "nombre": "Comentarios de Facebook",
-   "revisados": 13401,
+   "revisados": 13408,
    "estado": "parcial",
-   "nota": "Faltó tiempo para 3 publicaciones con comentarios nuevos: se leen en la siguiente actualización"
+   "nota": "Faltó tiempo para 4 publicaciones con comentarios nuevos: se leen en la siguiente actualización"
   },
   {
    "clave": "ig_comentarios",
    "nombre": "Comentarios de Instagram",
-   "revisados": 367,
+   "revisados": 368,
    "estado": "parcial",
    "nota": "Faltó tiempo para 8 publicaciones con comentarios nuevos: se leen en la siguiente actualización"
   },
@@ -1009,24 +1009,24 @@ window.ALERTAS_DATA = {
  "atendidas": {
   "7": {
    "respondidas": 3,
-   "ocultas": 18
+   "ocultas": 19
   },
   "30": {
    "respondidas": 7,
-   "ocultas": 170
+   "ocultas": 171
   },
   "60": {
    "respondidas": 17,
-   "ocultas": 342
+   "ocultas": 343
   },
   "90": {
    "respondidas": 39,
-   "ocultas": 480
+   "ocultas": 481
   }
  },
  "atendidas_30d": {
   "respondidas": 7,
-  "ocultas": 170
+  "ocultas": 171
  },
  "chats_sin_leer": [
   {
@@ -1080,8 +1080,8 @@ window.ALERTAS_DATA = {
   {
    "pagina_key": "cuautla",
    "pagina": "Equilibrio Total Cuautla",
-   "no_leidos": 1,
-   "no_leidos_24h": 1,
+   "no_leidos": 2,
+   "no_leidos_24h": 2,
    "mas_antiguo": "2026-12-18T13:30:36+0000",
    "url": "https://business.facebook.com/latest/inbox/all?asset_id=372206735965326"
   },
