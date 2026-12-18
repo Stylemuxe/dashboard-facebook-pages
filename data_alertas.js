@@ -1,5 +1,5 @@
 window.ALERTAS_DATA = {
- "generado": "2026-12-18 08:53",
+ "generado": "2026-12-18 09:17",
  "ventanas": {
   "comentarios_dias": 90,
   "mensajes_dias": 90,
@@ -15,9 +15,9 @@ window.ALERTAS_DATA = {
   {
    "clave": "fb_comentarios",
    "nombre": "Comentarios de Facebook",
-   "revisados": 13408,
+   "revisados": 13413,
    "estado": "parcial",
-   "nota": "Faltó tiempo para 4 publicaciones con comentarios nuevos: se leen en la siguiente actualización"
+   "nota": "Faltó tiempo para 8 publicaciones con comentarios nuevos: se leen en la siguiente actualización"
   },
   {
    "clave": "ig_comentarios",
@@ -36,7 +36,7 @@ window.ALERTAS_DATA = {
   {
    "clave": "messenger",
    "nombre": "Mensajes de Messenger",
-   "revisados": 224,
+   "revisados": 229,
    "estado": "ok",
    "nota": null
   },
@@ -1009,24 +1009,24 @@ window.ALERTAS_DATA = {
  "atendidas": {
   "7": {
    "respondidas": 3,
-   "ocultas": 19
+   "ocultas": 20
   },
   "30": {
    "respondidas": 7,
-   "ocultas": 171
+   "ocultas": 172
   },
   "60": {
    "respondidas": 17,
-   "ocultas": 343
+   "ocultas": 344
   },
   "90": {
    "respondidas": 39,
-   "ocultas": 481
+   "ocultas": 482
   }
  },
  "atendidas_30d": {
   "respondidas": 7,
-  "ocultas": 171
+  "ocultas": 172
  },
  "chats_sin_leer": [
   {
@@ -1046,28 +1046,12 @@ window.ALERTAS_DATA = {
    "url": "https://business.facebook.com/latest/inbox/all?asset_id=1090445990823612"
   },
   {
-   "pagina_key": "reclutamiento",
-   "pagina": "Reclutamiento Equilibrio Total",
-   "no_leidos": 3,
-   "no_leidos_24h": 3,
-   "mas_antiguo": "2026-12-17T17:27:59+0000",
-   "url": "https://business.facebook.com/latest/inbox/all?asset_id=180328660730418"
-  },
-  {
    "pagina_key": "equilibrio_total",
    "pagina": "Equilibrio Total",
    "no_leidos": 4,
    "no_leidos_24h": 4,
    "mas_antiguo": "2026-12-17T22:25:02+0000",
    "url": "https://business.facebook.com/latest/inbox/all?asset_id=103426168998997"
-  },
-  {
-   "pagina_key": "pachuca",
-   "pagina": "Equilibrio Total Pachuca",
-   "no_leidos": 2,
-   "no_leidos_24h": 2,
-   "mas_antiguo": "2026-12-17T23:49:35+0000",
-   "url": "https://business.facebook.com/latest/inbox/all?asset_id=340314712498666"
   },
   {
    "pagina_key": "tepeyac",
