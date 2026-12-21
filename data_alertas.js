@@ -1,5 +1,5 @@
 window.ALERTAS_DATA = {
- "generado": "2026-12-21 07:13",
+ "generado": "2026-12-21 09:03",
  "ventanas": {
   "comentarios_dias": 90,
   "mensajes_dias": 90,
@@ -15,9 +15,9 @@ window.ALERTAS_DATA = {
   {
    "clave": "fb_comentarios",
    "nombre": "Comentarios de Facebook",
-   "revisados": 13012,
-   "estado": "parcial",
-   "nota": "Faltó tiempo para 28 publicaciones con comentarios nuevos: se leen en la siguiente actualización"
+   "revisados": 13060,
+   "estado": "ok",
+   "nota": null
   },
   {
    "clave": "ig_comentarios",
@@ -36,7 +36,7 @@ window.ALERTAS_DATA = {
   {
    "clave": "messenger",
    "nombre": "Mensajes de Messenger",
-   "revisados": 255,
+   "revisados": 254,
    "estado": "ok",
    "nota": null
   },
@@ -1077,7 +1077,7 @@ window.ALERTAS_DATA = {
   },
   "30": {
    "respondidas": 7,
-   "ocultas": 157
+   "ocultas": 156
   },
   "60": {
    "respondidas": 17,
@@ -1085,12 +1085,12 @@ window.ALERTAS_DATA = {
   },
   "90": {
    "respondidas": 38,
-   "ocultas": 477
+   "ocultas": 476
   }
  },
  "atendidas_30d": {
   "respondidas": 7,
-  "ocultas": 157
+  "ocultas": 156
  },
  "chats_sin_leer": [
   {
@@ -1142,18 +1142,10 @@ window.ALERTAS_DATA = {
    "url": "https://business.facebook.com/latest/inbox/all?asset_id=369505499570832"
   },
   {
-   "pagina_key": "autonomia",
-   "pagina": "Autonomía con Sentido",
-   "no_leidos": 2,
-   "no_leidos_24h": 1,
-   "mas_antiguo": "2026-12-19T21:21:56+0000",
-   "url": "https://business.facebook.com/latest/inbox/all?asset_id=930200630167541"
-  },
-  {
    "pagina_key": "reclutamiento",
    "pagina": "Reclutamiento Equilibrio Total",
-   "no_leidos": 2,
-   "no_leidos_24h": 1,
+   "no_leidos": 3,
+   "no_leidos_24h": 2,
    "mas_antiguo": "2026-12-19T23:58:04+0000",
    "url": "https://business.facebook.com/latest/inbox/all?asset_id=180328660730418"
   },
