@@ -1,5 +1,5 @@
 window.ALERTAS_DATA = {
- "generado": "2026-12-21 12:13",
+ "generado": "2026-12-21 13:14",
  "ventanas": {
   "comentarios_dias": 90,
   "mensajes_dias": 90,
@@ -15,7 +15,7 @@ window.ALERTAS_DATA = {
   {
    "clave": "fb_comentarios",
    "nombre": "Comentarios de Facebook",
-   "revisados": 13032,
+   "revisados": 12993,
    "estado": "parcial",
    "nota": "Faltó tiempo para 7 publicaciones con comentarios nuevos: se leen en la siguiente actualización"
   },
@@ -36,7 +36,7 @@ window.ALERTAS_DATA = {
   {
    "clave": "messenger",
    "nombre": "Mensajes de Messenger",
-   "revisados": 282,
+   "revisados": 264,
    "estado": "ok",
    "nota": null
   },
@@ -1045,7 +1045,7 @@ window.ALERTAS_DATA = {
   },
   "30": {
    "respondidas": 8,
-   "ocultas": 156
+   "ocultas": 155
   },
   "60": {
    "respondidas": 18,
@@ -1058,7 +1058,7 @@ window.ALERTAS_DATA = {
  },
  "atendidas_30d": {
   "respondidas": 8,
-  "ocultas": 156
+  "ocultas": 155
  },
  "chats_sin_leer": [
   {
@@ -1080,34 +1080,18 @@ window.ALERTAS_DATA = {
   {
    "pagina_key": "equilibrio_total",
    "pagina": "Equilibrio Total",
-   "no_leidos": 12,
-   "no_leidos_24h": 3,
+   "no_leidos": 8,
+   "no_leidos_24h": 1,
    "mas_antiguo": "2026-12-17T22:25:02+0000",
    "url": "https://business.facebook.com/latest/inbox/all?asset_id=103426168998997"
   },
   {
-   "pagina_key": "cuautla",
-   "pagina": "Equilibrio Total Cuautla",
-   "no_leidos": 6,
-   "no_leidos_24h": 0,
-   "mas_antiguo": "2026-12-18T13:30:36+0000",
-   "url": "https://business.facebook.com/latest/inbox/all?asset_id=372206735965326"
-  },
-  {
    "pagina_key": "edomex",
    "pagina": "Equilibrio Total Edomex",
-   "no_leidos": 6,
-   "no_leidos_24h": 1,
+   "no_leidos": 5,
+   "no_leidos_24h": 0,
    "mas_antiguo": "2026-12-18T14:08:17+0000",
    "url": "https://business.facebook.com/latest/inbox/all?asset_id=110427318472531"
-  },
-  {
-   "pagina_key": "pachuca",
-   "pagina": "Equilibrio Total Pachuca",
-   "no_leidos": 1,
-   "no_leidos_24h": 0,
-   "mas_antiguo": "2026-12-20T03:43:04+0000",
-   "url": "https://business.facebook.com/latest/inbox/all?asset_id=340314712498666"
   },
   {
    "pagina_key": "queretaro",
@@ -1120,8 +1104,8 @@ window.ALERTAS_DATA = {
   {
    "pagina_key": "autonomia",
    "pagina": "Autonomía con Sentido",
-   "no_leidos": 2,
-   "no_leidos_24h": 2,
+   "no_leidos": 1,
+   "no_leidos_24h": 1,
    "mas_antiguo": "2026-12-21T17:39:09+0000",
    "url": "https://business.facebook.com/latest/inbox/all?asset_id=930200630167541"
   }
