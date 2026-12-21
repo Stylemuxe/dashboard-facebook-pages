@@ -1,5 +1,5 @@
 window.YOUTUBE_DATA = {
- "generado": "2026-12-18 17:13",
+ "generado": "2026-12-20 23:50",
  "canales": {
   "equilibrio_total": {
    "nombre": "Equilibrio Total MX",
@@ -7,8 +7,8 @@ window.YOUTUBE_DATA = {
    "channel_id": "UCn6XCXHFXnr5-UqiH4s9QMA",
    "thumbnail": "https://yt3.ggpht.com/wKUE9loVkrO5_K-ejsPCVbx0hvdjg1fh5HPUv4jiFIuOrtCRahq1cFJgJVS26k3ycu5BaK3VGg=s240-c-k-c0x00ffffff-no-rj",
    "seguidores": 8520,
-   "vistas_totales": 2078444,
-   "video_count": 131,
+   "vistas_totales": 2082338,
+   "video_count": 132,
    "historial_seguidores": [
     {
      "fecha": "2026-08-17",
@@ -619,17 +619,32 @@ window.YOUTUBE_DATA = {
      "fecha": "2026-12-18",
      "seguidores": 8520,
      "vistas_totales": 2078444
+    },
+    {
+     "fecha": "2026-12-20",
+     "seguidores": 8520,
+     "vistas_totales": 2082338
     }
    ],
    "videos": [
+    {
+     "id": "FWTUHAeW88Y",
+     "titulo": "¿Sabías que tu abdomen también trabaja cuando te levantas de la cama?",
+     "fecha": "2026-12-19T01:00:18Z",
+     "miniatura": "https://i.ytimg.com/vi/FWTUHAeW88Y/mqdefault.jpg",
+     "url": "https://www.youtube.com/watch?v=FWTUHAeW88Y",
+     "vistas": 516,
+     "likes": 1,
+     "comentarios": 0
+    },
     {
      "id": "XfbgI67hWfQ",
      "titulo": "Colgar las luces y que truene el hombro",
      "fecha": "2026-12-17T23:11:52Z",
      "miniatura": "https://i.ytimg.com/vi/XfbgI67hWfQ/mqdefault.jpg",
      "url": "https://www.youtube.com/watch?v=XfbgI67hWfQ",
-     "vistas": 933,
-     "likes": 10,
+     "vistas": 1062,
+     "likes": 12,
      "comentarios": 1
     },
     {
@@ -638,7 +653,7 @@ window.YOUTUBE_DATA = {
      "fecha": "2026-12-17T14:00:02Z",
      "miniatura": "https://i.ytimg.com/vi/5lUH649TJK4/mqdefault.jpg",
      "url": "https://www.youtube.com/watch?v=5lUH649TJK4",
-     "vistas": 1089,
+     "vistas": 1104,
      "likes": 12,
      "comentarios": 0
     },
@@ -648,7 +663,7 @@ window.YOUTUBE_DATA = {
      "fecha": "2026-12-16T14:00:30Z",
      "miniatura": "https://i.ytimg.com/vi/fzSJRBM9tRE/mqdefault.jpg",
      "url": "https://www.youtube.com/watch?v=fzSJRBM9tRE",
-     "vistas": 346,
+     "vistas": 355,
      "likes": 5,
      "comentarios": 0
     },
@@ -658,7 +673,7 @@ window.YOUTUBE_DATA = {
      "fecha": "2026-12-16T03:00:22Z",
      "miniatura": "https://i.ytimg.com/vi/8T3pnd9wo74/mqdefault.jpg",
      "url": "https://www.youtube.com/watch?v=8T3pnd9wo74",
-     "vistas": 1022,
+     "vistas": 1031,
      "likes": 7,
      "comentarios": 0
     },
@@ -668,7 +683,7 @@ window.YOUTUBE_DATA = {
      "fecha": "2026-12-15T14:00:07Z",
      "miniatura": "https://i.ytimg.com/vi/XFPwIca6Sjs/mqdefault.jpg",
      "url": "https://www.youtube.com/watch?v=XFPwIca6Sjs",
-     "vistas": 179,
+     "vistas": 181,
      "likes": 1,
      "comentarios": 0
     },
@@ -678,7 +693,7 @@ window.YOUTUBE_DATA = {
      "fecha": "2026-12-15T04:00:37Z",
      "miniatura": "https://i.ytimg.com/vi/cvcMyE0djng/mqdefault.jpg",
      "url": "https://www.youtube.com/watch?v=cvcMyE0djng",
-     "vistas": 1025,
+     "vistas": 1029,
      "likes": 15,
      "comentarios": 0
     },
@@ -688,7 +703,7 @@ window.YOUTUBE_DATA = {
      "fecha": "2026-12-14T21:32:38Z",
      "miniatura": "https://i.ytimg.com/vi/NiAERPKuvYc/mqdefault.jpg",
      "url": "https://www.youtube.com/watch?v=NiAERPKuvYc",
-     "vistas": 1276,
+     "vistas": 1285,
      "likes": 30,
      "comentarios": 0
     },
@@ -698,9 +713,9 @@ window.YOUTUBE_DATA = {
      "fecha": "2026-12-14T17:30:00Z",
      "miniatura": "https://i.ytimg.com/vi/KrabNMRnN0E/mqdefault.jpg",
      "url": "https://www.youtube.com/watch?v=KrabNMRnN0E",
-     "vistas": 71,
+     "vistas": 84,
      "likes": 2,
-     "comentarios": 0
+     "comentarios": 1
     },
     {
      "id": "aua8Mz7qJrA",
@@ -708,7 +723,7 @@ window.YOUTUBE_DATA = {
      "fecha": "2026-12-14T17:29:30Z",
      "miniatura": "https://i.ytimg.com/vi/aua8Mz7qJrA/mqdefault.jpg",
      "url": "https://www.youtube.com/watch?v=aua8Mz7qJrA",
-     "vistas": 27,
+     "vistas": 32,
      "likes": 1,
      "comentarios": 0
     },
@@ -718,7 +733,7 @@ window.YOUTUBE_DATA = {
      "fecha": "2026-12-14T17:29:02Z",
      "miniatura": "https://i.ytimg.com/vi/NdxZpeIlmxE/mqdefault.jpg",
      "url": "https://www.youtube.com/watch?v=NdxZpeIlmxE",
-     "vistas": 22,
+     "vistas": 27,
      "likes": 0,
      "comentarios": 0
     },
@@ -728,7 +743,7 @@ window.YOUTUBE_DATA = {
      "fecha": "2026-12-14T17:28:23Z",
      "miniatura": "https://i.ytimg.com/vi/mBCbdd9zGco/mqdefault.jpg",
      "url": "https://www.youtube.com/watch?v=mBCbdd9zGco",
-     "vistas": 17,
+     "vistas": 18,
      "likes": 0,
      "comentarios": 0
     },
@@ -738,7 +753,7 @@ window.YOUTUBE_DATA = {
      "fecha": "2026-12-14T17:27:58Z",
      "miniatura": "https://i.ytimg.com/vi/s6z_Kw5L7gw/mqdefault.jpg",
      "url": "https://www.youtube.com/watch?v=s6z_Kw5L7gw",
-     "vistas": 52,
+     "vistas": 62,
      "likes": 2,
      "comentarios": 1
     },
@@ -748,7 +763,7 @@ window.YOUTUBE_DATA = {
      "fecha": "2026-12-14T17:27:33Z",
      "miniatura": "https://i.ytimg.com/vi/dZrFGXID__Y/mqdefault.jpg",
      "url": "https://www.youtube.com/watch?v=dZrFGXID__Y",
-     "vistas": 48,
+     "vistas": 53,
      "likes": 0,
      "comentarios": 0
     },
@@ -758,7 +773,7 @@ window.YOUTUBE_DATA = {
      "fecha": "2026-12-14T17:27:03Z",
      "miniatura": "https://i.ytimg.com/vi/l5TmKxCubHQ/mqdefault.jpg",
      "url": "https://www.youtube.com/watch?v=l5TmKxCubHQ",
-     "vistas": 8,
+     "vistas": 15,
      "likes": 0,
      "comentarios": 0
     },
@@ -768,7 +783,7 @@ window.YOUTUBE_DATA = {
      "fecha": "2026-12-14T17:26:47Z",
      "miniatura": "https://i.ytimg.com/vi/wI70axiMoc8/mqdefault.jpg",
      "url": "https://www.youtube.com/watch?v=wI70axiMoc8",
-     "vistas": 22,
+     "vistas": 28,
      "likes": 0,
      "comentarios": 0
     },
@@ -778,7 +793,7 @@ window.YOUTUBE_DATA = {
      "fecha": "2026-12-14T14:00:09Z",
      "miniatura": "https://i.ytimg.com/vi/_kEkV3hoEnE/mqdefault.jpg",
      "url": "https://www.youtube.com/watch?v=_kEkV3hoEnE",
-     "vistas": 1662,
+     "vistas": 1668,
      "likes": 26,
      "comentarios": 0
     },
@@ -788,7 +803,7 @@ window.YOUTUBE_DATA = {
      "fecha": "2026-12-14T01:00:06Z",
      "miniatura": "https://i.ytimg.com/vi/HI8UbcclHMo/mqdefault.jpg",
      "url": "https://www.youtube.com/watch?v=HI8UbcclHMo",
-     "vistas": 62,
+     "vistas": 64,
      "likes": 1,
      "comentarios": 0
     },
@@ -798,7 +813,7 @@ window.YOUTUBE_DATA = {
      "fecha": "2026-12-13T14:00:37Z",
      "miniatura": "https://i.ytimg.com/vi/hiH-WyIA3Sk/mqdefault.jpg",
      "url": "https://www.youtube.com/watch?v=hiH-WyIA3Sk",
-     "vistas": 1020,
+     "vistas": 1021,
      "likes": 8,
      "comentarios": 0
     },
@@ -808,18 +823,8 @@ window.YOUTUBE_DATA = {
      "fecha": "2026-12-13T14:00:05Z",
      "miniatura": "https://i.ytimg.com/vi/wfWRY41b46Y/mqdefault.jpg",
      "url": "https://www.youtube.com/watch?v=wfWRY41b46Y",
-     "vistas": 79,
-     "likes": 9,
-     "comentarios": 0
-    },
-    {
-     "id": "E4HMCZWzXwY",
-     "titulo": "¿A ti también te duele la espalda… o eres de los que dice \"nomás tantito\"? 😅",
-     "fecha": "2026-12-12T20:18:44Z",
-     "miniatura": "https://i.ytimg.com/vi/E4HMCZWzXwY/mqdefault.jpg",
-     "url": "https://www.youtube.com/watch?v=E4HMCZWzXwY",
-     "vistas": 1021,
-     "likes": 14,
+     "vistas": 86,
+     "likes": 10,
      "comentarios": 0
     }
    ]
