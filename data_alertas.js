@@ -1,5 +1,5 @@
 window.ALERTAS_DATA = {
- "generado": "2026-12-21 09:39",
+ "generado": "2026-12-21 10:16",
  "ventanas": {
   "comentarios_dias": 90,
   "mensajes_dias": 90,
@@ -15,9 +15,9 @@ window.ALERTAS_DATA = {
   {
    "clave": "fb_comentarios",
    "nombre": "Comentarios de Facebook",
-   "revisados": 13056,
+   "revisados": 13040,
    "estado": "parcial",
-   "nota": "Faltó tiempo para 1 publicaciones con comentarios nuevos: se leen en la siguiente actualización"
+   "nota": "Faltó tiempo para 2 publicaciones con comentarios nuevos: se leen en la siguiente actualización"
   },
   {
    "clave": "ig_comentarios",
@@ -36,7 +36,7 @@ window.ALERTAS_DATA = {
   {
    "clave": "messenger",
    "nombre": "Mensajes de Messenger",
-   "revisados": 254,
+   "revisados": 263,
    "estado": "ok",
    "nota": null
   },
@@ -50,22 +50,6 @@ window.ALERTAS_DATA = {
  ],
  "alertas": [
   {
-   "id": "fbc_122163916647112657_1191991333600305",
-   "tipo": "comentario",
-   "red": "facebook",
-   "pagina_key": "autonomia",
-   "pagina": "Autonomía con Sentido",
-   "pagina_id": "930200630167541",
-   "fecha": "2026-12-21T02:56:00+0000",
-   "texto": "Se pregunta y NO contestan ¿ Porque ? Donde es días horarios costo??",
-   "categoria": "No contestan / seguimiento",
-   "nivel": "media",
-   "origen": "publicacion",
-   "url": "https://www.facebook.com/reel/1760187455701132/?comment_id=1191991333600305",
-   "respondida": false,
-   "oculto": false
-  },
-  {
    "id": "fbc_122227482014369554_1975879087122154",
    "tipo": "comentario",
    "red": "facebook",
@@ -78,22 +62,6 @@ window.ALERTAS_DATA = {
    "nivel": "baja",
    "origen": "publicacion",
    "url": "https://www.facebook.com/reel/3292158994304708/?comment_id=1975879087122154",
-   "respondida": false,
-   "oculto": false
-  },
-  {
-   "id": "fbc_122163916647112657_1052003830491672",
-   "tipo": "comentario",
-   "red": "facebook",
-   "pagina_key": "autonomia",
-   "pagina": "Autonomía con Sentido",
-   "pagina_id": "930200630167541",
-   "fecha": "2026-12-20T09:35:48+0000",
-   "texto": "Costo de la membresía??? 🤔🤔🤔 Porque nada es gratis en este mundo...",
-   "categoria": "Cobros",
-   "nivel": "media",
-   "origen": "publicacion",
-   "url": "https://www.facebook.com/reel/1760187455701132/?comment_id=1052003830491672",
    "respondida": false,
    "oculto": false
   },
@@ -1072,32 +1040,32 @@ window.ALERTAS_DATA = {
  ],
  "atendidas": {
   "7": {
-   "respondidas": 0,
-   "ocultas": 16
+   "respondidas": 1,
+   "ocultas": 17
   },
   "30": {
-   "respondidas": 7,
-   "ocultas": 155
+   "respondidas": 8,
+   "ocultas": 156
   },
   "60": {
-   "respondidas": 17,
-   "ocultas": 332
+   "respondidas": 18,
+   "ocultas": 333
   },
   "90": {
-   "respondidas": 38,
-   "ocultas": 476
+   "respondidas": 39,
+   "ocultas": 477
   }
  },
  "atendidas_30d": {
-  "respondidas": 7,
-  "ocultas": 155
+  "respondidas": 8,
+  "ocultas": 156
  },
  "chats_sin_leer": [
   {
    "pagina_key": "beth",
    "pagina": "Ser Humano Beth",
    "no_leidos": 11,
-   "no_leidos_24h": 2,
+   "no_leidos_24h": 1,
    "mas_antiguo": "2026-12-05T01:33:53+0000",
    "url": "https://business.facebook.com/latest/inbox/all?asset_id=101140822565542"
   },
@@ -1113,7 +1081,7 @@ window.ALERTAS_DATA = {
    "pagina_key": "equilibrio_total",
    "pagina": "Equilibrio Total",
    "no_leidos": 11,
-   "no_leidos_24h": 3,
+   "no_leidos_24h": 2,
    "mas_antiguo": "2026-12-17T22:25:02+0000",
    "url": "https://business.facebook.com/latest/inbox/all?asset_id=103426168998997"
   },
@@ -1129,7 +1097,7 @@ window.ALERTAS_DATA = {
    "pagina_key": "edomex",
    "pagina": "Equilibrio Total Edomex",
    "no_leidos": 13,
-   "no_leidos_24h": 7,
+   "no_leidos_24h": 6,
    "mas_antiguo": "2026-12-18T14:08:17+0000",
    "url": "https://business.facebook.com/latest/inbox/all?asset_id=110427318472531"
   },
@@ -1164,6 +1132,14 @@ window.ALERTAS_DATA = {
    "no_leidos_24h": 0,
    "mas_antiguo": "2026-12-20T10:37:36+0000",
    "url": "https://business.facebook.com/latest/inbox/all?asset_id=327573150445283"
+  },
+  {
+   "pagina_key": "autonomia",
+   "pagina": "Autonomía con Sentido",
+   "no_leidos": 1,
+   "no_leidos_24h": 1,
+   "mas_antiguo": "2026-12-21T15:55:52+0000",
+   "url": "https://business.facebook.com/latest/inbox/all?asset_id=930200630167541"
   }
  ]
 };
