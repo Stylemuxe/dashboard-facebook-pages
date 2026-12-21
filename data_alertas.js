@@ -1,5 +1,5 @@
 window.ALERTAS_DATA = {
- "generado": "2026-12-21 04:14",
+ "generado": "2026-12-21 05:13",
  "ventanas": {
   "comentarios_dias": 90,
   "mensajes_dias": 90,
@@ -17,7 +17,7 @@ window.ALERTAS_DATA = {
    "nombre": "Comentarios de Facebook",
    "revisados": 13010,
    "estado": "parcial",
-   "nota": "Faltó tiempo para 22 publicaciones con comentarios nuevos: se leen en la siguiente actualización"
+   "nota": "Faltó tiempo para 28 publicaciones con comentarios nuevos: se leen en la siguiente actualización"
   },
   {
    "clave": "ig_comentarios",
@@ -1169,7 +1169,7 @@ window.ALERTAS_DATA = {
    "pagina_key": "queretaro",
    "pagina": "Equilibrio Total Querétaro",
    "no_leidos": 1,
-   "no_leidos_24h": 1,
+   "no_leidos_24h": 0,
    "mas_antiguo": "2026-12-20T10:37:36+0000",
    "url": "https://business.facebook.com/latest/inbox/all?asset_id=327573150445283"
   }
