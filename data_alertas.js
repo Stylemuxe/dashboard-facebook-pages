@@ -1,5 +1,5 @@
 window.ALERTAS_DATA = {
- "generado": "2026-12-20 23:50",
+ "generado": "2026-12-21 01:14",
  "ventanas": {
   "comentarios_dias": 90,
   "mensajes_dias": 90,
@@ -15,16 +15,16 @@ window.ALERTAS_DATA = {
   {
    "clave": "fb_comentarios",
    "nombre": "Comentarios de Facebook",
-   "revisados": 13275,
+   "revisados": 12999,
    "estado": "parcial",
-   "nota": "No se pudo leer: Equilibrio Total Edomex"
+   "nota": "Faltó tiempo para 28 publicaciones con comentarios nuevos: se leen en la siguiente actualización"
   },
   {
    "clave": "ig_comentarios",
    "nombre": "Comentarios de Instagram",
-   "revisados": 372,
+   "revisados": 377,
    "estado": "parcial",
-   "nota": "Faltó tiempo para 9 publicaciones con comentarios nuevos: se leen en la siguiente actualización"
+   "nota": "Faltó tiempo para 12 publicaciones con comentarios nuevos: se leen en la siguiente actualización"
   },
   {
    "clave": "fb_resenas",
@@ -36,7 +36,7 @@ window.ALERTAS_DATA = {
   {
    "clave": "messenger",
    "nombre": "Mensajes de Messenger",
-   "revisados": 241,
+   "revisados": 255,
    "estado": "ok",
    "nota": null
   },
@@ -49,6 +49,70 @@ window.ALERTAS_DATA = {
   }
  ],
  "alertas": [
+  {
+   "id": "fbc_122163916647112657_1191991333600305",
+   "tipo": "comentario",
+   "red": "facebook",
+   "pagina_key": "autonomia",
+   "pagina": "Autonomía con Sentido",
+   "pagina_id": "930200630167541",
+   "fecha": "2026-12-21T02:56:00+0000",
+   "texto": "Se pregunta y NO contestan ¿ Porque ? Donde es días horarios costo??",
+   "categoria": "No contestan / seguimiento",
+   "nivel": "media",
+   "origen": "publicacion",
+   "url": "https://www.facebook.com/reel/1760187455701132/?comment_id=1191991333600305",
+   "respondida": false,
+   "oculto": false
+  },
+  {
+   "id": "fbc_122227482014369554_1975879087122154",
+   "tipo": "comentario",
+   "red": "facebook",
+   "pagina_key": "cuautla",
+   "pagina": "Equilibrio Total Cuautla",
+   "pagina_id": "372206735965326",
+   "fecha": "2026-12-20T14:07:59+0000",
+   "texto": "Jajaja  cobran mucho dinero  abusivos",
+   "categoria": "Precio",
+   "nivel": "baja",
+   "origen": "publicacion",
+   "url": "https://www.facebook.com/reel/3292158994304708/?comment_id=1975879087122154",
+   "respondida": false,
+   "oculto": false
+  },
+  {
+   "id": "fbc_122163916647112657_1052003830491672",
+   "tipo": "comentario",
+   "red": "facebook",
+   "pagina_key": "autonomia",
+   "pagina": "Autonomía con Sentido",
+   "pagina_id": "930200630167541",
+   "fecha": "2026-12-20T09:35:48+0000",
+   "texto": "Costo de la membresía??? 🤔🤔🤔 Porque nada es gratis en este mundo...",
+   "categoria": "Cobros",
+   "nivel": "media",
+   "origen": "publicacion",
+   "url": "https://www.facebook.com/reel/1760187455701132/?comment_id=1052003830491672",
+   "respondida": false,
+   "oculto": false
+  },
+  {
+   "id": "fbc_122217622538369965_1187568143629529",
+   "tipo": "comentario",
+   "red": "facebook",
+   "pagina_key": "queretaro",
+   "pagina": "Equilibrio Total Querétaro",
+   "pagina_id": "327573150445283",
+   "fecha": "2026-12-19T22:39:58+0000",
+   "texto": "Porque no contestan por aquí yse deja de cosas muchas jente quiere saber el costo estodo",
+   "categoria": "No contestan / seguimiento",
+   "nivel": "media",
+   "origen": "anuncio",
+   "url": "https://www.facebook.com/reel/1053096983856767/?comment_id=1187568143629529",
+   "respondida": false,
+   "oculto": false
+  },
   {
    "id": "fbc_122229198350369965_1172734265475068",
    "tipo": "comentario",
@@ -987,8 +1051,7 @@ window.ALERTAS_DATA = {
    "url": "https://www.instagram.com/p/DdUhjLtgEut/",
    "respondida": false,
    "oculto": false,
-   "cuenta_ig": "17841469646975606",
-   "desactualizada": true
+   "cuenta_ig": "17841469646975606"
   },
   {
    "id": "fbr_122225308058444350",
@@ -1005,52 +1068,36 @@ window.ALERTAS_DATA = {
    "url": "https://www.facebook.com/103426168998997/reviews",
    "respondida": false,
    "oculto": false
-  },
-  {
-   "id": "msg_22a29ef09eb2",
-   "tipo": "mensaje",
-   "red": "messenger",
-   "pagina_key": "queretaro",
-   "pagina": "Equilibrio Total Querétaro",
-   "pagina_id": "327573150445283",
-   "fecha": "2026-09-21T23:01:26+0000",
-   "texto": null,
-   "categoria": "Resultado del tratamiento",
-   "nivel": "media",
-   "origen": null,
-   "url": "https://business.facebook.com/latest/inbox/all?asset_id=327573150445283",
-   "respondida": false,
-   "oculto": false
   }
  ],
  "atendidas": {
   "7": {
-   "respondidas": 1,
-   "ocultas": 17
+   "respondidas": 0,
+   "ocultas": 15
   },
   "30": {
    "respondidas": 7,
-   "ocultas": 170
+   "ocultas": 157
   },
   "60": {
    "respondidas": 17,
-   "ocultas": 342
+   "ocultas": 331
   },
   "90": {
-   "respondidas": 39,
-   "ocultas": 480
+   "respondidas": 38,
+   "ocultas": 476
   }
  },
  "atendidas_30d": {
   "respondidas": 7,
-  "ocultas": 170
+  "ocultas": 157
  },
  "chats_sin_leer": [
   {
    "pagina_key": "beth",
    "pagina": "Ser Humano Beth",
-   "no_leidos": 7,
-   "no_leidos_24h": 0,
+   "no_leidos": 11,
+   "no_leidos_24h": 2,
    "mas_antiguo": "2026-12-05T01:33:53+0000",
    "url": "https://business.facebook.com/latest/inbox/all?asset_id=101140822565542"
   },
@@ -1058,33 +1105,73 @@ window.ALERTAS_DATA = {
    "pagina_key": "mexico",
    "pagina": "Equilibrio Total México",
    "no_leidos": 4,
-   "no_leidos_24h": 1,
+   "no_leidos_24h": 0,
    "mas_antiguo": "2026-12-11T01:42:46+0000",
    "url": "https://business.facebook.com/latest/inbox/all?asset_id=1090445990823612"
   },
   {
    "pagina_key": "equilibrio_total",
    "pagina": "Equilibrio Total",
-   "no_leidos": 6,
-   "no_leidos_24h": 5,
+   "no_leidos": 11,
+   "no_leidos_24h": 4,
    "mas_antiguo": "2026-12-17T22:25:02+0000",
    "url": "https://business.facebook.com/latest/inbox/all?asset_id=103426168998997"
   },
   {
    "pagina_key": "cuautla",
    "pagina": "Equilibrio Total Cuautla",
-   "no_leidos": 3,
-   "no_leidos_24h": 3,
+   "no_leidos": 6,
+   "no_leidos_24h": 0,
    "mas_antiguo": "2026-12-18T13:30:36+0000",
    "url": "https://business.facebook.com/latest/inbox/all?asset_id=372206735965326"
   },
   {
    "pagina_key": "edomex",
    "pagina": "Equilibrio Total Edomex",
-   "no_leidos": 3,
-   "no_leidos_24h": 3,
+   "no_leidos": 11,
+   "no_leidos_24h": 5,
    "mas_antiguo": "2026-12-18T14:08:17+0000",
    "url": "https://business.facebook.com/latest/inbox/all?asset_id=110427318472531"
+  },
+  {
+   "pagina_key": "tepeyac",
+   "pagina": "Equilibrio Total Tepeyac",
+   "no_leidos": 2,
+   "no_leidos_24h": 0,
+   "mas_antiguo": "2026-12-19T18:50:42+0000",
+   "url": "https://business.facebook.com/latest/inbox/all?asset_id=369505499570832"
+  },
+  {
+   "pagina_key": "autonomia",
+   "pagina": "Autonomía con Sentido",
+   "no_leidos": 2,
+   "no_leidos_24h": 1,
+   "mas_antiguo": "2026-12-19T21:21:56+0000",
+   "url": "https://business.facebook.com/latest/inbox/all?asset_id=930200630167541"
+  },
+  {
+   "pagina_key": "reclutamiento",
+   "pagina": "Reclutamiento Equilibrio Total",
+   "no_leidos": 2,
+   "no_leidos_24h": 1,
+   "mas_antiguo": "2026-12-19T23:58:04+0000",
+   "url": "https://business.facebook.com/latest/inbox/all?asset_id=180328660730418"
+  },
+  {
+   "pagina_key": "pachuca",
+   "pagina": "Equilibrio Total Pachuca",
+   "no_leidos": 2,
+   "no_leidos_24h": 1,
+   "mas_antiguo": "2026-12-20T03:43:04+0000",
+   "url": "https://business.facebook.com/latest/inbox/all?asset_id=340314712498666"
+  },
+  {
+   "pagina_key": "queretaro",
+   "pagina": "Equilibrio Total Querétaro",
+   "no_leidos": 1,
+   "no_leidos_24h": 1,
+   "mas_antiguo": "2026-12-20T10:37:36+0000",
+   "url": "https://business.facebook.com/latest/inbox/all?asset_id=327573150445283"
   }
  ]
 };
