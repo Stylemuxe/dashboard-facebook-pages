@@ -1,5 +1,5 @@
 window.ALERTAS_DATA = {
- "generado": "2026-12-18 17:13",
+ "generado": "2026-12-20 23:50",
  "ventanas": {
   "comentarios_dias": 90,
   "mensajes_dias": 90,
@@ -15,16 +15,16 @@ window.ALERTAS_DATA = {
   {
    "clave": "fb_comentarios",
    "nombre": "Comentarios de Facebook",
-   "revisados": 13311,
+   "revisados": 13275,
    "estado": "parcial",
-   "nota": "Faltó tiempo para 12 publicaciones con comentarios nuevos: se leen en la siguiente actualización"
+   "nota": "No se pudo leer: Equilibrio Total Edomex"
   },
   {
    "clave": "ig_comentarios",
    "nombre": "Comentarios de Instagram",
-   "revisados": 371,
+   "revisados": 372,
    "estado": "parcial",
-   "nota": "Faltó tiempo para 8 publicaciones con comentarios nuevos: se leen en la siguiente actualización"
+   "nota": "Faltó tiempo para 9 publicaciones con comentarios nuevos: se leen en la siguiente actualización"
   },
   {
    "clave": "fb_resenas",
@@ -36,7 +36,7 @@ window.ALERTAS_DATA = {
   {
    "clave": "messenger",
    "nombre": "Mensajes de Messenger",
-   "revisados": 238,
+   "revisados": 241,
    "estado": "ok",
    "nota": null
   },
@@ -49,6 +49,38 @@ window.ALERTAS_DATA = {
   }
  ],
  "alertas": [
+  {
+   "id": "fbc_122229198350369965_1172734265475068",
+   "tipo": "comentario",
+   "red": "facebook",
+   "pagina_key": "queretaro",
+   "pagina": "Equilibrio Total Querétaro",
+   "pagina_id": "327573150445283",
+   "fecha": "2026-12-19T04:24:42+0000",
+   "texto": "No vuelvo",
+   "categoria": "Trato / atención",
+   "nivel": "media",
+   "origen": "anuncio",
+   "url": "https://www.facebook.com/reel/1157235490245072/?comment_id=1172734265475068",
+   "respondida": false,
+   "oculto": false
+  },
+  {
+   "id": "fbc_122227482014369554_1730485562036600",
+   "tipo": "comentario",
+   "red": "facebook",
+   "pagina_key": "cuautla",
+   "pagina": "Equilibrio Total Cuautla",
+   "pagina_id": "372206735965326",
+   "fecha": "2026-12-19T03:24:02+0000",
+   "texto": "Pura falsedad mentirosos me sentí robado",
+   "categoria": "Fraude o engaño",
+   "nivel": "alta",
+   "origen": "publicacion",
+   "url": "https://www.facebook.com/reel/3292158994304708/?comment_id=1730485562036600",
+   "respondida": false,
+   "oculto": false
+  },
   {
    "id": "fbc_122188880108369554_2918284115220179",
    "tipo": "comentario",
@@ -955,7 +987,8 @@ window.ALERTAS_DATA = {
    "url": "https://www.instagram.com/p/DdUhjLtgEut/",
    "respondida": false,
    "oculto": false,
-   "cuenta_ig": "17841469646975606"
+   "cuenta_ig": "17841469646975606",
+   "desactualizada": true
   },
   {
    "id": "fbr_122225308058444350",
@@ -988,45 +1021,29 @@ window.ALERTAS_DATA = {
    "url": "https://business.facebook.com/latest/inbox/all?asset_id=327573150445283",
    "respondida": false,
    "oculto": false
-  },
-  {
-   "id": "fbc_1062118273241675_1786786675846653",
-   "tipo": "comentario",
-   "red": "facebook",
-   "pagina_key": "beth",
-   "pagina": "Ser Humano Beth",
-   "pagina_id": "101140822565542",
-   "fecha": "2026-09-20T00:08:31+0000",
-   "texto": "Carisimo",
-   "categoria": "Precio",
-   "nivel": "baja",
-   "origen": "publicacion",
-   "url": "https://www.facebook.com/reel/2077380936506525/?comment_id=1786786675846653",
-   "respondida": false,
-   "oculto": false
   }
  ],
  "atendidas": {
   "7": {
-   "respondidas": 2,
-   "ocultas": 20
+   "respondidas": 1,
+   "ocultas": 17
   },
   "30": {
    "respondidas": 7,
-   "ocultas": 172
+   "ocultas": 170
   },
   "60": {
    "respondidas": 17,
-   "ocultas": 345
+   "ocultas": 342
   },
   "90": {
    "respondidas": 39,
-   "ocultas": 481
+   "ocultas": 480
   }
  },
  "atendidas_30d": {
   "respondidas": 7,
-  "ocultas": 172
+  "ocultas": 170
  },
  "chats_sin_leer": [
   {
