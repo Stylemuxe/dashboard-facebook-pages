@@ -1,5 +1,5 @@
 window.ALERTAS_DATA = {
- "generado": "2026-12-22 11:14",
+ "generado": "2026-12-22 12:13",
  "ventanas": {
   "comentarios_dias": 90,
   "mensajes_dias": 90,
@@ -15,16 +15,16 @@ window.ALERTAS_DATA = {
   {
    "clave": "fb_comentarios",
    "nombre": "Comentarios de Facebook",
-   "revisados": 12814,
+   "revisados": 12817,
    "estado": "parcial",
-   "nota": "Faltó tiempo para 11 publicaciones con comentarios nuevos: se leen en la siguiente actualización"
+   "nota": "Faltó tiempo para 16 publicaciones con comentarios nuevos: se leen en la siguiente actualización"
   },
   {
    "clave": "ig_comentarios",
    "nombre": "Comentarios de Instagram",
-   "revisados": 385,
+   "revisados": 384,
    "estado": "parcial",
-   "nota": "Faltó tiempo para 12 publicaciones con comentarios nuevos: se leen en la siguiente actualización"
+   "nota": "Faltó tiempo para 13 publicaciones con comentarios nuevos: se leen en la siguiente actualización"
   },
   {
    "clave": "fb_resenas",
@@ -36,7 +36,7 @@ window.ALERTAS_DATA = {
   {
    "clave": "messenger",
    "nombre": "Mensajes de Messenger",
-   "revisados": 266,
+   "revisados": 262,
    "estado": "ok",
    "nota": null
   },
@@ -49,6 +49,54 @@ window.ALERTAS_DATA = {
   }
  ],
  "alertas": [
+  {
+   "id": "fbc_1097872392999596_4439071949648958",
+   "tipo": "comentario",
+   "red": "facebook",
+   "pagina_key": "beth",
+   "pagina": "Ser Humano Beth",
+   "pagina_id": "101140822565542",
+   "fecha": "2026-12-22T18:05:30+0000",
+   "texto": "Rateros y además careros",
+   "categoria": "Fraude o engaño",
+   "nivel": "alta",
+   "origen": "anuncio",
+   "url": "https://www.facebook.com/reel/1000639796397458/?comment_id=4439071949648958",
+   "respondida": false,
+   "oculto": false
+  },
+  {
+   "id": "fbc_122232005384354647_2322253061970826",
+   "tipo": "comentario",
+   "red": "facebook",
+   "pagina_key": "pachuca",
+   "pagina": "Equilibrio Total Pachuca",
+   "pagina_id": "340314712498666",
+   "fecha": "2026-12-22T17:41:11+0000",
+   "texto": "Mejor busque a un profesional \nEstos son charlatanes \nTe estafan",
+   "categoria": "Fraude o engaño",
+   "nivel": "alta",
+   "origen": "publicacion",
+   "url": "https://www.facebook.com/reel/1197346542975366/?comment_id=2322253061970826",
+   "respondida": false,
+   "oculto": false
+  },
+  {
+   "id": "fbc_122232005384354647_3572216636285848",
+   "tipo": "comentario",
+   "red": "facebook",
+   "pagina_key": "pachuca",
+   "pagina": "Equilibrio Total Pachuca",
+   "pagina_id": "340314712498666",
+   "fecha": "2026-12-22T17:36:49+0000",
+   "texto": "Es fraude \nNo vayan",
+   "categoria": "Fraude o engaño",
+   "nivel": "alta",
+   "origen": "publicacion",
+   "url": "https://www.facebook.com/reel/1197346542975366/?comment_id=3572216636285848",
+   "respondida": false,
+   "oculto": false
+  },
   {
    "id": "fbc_122221651058369554_2275337886360122",
    "tipo": "comentario",
@@ -1049,7 +1097,7 @@ window.ALERTAS_DATA = {
    "pagina_key": "beth",
    "pagina": "Ser Humano Beth",
    "no_leidos": 14,
-   "no_leidos_24h": 3,
+   "no_leidos_24h": 4,
    "mas_antiguo": "2026-12-05T01:33:53+0000",
    "url": "https://business.facebook.com/latest/inbox/all?asset_id=101140822565542"
   },
@@ -1098,7 +1146,7 @@ window.ALERTAS_DATA = {
    "pagina": "Autonomía con Sentido",
    "no_leidos": 1,
    "no_leidos_24h": 1,
-   "mas_antiguo": "2026-12-22T16:23:56+0000",
+   "mas_antiguo": "2026-12-22T17:53:04+0000",
    "url": "https://business.facebook.com/latest/inbox/all?asset_id=930200630167541"
   }
  ]
