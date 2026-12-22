@@ -1,5 +1,5 @@
 window.ALERTAS_DATA = {
- "generado": "2026-12-22 09:31",
+ "generado": "2026-12-22 10:13",
  "ventanas": {
   "comentarios_dias": 90,
   "mensajes_dias": 90,
@@ -15,16 +15,16 @@ window.ALERTAS_DATA = {
   {
    "clave": "fb_comentarios",
    "nombre": "Comentarios de Facebook",
-   "revisados": 12878,
+   "revisados": 12871,
    "estado": "parcial",
-   "nota": "Faltó tiempo para 13 publicaciones con comentarios nuevos: se leen en la siguiente actualización"
+   "nota": "Faltó tiempo para 16 publicaciones con comentarios nuevos: se leen en la siguiente actualización"
   },
   {
    "clave": "ig_comentarios",
    "nombre": "Comentarios de Instagram",
-   "revisados": 382,
+   "revisados": 384,
    "estado": "parcial",
-   "nota": "Faltó tiempo para 13 publicaciones con comentarios nuevos: se leen en la siguiente actualización"
+   "nota": "Faltó tiempo para 12 publicaciones con comentarios nuevos: se leen en la siguiente actualización"
   },
   {
    "clave": "fb_resenas",
@@ -36,7 +36,7 @@ window.ALERTAS_DATA = {
   {
    "clave": "messenger",
    "nombre": "Mensajes de Messenger",
-   "revisados": 264,
+   "revisados": 267,
    "estado": "ok",
    "nota": null
   },
@@ -49,6 +49,22 @@ window.ALERTAS_DATA = {
   }
  ],
  "alertas": [
+  {
+   "id": "fbc_122221651058369554_2275337886360122",
+   "tipo": "comentario",
+   "red": "facebook",
+   "pagina_key": "cuautla",
+   "pagina": "Equilibrio Total Cuautla",
+   "pagina_id": "372206735965326",
+   "fecha": "2026-12-22T01:45:20+0000",
+   "texto": "Puro cuento, no saben, solo te sacan tu dinero vendiendote sus productos",
+   "categoria": "Fraude o engaño",
+   "nivel": "alta",
+   "origen": "anuncio",
+   "url": "https://www.facebook.com/reel/2024135804908453/?comment_id=2275337886360122",
+   "respondida": false,
+   "oculto": false
+  },
   {
    "id": "fbc_122227482014369554_1975879087122154",
    "tipo": "comentario",
@@ -1017,7 +1033,7 @@ window.ALERTAS_DATA = {
   },
   "60": {
    "respondidas": 17,
-   "ocultas": 335
+   "ocultas": 334
   },
   "90": {
    "respondidas": 38,
