@@ -1,5 +1,5 @@
 window.YOUTUBE_DATA = {
- "generado": "2026-12-21 19:05",
+ "generado": "2026-12-22 09:28",
  "canales": {
   "equilibrio_total": {
    "nombre": "Equilibrio Total MX",
@@ -7,8 +7,8 @@ window.YOUTUBE_DATA = {
    "channel_id": "UCn6XCXHFXnr5-UqiH4s9QMA",
    "thumbnail": "https://yt3.ggpht.com/wKUE9loVkrO5_K-ejsPCVbx0hvdjg1fh5HPUv4jiFIuOrtCRahq1cFJgJVS26k3ycu5BaK3VGg=s240-c-k-c0x00ffffff-no-rj",
    "seguidores": 8530,
-   "vistas_totales": 2082870,
-   "video_count": 132,
+   "vistas_totales": 2083514,
+   "video_count": 133,
    "historial_seguidores": [
     {
      "fecha": "2026-08-17",
@@ -629,16 +629,31 @@ window.YOUTUBE_DATA = {
      "fecha": "2026-12-21",
      "seguidores": 8530,
      "vistas_totales": 2082870
+    },
+    {
+     "fecha": "2026-12-22",
+     "seguidores": 8530,
+     "vistas_totales": 2083514
     }
    ],
    "videos": [
+    {
+     "id": "A5xIJPXOrq4",
+     "titulo": "¿Últimamente prefieres el elevador a las escaleras?",
+     "fecha": "2026-12-22T03:00:33Z",
+     "miniatura": "https://i.ytimg.com/vi/A5xIJPXOrq4/mqdefault.jpg",
+     "url": "https://www.youtube.com/watch?v=A5xIJPXOrq4",
+     "vistas": 639,
+     "likes": 5,
+     "comentarios": 0
+    },
     {
      "id": "FWTUHAeW88Y",
      "titulo": "¿Sabías que tu abdomen también trabaja cuando te levantas de la cama?",
      "fecha": "2026-12-19T01:00:18Z",
      "miniatura": "https://i.ytimg.com/vi/FWTUHAeW88Y/mqdefault.jpg",
      "url": "https://www.youtube.com/watch?v=FWTUHAeW88Y",
-     "vistas": 527,
+     "vistas": 532,
      "likes": 1,
      "comentarios": 0
     },
@@ -648,7 +663,7 @@ window.YOUTUBE_DATA = {
      "fecha": "2026-12-17T23:11:52Z",
      "miniatura": "https://i.ytimg.com/vi/XfbgI67hWfQ/mqdefault.jpg",
      "url": "https://www.youtube.com/watch?v=XfbgI67hWfQ",
-     "vistas": 1062,
+     "vistas": 1068,
      "likes": 12,
      "comentarios": 1
     },
@@ -658,7 +673,7 @@ window.YOUTUBE_DATA = {
      "fecha": "2026-12-17T14:00:02Z",
      "miniatura": "https://i.ytimg.com/vi/5lUH649TJK4/mqdefault.jpg",
      "url": "https://www.youtube.com/watch?v=5lUH649TJK4",
-     "vistas": 1104,
+     "vistas": 1108,
      "likes": 12,
      "comentarios": 0
     },
@@ -668,7 +683,7 @@ window.YOUTUBE_DATA = {
      "fecha": "2026-12-16T14:00:30Z",
      "miniatura": "https://i.ytimg.com/vi/fzSJRBM9tRE/mqdefault.jpg",
      "url": "https://www.youtube.com/watch?v=fzSJRBM9tRE",
-     "vistas": 355,
+     "vistas": 357,
      "likes": 5,
      "comentarios": 0
     },
@@ -678,7 +693,7 @@ window.YOUTUBE_DATA = {
      "fecha": "2026-12-16T03:00:22Z",
      "miniatura": "https://i.ytimg.com/vi/8T3pnd9wo74/mqdefault.jpg",
      "url": "https://www.youtube.com/watch?v=8T3pnd9wo74",
-     "vistas": 1037,
+     "vistas": 1040,
      "likes": 7,
      "comentarios": 0
     },
@@ -688,7 +703,7 @@ window.YOUTUBE_DATA = {
      "fecha": "2026-12-15T14:00:07Z",
      "miniatura": "https://i.ytimg.com/vi/XFPwIca6Sjs/mqdefault.jpg",
      "url": "https://www.youtube.com/watch?v=XFPwIca6Sjs",
-     "vistas": 181,
+     "vistas": 183,
      "likes": 1,
      "comentarios": 0
     },
@@ -698,7 +713,7 @@ window.YOUTUBE_DATA = {
      "fecha": "2026-12-15T04:00:37Z",
      "miniatura": "https://i.ytimg.com/vi/cvcMyE0djng/mqdefault.jpg",
      "url": "https://www.youtube.com/watch?v=cvcMyE0djng",
-     "vistas": 1030,
+     "vistas": 1032,
      "likes": 15,
      "comentarios": 0
     },
@@ -708,7 +723,7 @@ window.YOUTUBE_DATA = {
      "fecha": "2026-12-14T21:32:38Z",
      "miniatura": "https://i.ytimg.com/vi/NiAERPKuvYc/mqdefault.jpg",
      "url": "https://www.youtube.com/watch?v=NiAERPKuvYc",
-     "vistas": 1285,
+     "vistas": 1287,
      "likes": 30,
      "comentarios": 0
     },
@@ -718,7 +733,7 @@ window.YOUTUBE_DATA = {
      "fecha": "2026-12-14T17:30:00Z",
      "miniatura": "https://i.ytimg.com/vi/KrabNMRnN0E/mqdefault.jpg",
      "url": "https://www.youtube.com/watch?v=KrabNMRnN0E",
-     "vistas": 95,
+     "vistas": 97,
      "likes": 2,
      "comentarios": 1
     },
@@ -728,7 +743,7 @@ window.YOUTUBE_DATA = {
      "fecha": "2026-12-14T17:29:30Z",
      "miniatura": "https://i.ytimg.com/vi/aua8Mz7qJrA/mqdefault.jpg",
      "url": "https://www.youtube.com/watch?v=aua8Mz7qJrA",
-     "vistas": 37,
+     "vistas": 39,
      "likes": 1,
      "comentarios": 0
     },
@@ -798,7 +813,7 @@ window.YOUTUBE_DATA = {
      "fecha": "2026-12-14T14:00:09Z",
      "miniatura": "https://i.ytimg.com/vi/_kEkV3hoEnE/mqdefault.jpg",
      "url": "https://www.youtube.com/watch?v=_kEkV3hoEnE",
-     "vistas": 1668,
+     "vistas": 1673,
      "likes": 26,
      "comentarios": 0
     },
@@ -818,18 +833,8 @@ window.YOUTUBE_DATA = {
      "fecha": "2026-12-13T14:00:37Z",
      "miniatura": "https://i.ytimg.com/vi/hiH-WyIA3Sk/mqdefault.jpg",
      "url": "https://www.youtube.com/watch?v=hiH-WyIA3Sk",
-     "vistas": 1021,
+     "vistas": 1024,
      "likes": 8,
-     "comentarios": 0
-    },
-    {
-     "id": "wfWRY41b46Y",
-     "titulo": "PIERNAS DE ACERO 💪 Rutina completa para fortalecer tus piernas en casa | 18 min | Día 1/10",
-     "fecha": "2026-12-13T14:00:05Z",
-     "miniatura": "https://i.ytimg.com/vi/wfWRY41b46Y/mqdefault.jpg",
-     "url": "https://www.youtube.com/watch?v=wfWRY41b46Y",
-     "vistas": 90,
-     "likes": 10,
      "comentarios": 0
     }
    ]
