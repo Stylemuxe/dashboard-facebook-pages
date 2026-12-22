@@ -1,5 +1,5 @@
 window.ALERTAS_DATA = {
- "generado": "2026-12-22 13:13",
+ "generado": "2026-12-22 14:13",
  "ventanas": {
   "comentarios_dias": 90,
   "mensajes_dias": 90,
@@ -15,14 +15,14 @@ window.ALERTAS_DATA = {
   {
    "clave": "fb_comentarios",
    "nombre": "Comentarios de Facebook",
-   "revisados": 12817,
+   "revisados": 12815,
    "estado": "parcial",
-   "nota": "Faltó tiempo para 12 publicaciones con comentarios nuevos: se leen en la siguiente actualización"
+   "nota": "Faltó tiempo para 18 publicaciones con comentarios nuevos: se leen en la siguiente actualización"
   },
   {
    "clave": "ig_comentarios",
    "nombre": "Comentarios de Instagram",
-   "revisados": 384,
+   "revisados": 385,
    "estado": "parcial",
    "nota": "Faltó tiempo para 13 publicaciones con comentarios nuevos: se leen en la siguiente actualización"
   },
@@ -36,7 +36,7 @@ window.ALERTAS_DATA = {
   {
    "clave": "messenger",
    "nombre": "Mensajes de Messenger",
-   "revisados": 262,
+   "revisados": 260,
    "estado": "ok",
    "nota": null
   },
@@ -49,6 +49,22 @@ window.ALERTAS_DATA = {
   }
  ],
  "alertas": [
+  {
+   "id": "fbc_122232005384354647_1811929306549137",
+   "tipo": "comentario",
+   "red": "facebook",
+   "pagina_key": "pachuca",
+   "pagina": "Equilibrio Total Pachuca",
+   "pagina_id": "340314712498666",
+   "fecha": "2026-12-22T19:32:38+0000",
+   "texto": "El disquera quiropráctico es muy bruto \nUn salvaje \nEs un fraude",
+   "categoria": "Fraude o engaño",
+   "nivel": "alta",
+   "origen": "publicacion",
+   "url": "https://www.facebook.com/reel/1197346542975366/?comment_id=1811929306549137",
+   "respondida": false,
+   "oculto": false
+  },
   {
    "id": "fbc_1097872392999596_4439071949648958",
    "tipo": "comentario",
@@ -1081,7 +1097,7 @@ window.ALERTAS_DATA = {
   },
   "60": {
    "respondidas": 17,
-   "ocultas": 332
+   "ocultas": 330
   },
   "90": {
    "respondidas": 38,
@@ -1104,49 +1120,33 @@ window.ALERTAS_DATA = {
   {
    "pagina_key": "mexico",
    "pagina": "Equilibrio Total México",
-   "no_leidos": 4,
-   "no_leidos_24h": 0,
+   "no_leidos": 5,
+   "no_leidos_24h": 1,
    "mas_antiguo": "2026-12-11T01:42:46+0000",
    "url": "https://business.facebook.com/latest/inbox/all?asset_id=1090445990823612"
   },
   {
    "pagina_key": "equilibrio_total",
    "pagina": "Equilibrio Total",
-   "no_leidos": 12,
-   "no_leidos_24h": 4,
+   "no_leidos": 8,
+   "no_leidos_24h": 0,
    "mas_antiguo": "2026-12-17T22:25:02+0000",
    "url": "https://business.facebook.com/latest/inbox/all?asset_id=103426168998997"
   },
   {
    "pagina_key": "edomex",
    "pagina": "Equilibrio Total Edomex",
-   "no_leidos": 9,
-   "no_leidos_24h": 4,
+   "no_leidos": 5,
+   "no_leidos_24h": 0,
    "mas_antiguo": "2026-12-18T14:08:17+0000",
    "url": "https://business.facebook.com/latest/inbox/all?asset_id=110427318472531"
-  },
-  {
-   "pagina_key": "pachuca",
-   "pagina": "Equilibrio Total Pachuca",
-   "no_leidos": 2,
-   "no_leidos_24h": 2,
-   "mas_antiguo": "2026-12-22T03:12:14+0000",
-   "url": "https://business.facebook.com/latest/inbox/all?asset_id=340314712498666"
-  },
-  {
-   "pagina_key": "cuautla",
-   "pagina": "Equilibrio Total Cuautla",
-   "no_leidos": 1,
-   "no_leidos_24h": 1,
-   "mas_antiguo": "2026-12-22T13:53:41+0000",
-   "url": "https://business.facebook.com/latest/inbox/all?asset_id=372206735965326"
   },
   {
    "pagina_key": "autonomia",
    "pagina": "Autonomía con Sentido",
    "no_leidos": 1,
    "no_leidos_24h": 1,
-   "mas_antiguo": "2026-12-22T18:56:29+0000",
+   "mas_antiguo": "2026-12-22T19:55:34+0000",
    "url": "https://business.facebook.com/latest/inbox/all?asset_id=930200630167541"
   }
  ]
