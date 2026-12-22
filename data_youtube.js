@@ -1,14 +1,14 @@
 window.YOUTUBE_DATA = {
- "generado": "2026-12-22 15:13",
+ "generado": "2026-12-22 16:14",
  "canales": {
   "equilibrio_total": {
    "nombre": "Equilibrio Total MX",
    "handle": "EquilibrioTotalmx",
    "channel_id": "UCn6XCXHFXnr5-UqiH4s9QMA",
    "thumbnail": "https://yt3.ggpht.com/wKUE9loVkrO5_K-ejsPCVbx0hvdjg1fh5HPUv4jiFIuOrtCRahq1cFJgJVS26k3ycu5BaK3VGg=s240-c-k-c0x00ffffff-no-rj",
-   "seguidores": 8530,
+   "seguidores": 8540,
    "vistas_totales": 2084978,
-   "video_count": 133,
+   "video_count": 134,
    "historial_seguidores": [
     {
      "fecha": "2026-08-17",
@@ -632,19 +632,29 @@ window.YOUTUBE_DATA = {
     },
     {
      "fecha": "2026-12-22",
-     "seguidores": 8530,
+     "seguidores": 8540,
      "vistas_totales": 2084978
     }
    ],
    "videos": [
+    {
+     "id": "DQs7uXSlREs",
+     "titulo": "¿Has sentido dolor en el pulgar o la muñeca?",
+     "fecha": "2026-12-22T21:56:15Z",
+     "miniatura": "https://i.ytimg.com/vi/DQs7uXSlREs/mqdefault.jpg",
+     "url": "https://www.youtube.com/watch?v=DQs7uXSlREs",
+     "vistas": 172,
+     "likes": 4,
+     "comentarios": 0
+    },
     {
      "id": "A5xIJPXOrq4",
      "titulo": "¿Últimamente prefieres el elevador a las escaleras?",
      "fecha": "2026-12-22T03:00:33Z",
      "miniatura": "https://i.ytimg.com/vi/A5xIJPXOrq4/mqdefault.jpg",
      "url": "https://www.youtube.com/watch?v=A5xIJPXOrq4",
-     "vistas": 681,
-     "likes": 6,
+     "vistas": 697,
+     "likes": 7,
      "comentarios": 0
     },
     {
@@ -673,7 +683,7 @@ window.YOUTUBE_DATA = {
      "fecha": "2026-12-17T14:00:02Z",
      "miniatura": "https://i.ytimg.com/vi/5lUH649TJK4/mqdefault.jpg",
      "url": "https://www.youtube.com/watch?v=5lUH649TJK4",
-     "vistas": 1109,
+     "vistas": 1110,
      "likes": 12,
      "comentarios": 0
     },
@@ -763,7 +773,7 @@ window.YOUTUBE_DATA = {
      "fecha": "2026-12-14T17:28:23Z",
      "miniatura": "https://i.ytimg.com/vi/mBCbdd9zGco/mqdefault.jpg",
      "url": "https://www.youtube.com/watch?v=mBCbdd9zGco",
-     "vistas": 26,
+     "vistas": 27,
      "likes": 0,
      "comentarios": 0
     },
@@ -813,7 +823,7 @@ window.YOUTUBE_DATA = {
      "fecha": "2026-12-14T14:00:09Z",
      "miniatura": "https://i.ytimg.com/vi/_kEkV3hoEnE/mqdefault.jpg",
      "url": "https://www.youtube.com/watch?v=_kEkV3hoEnE",
-     "vistas": 1673,
+     "vistas": 1674,
      "likes": 26,
      "comentarios": 0
     },
@@ -825,16 +835,6 @@ window.YOUTUBE_DATA = {
      "url": "https://www.youtube.com/watch?v=HI8UbcclHMo",
      "vistas": 66,
      "likes": 1,
-     "comentarios": 0
-    },
-    {
-     "id": "hiH-WyIA3Sk",
-     "titulo": "¿Tu primera reacción cuando te duele algo es dejar de moverte? 🛑",
-     "fecha": "2026-12-13T14:00:37Z",
-     "miniatura": "https://i.ytimg.com/vi/hiH-WyIA3Sk/mqdefault.jpg",
-     "url": "https://www.youtube.com/watch?v=hiH-WyIA3Sk",
-     "vistas": 1024,
-     "likes": 8,
      "comentarios": 0
     }
    ]
