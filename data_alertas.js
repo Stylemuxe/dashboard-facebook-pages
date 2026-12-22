@@ -1,5 +1,5 @@
 window.ALERTAS_DATA = {
- "generado": "2026-12-22 12:13",
+ "generado": "2026-12-22 13:13",
  "ventanas": {
   "comentarios_dias": 90,
   "mensajes_dias": 90,
@@ -17,7 +17,7 @@ window.ALERTAS_DATA = {
    "nombre": "Comentarios de Facebook",
    "revisados": 12817,
    "estado": "parcial",
-   "nota": "Faltó tiempo para 16 publicaciones con comentarios nuevos: se leen en la siguiente actualización"
+   "nota": "Faltó tiempo para 12 publicaciones con comentarios nuevos: se leen en la siguiente actualización"
   },
   {
    "clave": "ig_comentarios",
@@ -1081,11 +1081,11 @@ window.ALERTAS_DATA = {
   },
   "60": {
    "respondidas": 17,
-   "ocultas": 334
+   "ocultas": 332
   },
   "90": {
    "respondidas": 38,
-   "ocultas": 482
+   "ocultas": 481
   }
  },
  "atendidas_30d": {
@@ -1112,16 +1112,16 @@ window.ALERTAS_DATA = {
   {
    "pagina_key": "equilibrio_total",
    "pagina": "Equilibrio Total",
-   "no_leidos": 11,
-   "no_leidos_24h": 3,
+   "no_leidos": 12,
+   "no_leidos_24h": 4,
    "mas_antiguo": "2026-12-17T22:25:02+0000",
    "url": "https://business.facebook.com/latest/inbox/all?asset_id=103426168998997"
   },
   {
    "pagina_key": "edomex",
    "pagina": "Equilibrio Total Edomex",
-   "no_leidos": 7,
-   "no_leidos_24h": 2,
+   "no_leidos": 9,
+   "no_leidos_24h": 4,
    "mas_antiguo": "2026-12-18T14:08:17+0000",
    "url": "https://business.facebook.com/latest/inbox/all?asset_id=110427318472531"
   },
@@ -1146,7 +1146,7 @@ window.ALERTAS_DATA = {
    "pagina": "Autonomía con Sentido",
    "no_leidos": 1,
    "no_leidos_24h": 1,
-   "mas_antiguo": "2026-12-22T17:53:04+0000",
+   "mas_antiguo": "2026-12-22T18:56:29+0000",
    "url": "https://business.facebook.com/latest/inbox/all?asset_id=930200630167541"
   }
  ]
