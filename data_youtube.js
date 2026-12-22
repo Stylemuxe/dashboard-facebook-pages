@@ -1,5 +1,5 @@
 window.YOUTUBE_DATA = {
- "generado": "2026-12-22 13:13",
+ "generado": "2026-12-22 14:13",
  "canales": {
   "equilibrio_total": {
    "nombre": "Equilibrio Total MX",
@@ -643,8 +643,8 @@ window.YOUTUBE_DATA = {
      "fecha": "2026-12-22T03:00:33Z",
      "miniatura": "https://i.ytimg.com/vi/A5xIJPXOrq4/mqdefault.jpg",
      "url": "https://www.youtube.com/watch?v=A5xIJPXOrq4",
-     "vistas": 664,
-     "likes": 5,
+     "vistas": 681,
+     "likes": 6,
      "comentarios": 0
     },
     {
