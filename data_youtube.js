@@ -1,14 +1,14 @@
 window.YOUTUBE_DATA = {
- "generado": "2026-12-22 17:00",
+ "generado": "2026-12-24 11:24",
  "canales": {
   "equilibrio_total": {
    "nombre": "Equilibrio Total MX",
    "handle": "EquilibrioTotalmx",
    "channel_id": "UCn6XCXHFXnr5-UqiH4s9QMA",
    "thumbnail": "https://yt3.ggpht.com/wKUE9loVkrO5_K-ejsPCVbx0hvdjg1fh5HPUv4jiFIuOrtCRahq1cFJgJVS26k3ycu5BaK3VGg=s240-c-k-c0x00ffffff-no-rj",
-   "seguidores": 8540,
-   "vistas_totales": 2084978,
-   "video_count": 134,
+   "seguidores": 8550,
+   "vistas_totales": 2094394,
+   "video_count": 138,
    "historial_seguidores": [
     {
      "fecha": "2026-08-17",
@@ -634,17 +634,62 @@ window.YOUTUBE_DATA = {
      "fecha": "2026-12-22",
      "seguidores": 8540,
      "vistas_totales": 2084978
+    },
+    {
+     "fecha": "2026-12-24",
+     "seguidores": 8550,
+     "vistas_totales": 2094394
     }
    ],
    "videos": [
+    {
+     "id": "pjmDpsYiXO0",
+     "titulo": "¡Dales fuerza a tus brazos! 💪",
+     "fecha": "2026-12-24T04:00:03Z",
+     "miniatura": "https://i.ytimg.com/vi/pjmDpsYiXO0/mqdefault.jpg",
+     "url": "https://www.youtube.com/watch?v=pjmDpsYiXO0",
+     "vistas": 5,
+     "likes": 0,
+     "comentarios": 0
+    },
+    {
+     "id": "dd0QgO5r4UU",
+     "titulo": "¡El Grinch vuelve a atacar!",
+     "fecha": "2026-12-24T01:09:53Z",
+     "miniatura": "https://i.ytimg.com/vi/dd0QgO5r4UU/mqdefault.jpg",
+     "url": "https://www.youtube.com/watch?v=dd0QgO5r4UU",
+     "vistas": 2362,
+     "likes": 24,
+     "comentarios": 0
+    },
+    {
+     "id": "B2wG-ItkqHw",
+     "titulo": "¡El Grinch Ataca de nuevo!",
+     "fecha": "2026-12-24T01:09:06Z",
+     "miniatura": "https://i.ytimg.com/vi/B2wG-ItkqHw/mqdefault.jpg",
+     "url": "https://www.youtube.com/watch?v=B2wG-ItkqHw",
+     "vistas": 3747,
+     "likes": 52,
+     "comentarios": 0
+    },
+    {
+     "id": "KwgiIaDerWk",
+     "titulo": "💪 ¡Dale más fuerza a tus brazos desde casa!",
+     "fecha": "2026-12-23T03:00:23Z",
+     "miniatura": "https://i.ytimg.com/vi/KwgiIaDerWk/mqdefault.jpg",
+     "url": "https://www.youtube.com/watch?v=KwgiIaDerWk",
+     "vistas": 1002,
+     "likes": 6,
+     "comentarios": 1
+    },
     {
      "id": "DQs7uXSlREs",
      "titulo": "¿Has sentido dolor en el pulgar o la muñeca?",
      "fecha": "2026-12-22T21:56:15Z",
      "miniatura": "https://i.ytimg.com/vi/DQs7uXSlREs/mqdefault.jpg",
      "url": "https://www.youtube.com/watch?v=DQs7uXSlREs",
-     "vistas": 440,
-     "likes": 12,
+     "vistas": 1238,
+     "likes": 27,
      "comentarios": 0
     },
     {
@@ -653,8 +698,8 @@ window.YOUTUBE_DATA = {
      "fecha": "2026-12-22T03:00:33Z",
      "miniatura": "https://i.ytimg.com/vi/A5xIJPXOrq4/mqdefault.jpg",
      "url": "https://www.youtube.com/watch?v=A5xIJPXOrq4",
-     "vistas": 698,
-     "likes": 7,
+     "vistas": 891,
+     "likes": 10,
      "comentarios": 0
     },
     {
@@ -663,7 +708,7 @@ window.YOUTUBE_DATA = {
      "fecha": "2026-12-19T01:00:18Z",
      "miniatura": "https://i.ytimg.com/vi/FWTUHAeW88Y/mqdefault.jpg",
      "url": "https://www.youtube.com/watch?v=FWTUHAeW88Y",
-     "vistas": 532,
+     "vistas": 543,
      "likes": 1,
      "comentarios": 0
     },
@@ -673,7 +718,7 @@ window.YOUTUBE_DATA = {
      "fecha": "2026-12-17T23:11:52Z",
      "miniatura": "https://i.ytimg.com/vi/XfbgI67hWfQ/mqdefault.jpg",
      "url": "https://www.youtube.com/watch?v=XfbgI67hWfQ",
-     "vistas": 1068,
+     "vistas": 1073,
      "likes": 12,
      "comentarios": 1
     },
@@ -683,7 +728,7 @@ window.YOUTUBE_DATA = {
      "fecha": "2026-12-17T14:00:02Z",
      "miniatura": "https://i.ytimg.com/vi/5lUH649TJK4/mqdefault.jpg",
      "url": "https://www.youtube.com/watch?v=5lUH649TJK4",
-     "vistas": 1109,
+     "vistas": 1115,
      "likes": 12,
      "comentarios": 0
     },
@@ -693,7 +738,7 @@ window.YOUTUBE_DATA = {
      "fecha": "2026-12-16T14:00:30Z",
      "miniatura": "https://i.ytimg.com/vi/fzSJRBM9tRE/mqdefault.jpg",
      "url": "https://www.youtube.com/watch?v=fzSJRBM9tRE",
-     "vistas": 360,
+     "vistas": 363,
      "likes": 5,
      "comentarios": 0
     },
@@ -703,7 +748,7 @@ window.YOUTUBE_DATA = {
      "fecha": "2026-12-16T03:00:22Z",
      "miniatura": "https://i.ytimg.com/vi/8T3pnd9wo74/mqdefault.jpg",
      "url": "https://www.youtube.com/watch?v=8T3pnd9wo74",
-     "vistas": 1043,
+     "vistas": 1048,
      "likes": 8,
      "comentarios": 0
     },
@@ -713,7 +758,7 @@ window.YOUTUBE_DATA = {
      "fecha": "2026-12-15T14:00:07Z",
      "miniatura": "https://i.ytimg.com/vi/XFPwIca6Sjs/mqdefault.jpg",
      "url": "https://www.youtube.com/watch?v=XFPwIca6Sjs",
-     "vistas": 184,
+     "vistas": 190,
      "likes": 1,
      "comentarios": 0
     },
@@ -733,7 +778,7 @@ window.YOUTUBE_DATA = {
      "fecha": "2026-12-14T21:32:38Z",
      "miniatura": "https://i.ytimg.com/vi/NiAERPKuvYc/mqdefault.jpg",
      "url": "https://www.youtube.com/watch?v=NiAERPKuvYc",
-     "vistas": 1288,
+     "vistas": 1289,
      "likes": 30,
      "comentarios": 0
     },
@@ -743,7 +788,7 @@ window.YOUTUBE_DATA = {
      "fecha": "2026-12-14T17:30:00Z",
      "miniatura": "https://i.ytimg.com/vi/KrabNMRnN0E/mqdefault.jpg",
      "url": "https://www.youtube.com/watch?v=KrabNMRnN0E",
-     "vistas": 98,
+     "vistas": 108,
      "likes": 2,
      "comentarios": 1
     },
@@ -753,7 +798,7 @@ window.YOUTUBE_DATA = {
      "fecha": "2026-12-14T17:29:30Z",
      "miniatura": "https://i.ytimg.com/vi/aua8Mz7qJrA/mqdefault.jpg",
      "url": "https://www.youtube.com/watch?v=aua8Mz7qJrA",
-     "vistas": 39,
+     "vistas": 42,
      "likes": 1,
      "comentarios": 0
     },
@@ -773,7 +818,7 @@ window.YOUTUBE_DATA = {
      "fecha": "2026-12-14T17:28:23Z",
      "miniatura": "https://i.ytimg.com/vi/mBCbdd9zGco/mqdefault.jpg",
      "url": "https://www.youtube.com/watch?v=mBCbdd9zGco",
-     "vistas": 27,
+     "vistas": 29,
      "likes": 0,
      "comentarios": 0
     },
@@ -783,7 +828,7 @@ window.YOUTUBE_DATA = {
      "fecha": "2026-12-14T17:27:58Z",
      "miniatura": "https://i.ytimg.com/vi/s6z_Kw5L7gw/mqdefault.jpg",
      "url": "https://www.youtube.com/watch?v=s6z_Kw5L7gw",
-     "vistas": 71,
+     "vistas": 72,
      "likes": 2,
      "comentarios": 1
     },
@@ -793,48 +838,8 @@ window.YOUTUBE_DATA = {
      "fecha": "2026-12-14T17:27:33Z",
      "miniatura": "https://i.ytimg.com/vi/dZrFGXID__Y/mqdefault.jpg",
      "url": "https://www.youtube.com/watch?v=dZrFGXID__Y",
-     "vistas": 54,
+     "vistas": 57,
      "likes": 0,
-     "comentarios": 0
-    },
-    {
-     "id": "l5TmKxCubHQ",
-     "titulo": "ABDOMEN Y ESPALDA FUERTES | Fortalece el centro de tu cuerpo | 18 min | Día 4/10",
-     "fecha": "2026-12-14T17:27:03Z",
-     "miniatura": "https://i.ytimg.com/vi/l5TmKxCubHQ/mqdefault.jpg",
-     "url": "https://www.youtube.com/watch?v=l5TmKxCubHQ",
-     "vistas": 16,
-     "likes": 0,
-     "comentarios": 0
-    },
-    {
-     "id": "wI70axiMoc8",
-     "titulo": "MOVILIDAD ARTICULAR | Ejercicios para mover todo tu cuerpo en casa | 15 min | Día 3/10",
-     "fecha": "2026-12-14T17:26:47Z",
-     "miniatura": "https://i.ytimg.com/vi/wI70axiMoc8/mqdefault.jpg",
-     "url": "https://www.youtube.com/watch?v=wI70axiMoc8",
-     "vistas": 29,
-     "likes": 0,
-     "comentarios": 0
-    },
-    {
-     "id": "_kEkV3hoEnE",
-     "titulo": "¿Dolor lumbar? 🛑",
-     "fecha": "2026-12-14T14:00:09Z",
-     "miniatura": "https://i.ytimg.com/vi/_kEkV3hoEnE/mqdefault.jpg",
-     "url": "https://www.youtube.com/watch?v=_kEkV3hoEnE",
-     "vistas": 1674,
-     "likes": 26,
-     "comentarios": 0
-    },
-    {
-     "id": "HI8UbcclHMo",
-     "titulo": "BRAZOS DE ACERO 💪 Ejercicios para fortalecer tus brazos en casa | 18 min | Día 2/10",
-     "fecha": "2026-12-14T01:00:06Z",
-     "miniatura": "https://i.ytimg.com/vi/HI8UbcclHMo/mqdefault.jpg",
-     "url": "https://www.youtube.com/watch?v=HI8UbcclHMo",
-     "vistas": 66,
-     "likes": 1,
      "comentarios": 0
     }
    ]
