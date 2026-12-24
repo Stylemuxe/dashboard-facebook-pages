@@ -1,5 +1,5 @@
 window.ALERTAS_DATA = {
- "generado": "2026-12-24 12:14",
+ "generado": "2026-12-24 13:15",
  "ventanas": {
   "comentarios_dias": 90,
   "mensajes_dias": 90,
@@ -15,14 +15,14 @@ window.ALERTAS_DATA = {
   {
    "clave": "fb_comentarios",
    "nombre": "Comentarios de Facebook",
-   "revisados": 12367,
+   "revisados": 12311,
    "estado": "parcial",
-   "nota": "Faltó tiempo para 27 publicaciones con comentarios nuevos: se leen en la siguiente actualización"
+   "nota": "Faltó tiempo para 22 publicaciones con comentarios nuevos: se leen en la siguiente actualización"
   },
   {
    "clave": "ig_comentarios",
    "nombre": "Comentarios de Instagram",
-   "revisados": 391,
+   "revisados": 393,
    "estado": "parcial",
    "nota": "Faltó tiempo para 15 publicaciones con comentarios nuevos: se leen en la siguiente actualización"
   },
@@ -36,7 +36,7 @@ window.ALERTAS_DATA = {
   {
    "clave": "messenger",
    "nombre": "Mensajes de Messenger",
-   "revisados": 296,
+   "revisados": 295,
    "estado": "ok",
    "nota": null
   },
@@ -1067,22 +1067,6 @@ window.ALERTAS_DATA = {
    "url": "https://www.facebook.com/reel/1184452850333942/?comment_id=1497911522176755",
    "respondida": false,
    "oculto": false
-  },
-  {
-   "id": "fbc_122105974647335379_1620907092780987",
-   "tipo": "comentario",
-   "red": "facebook",
-   "pagina_key": "mexico",
-   "pagina": "Equilibrio Total México",
-   "pagina_id": "1090445990823612",
-   "fecha": "2026-09-25T18:25:36+0000",
-   "texto": "Esto creo que es mentira , yo  acabo de pedir información pero no me quisieron atender , creí de verdad que me podían ayudar porque tengo unas manchas en mis pantorrillas no se cómo se llama este tipo de problema mandé fotos y solo me dejaron en visto , espero que ah otras personas no les pase lo mismo que Ami , gracias",
-   "categoria": "Fraude o engaño",
-   "nivel": "alta",
-   "origen": "anuncio",
-   "url": "https://www.facebook.com/122122446681335379/posts/122105974647335379?comment_id=1620907092780987",
-   "respondida": false,
-   "oculto": false
   }
  ],
  "atendidas": {
@@ -1092,7 +1076,7 @@ window.ALERTAS_DATA = {
   },
   "30": {
    "respondidas": 9,
-   "ocultas": 148
+   "ocultas": 147
   },
   "60": {
    "respondidas": 17,
@@ -1105,7 +1089,7 @@ window.ALERTAS_DATA = {
  },
  "atendidas_30d": {
   "respondidas": 9,
-  "ocultas": 148
+  "ocultas": 147
  },
  "chats_sin_leer": [
   {
@@ -1127,8 +1111,8 @@ window.ALERTAS_DATA = {
   {
    "pagina_key": "equilibrio_total",
    "pagina": "Equilibrio Total",
-   "no_leidos": 12,
-   "no_leidos_24h": 4,
+   "no_leidos": 11,
+   "no_leidos_24h": 3,
    "mas_antiguo": "2026-12-17T22:25:02+0000",
    "url": "https://business.facebook.com/latest/inbox/all?asset_id=103426168998997"
   },
@@ -1151,8 +1135,8 @@ window.ALERTAS_DATA = {
   {
    "pagina_key": "autonomia",
    "pagina": "Autonomía con Sentido",
-   "no_leidos": 3,
-   "no_leidos_24h": 3,
+   "no_leidos": 4,
+   "no_leidos_24h": 4,
    "mas_antiguo": "2026-12-23T19:53:05+0000",
    "url": "https://business.facebook.com/latest/inbox/all?asset_id=930200630167541"
   },
