@@ -1,5 +1,5 @@
 window.ALERTAS_DATA = {
- "generado": "2026-12-24 13:15",
+ "generado": "2026-12-24 14:13",
  "ventanas": {
   "comentarios_dias": 90,
   "mensajes_dias": 90,
@@ -15,9 +15,9 @@ window.ALERTAS_DATA = {
   {
    "clave": "fb_comentarios",
    "nombre": "Comentarios de Facebook",
-   "revisados": 12311,
+   "revisados": 12296,
    "estado": "parcial",
-   "nota": "Faltó tiempo para 22 publicaciones con comentarios nuevos: se leen en la siguiente actualización"
+   "nota": "Faltó tiempo para 19 publicaciones con comentarios nuevos: se leen en la siguiente actualización"
   },
   {
    "clave": "ig_comentarios",
@@ -36,7 +36,7 @@ window.ALERTAS_DATA = {
   {
    "clave": "messenger",
    "nombre": "Mensajes de Messenger",
-   "revisados": 295,
+   "revisados": 294,
    "estado": "ok",
    "nota": null
   },
@@ -1084,7 +1084,7 @@ window.ALERTAS_DATA = {
   },
   "90": {
    "respondidas": 39,
-   "ocultas": 479
+   "ocultas": 477
   }
  },
  "atendidas_30d": {
@@ -1103,16 +1103,16 @@ window.ALERTAS_DATA = {
   {
    "pagina_key": "mexico",
    "pagina": "Equilibrio Total México",
-   "no_leidos": 5,
-   "no_leidos_24h": 0,
+   "no_leidos": 6,
+   "no_leidos_24h": 1,
    "mas_antiguo": "2026-12-11T01:42:46+0000",
    "url": "https://business.facebook.com/latest/inbox/all?asset_id=1090445990823612"
   },
   {
    "pagina_key": "equilibrio_total",
    "pagina": "Equilibrio Total",
-   "no_leidos": 11,
-   "no_leidos_24h": 3,
+   "no_leidos": 12,
+   "no_leidos_24h": 4,
    "mas_antiguo": "2026-12-17T22:25:02+0000",
    "url": "https://business.facebook.com/latest/inbox/all?asset_id=103426168998997"
   },
@@ -1120,7 +1120,7 @@ window.ALERTAS_DATA = {
    "pagina_key": "edomex",
    "pagina": "Equilibrio Total Edomex",
    "no_leidos": 9,
-   "no_leidos_24h": 4,
+   "no_leidos_24h": 2,
    "mas_antiguo": "2026-12-18T14:08:17+0000",
    "url": "https://business.facebook.com/latest/inbox/all?asset_id=110427318472531"
   },
@@ -1136,7 +1136,7 @@ window.ALERTAS_DATA = {
    "pagina_key": "autonomia",
    "pagina": "Autonomía con Sentido",
    "no_leidos": 4,
-   "no_leidos_24h": 4,
+   "no_leidos_24h": 3,
    "mas_antiguo": "2026-12-23T19:53:05+0000",
    "url": "https://business.facebook.com/latest/inbox/all?asset_id=930200630167541"
   },
