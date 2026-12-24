@@ -1,5 +1,5 @@
 window.ALERTAS_DATA = {
- "generado": "2026-12-24 14:13",
+ "generado": "2026-12-24 15:13",
  "ventanas": {
   "comentarios_dias": 90,
   "mensajes_dias": 90,
@@ -15,9 +15,9 @@ window.ALERTAS_DATA = {
   {
    "clave": "fb_comentarios",
    "nombre": "Comentarios de Facebook",
-   "revisados": 12296,
+   "revisados": 12289,
    "estado": "parcial",
-   "nota": "Faltó tiempo para 19 publicaciones con comentarios nuevos: se leen en la siguiente actualización"
+   "nota": "Faltó tiempo para 35 publicaciones con comentarios nuevos: se leen en la siguiente actualización"
   },
   {
    "clave": "ig_comentarios",
@@ -36,7 +36,7 @@ window.ALERTAS_DATA = {
   {
    "clave": "messenger",
    "nombre": "Mensajes de Messenger",
-   "revisados": 294,
+   "revisados": 295,
    "estado": "ok",
    "nota": null
   },
@@ -1135,7 +1135,7 @@ window.ALERTAS_DATA = {
   {
    "pagina_key": "autonomia",
    "pagina": "Autonomía con Sentido",
-   "no_leidos": 4,
+   "no_leidos": 5,
    "no_leidos_24h": 3,
    "mas_antiguo": "2026-12-23T19:53:05+0000",
    "url": "https://business.facebook.com/latest/inbox/all?asset_id=930200630167541"
@@ -1147,14 +1147,6 @@ window.ALERTAS_DATA = {
    "no_leidos_24h": 1,
    "mas_antiguo": "2026-12-24T14:48:30+0000",
    "url": "https://business.facebook.com/latest/inbox/all?asset_id=340314712498666"
-  },
-  {
-   "pagina_key": "queretaro",
-   "pagina": "Equilibrio Total Querétaro",
-   "no_leidos": 1,
-   "no_leidos_24h": 1,
-   "mas_antiguo": "2026-12-24T17:05:07+0000",
-   "url": "https://business.facebook.com/latest/inbox/all?asset_id=327573150445283"
   }
  ]
 };
