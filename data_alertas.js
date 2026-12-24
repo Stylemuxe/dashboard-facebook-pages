@@ -1,5 +1,5 @@
 window.ALERTAS_DATA = {
- "generado": "2026-12-22 16:14",
+ "generado": "2026-12-24 11:23",
  "ventanas": {
   "comentarios_dias": 90,
   "mensajes_dias": 90,
@@ -15,28 +15,28 @@ window.ALERTAS_DATA = {
   {
    "clave": "fb_comentarios",
    "nombre": "Comentarios de Facebook",
-   "revisados": 12734,
+   "revisados": 12386,
    "estado": "parcial",
-   "nota": "Faltó tiempo para 17 publicaciones con comentarios nuevos: se leen en la siguiente actualización"
+   "nota": "Faltó tiempo para 18 publicaciones con comentarios nuevos: se leen en la siguiente actualización"
   },
   {
    "clave": "ig_comentarios",
    "nombre": "Comentarios de Instagram",
-   "revisados": 385,
+   "revisados": 390,
    "estado": "parcial",
-   "nota": "Faltó tiempo para 13 publicaciones con comentarios nuevos: se leen en la siguiente actualización"
+   "nota": "Faltó tiempo para 15 publicaciones con comentarios nuevos: se leen en la siguiente actualización"
   },
   {
    "clave": "fb_resenas",
    "nombre": "Reseñas de Facebook",
-   "revisados": 2,
+   "revisados": 1,
    "estado": "ok",
    "nota": null
   },
   {
    "clave": "messenger",
    "nombre": "Mensajes de Messenger",
-   "revisados": 256,
+   "revisados": 296,
    "estado": "ok",
    "nota": null
   },
@@ -49,6 +49,38 @@ window.ALERTAS_DATA = {
   }
  ],
  "alertas": [
+  {
+   "id": "msg_b18cea110c3d",
+   "tipo": "mensaje",
+   "red": "messenger",
+   "pagina_key": "pachuca",
+   "pagina": "Equilibrio Total Pachuca",
+   "pagina_id": "340314712498666",
+   "fecha": "2026-12-24T14:48:30+0000",
+   "texto": null,
+   "categoria": "Fraude o engaño",
+   "nivel": "alta",
+   "origen": null,
+   "url": "https://business.facebook.com/latest/inbox/all?asset_id=340314712498666",
+   "respondida": false,
+   "oculto": false
+  },
+  {
+   "id": "fbc_122119567311335379_1545609580772160",
+   "tipo": "comentario",
+   "red": "facebook",
+   "pagina_key": "mexico",
+   "pagina": "Equilibrio Total México",
+   "pagina_id": "1090445990823612",
+   "fecha": "2026-12-24T03:28:43+0000",
+   "texto": "Por qué maldita sea siempre ponen edecanes de gimnasios 😡🙄🙄🥱🥱😴😴😴😴",
+   "categoria": "Enojo",
+   "nivel": "baja",
+   "origen": "anuncio",
+   "url": "https://www.facebook.com/reel/1408469534110046/?comment_id=1545609580772160",
+   "respondida": false,
+   "oculto": false
+  },
   {
    "id": "fbc_122232005384354647_1811929306549137",
    "tipo": "comentario",
@@ -1051,69 +1083,36 @@ window.ALERTAS_DATA = {
    "url": "https://www.facebook.com/122122446681335379/posts/122105974647335379?comment_id=1620907092780987",
    "respondida": false,
    "oculto": false
-  },
-  {
-   "id": "igc_17896371120653632",
-   "tipo": "comentario",
-   "red": "instagram",
-   "pagina_key": "edomex",
-   "pagina": "Equilibrio Total Edomex",
-   "pagina_id": "110427318472531",
-   "fecha": "2026-09-25T04:25:34+0000",
-   "texto": "Ese lugar es pura informalidad NO recomendable",
-   "categoria": "Trato / atención",
-   "nivel": "media",
-   "origen": "anuncio",
-   "url": "https://www.instagram.com/p/DdUhjLtgEut/",
-   "respondida": false,
-   "oculto": false,
-   "cuenta_ig": "17841469646975606"
-  },
-  {
-   "id": "fbr_122225308058444350",
-   "tipo": "resena",
-   "red": "facebook",
-   "pagina_key": "equilibrio_total",
-   "pagina": "Equilibrio Total",
-   "pagina_id": "103426168998997",
-   "fecha": "2026-09-24T01:40:50+0000",
-   "texto": "Muy caro, lo que te pueden solucionar en una sola sesión lo alargan Para que pagues más en una sola sesión te pueden corregir y ellos lo hacen en cinco pésimo servicio",
-   "categoria": "Trato / atención",
-   "nivel": "media",
-   "origen": null,
-   "url": "https://www.facebook.com/103426168998997/reviews",
-   "respondida": false,
-   "oculto": false
   }
  ],
  "atendidas": {
   "7": {
-   "respondidas": 1,
-   "ocultas": 19
+   "respondidas": 2,
+   "ocultas": 15
   },
   "30": {
-   "respondidas": 8,
-   "ocultas": 156
+   "respondidas": 9,
+   "ocultas": 148
   },
   "60": {
    "respondidas": 17,
-   "ocultas": 330
+   "ocultas": 323
   },
   "90": {
-   "respondidas": 38,
-   "ocultas": 481
+   "respondidas": 39,
+   "ocultas": 479
   }
  },
  "atendidas_30d": {
-  "respondidas": 8,
-  "ocultas": 156
+  "respondidas": 9,
+  "ocultas": 148
  },
  "chats_sin_leer": [
   {
    "pagina_key": "beth",
    "pagina": "Ser Humano Beth",
-   "no_leidos": 14,
-   "no_leidos_24h": 4,
+   "no_leidos": 15,
+   "no_leidos_24h": 1,
    "mas_antiguo": "2026-12-05T01:33:53+0000",
    "url": "https://business.facebook.com/latest/inbox/all?asset_id=101140822565542"
   },
@@ -1121,33 +1120,57 @@ window.ALERTAS_DATA = {
    "pagina_key": "mexico",
    "pagina": "Equilibrio Total México",
    "no_leidos": 5,
-   "no_leidos_24h": 1,
+   "no_leidos_24h": 0,
    "mas_antiguo": "2026-12-11T01:42:46+0000",
    "url": "https://business.facebook.com/latest/inbox/all?asset_id=1090445990823612"
   },
   {
    "pagina_key": "equilibrio_total",
    "pagina": "Equilibrio Total",
-   "no_leidos": 9,
-   "no_leidos_24h": 1,
+   "no_leidos": 12,
+   "no_leidos_24h": 4,
    "mas_antiguo": "2026-12-17T22:25:02+0000",
    "url": "https://business.facebook.com/latest/inbox/all?asset_id=103426168998997"
   },
   {
    "pagina_key": "edomex",
    "pagina": "Equilibrio Total Edomex",
-   "no_leidos": 6,
-   "no_leidos_24h": 1,
+   "no_leidos": 9,
+   "no_leidos_24h": 4,
    "mas_antiguo": "2026-12-18T14:08:17+0000",
    "url": "https://business.facebook.com/latest/inbox/all?asset_id=110427318472531"
   },
   {
+   "pagina_key": "cuautla",
+   "pagina": "Equilibrio Total Cuautla",
+   "no_leidos": 2,
+   "no_leidos_24h": 0,
+   "mas_antiguo": "2026-12-23T01:41:42+0000",
+   "url": "https://business.facebook.com/latest/inbox/all?asset_id=372206735965326"
+  },
+  {
    "pagina_key": "autonomia",
    "pagina": "Autonomía con Sentido",
+   "no_leidos": 3,
+   "no_leidos_24h": 3,
+   "mas_antiguo": "2026-12-23T19:53:05+0000",
+   "url": "https://business.facebook.com/latest/inbox/all?asset_id=930200630167541"
+  },
+  {
+   "pagina_key": "pachuca",
+   "pagina": "Equilibrio Total Pachuca",
    "no_leidos": 1,
    "no_leidos_24h": 1,
-   "mas_antiguo": "2026-12-22T19:55:34+0000",
-   "url": "https://business.facebook.com/latest/inbox/all?asset_id=930200630167541"
+   "mas_antiguo": "2026-12-24T14:48:30+0000",
+   "url": "https://business.facebook.com/latest/inbox/all?asset_id=340314712498666"
+  },
+  {
+   "pagina_key": "queretaro",
+   "pagina": "Equilibrio Total Querétaro",
+   "no_leidos": 1,
+   "no_leidos_24h": 1,
+   "mas_antiguo": "2026-12-24T17:05:07+0000",
+   "url": "https://business.facebook.com/latest/inbox/all?asset_id=327573150445283"
   }
  ]
 };
