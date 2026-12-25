@@ -1,5 +1,5 @@
 window.YOUTUBE_DATA = {
- "generado": "2026-12-24 18:13",
+ "generado": "2026-12-24 19:14",
  "canales": {
   "equilibrio_total": {
    "nombre": "Equilibrio Total MX",
@@ -8,7 +8,7 @@ window.YOUTUBE_DATA = {
    "thumbnail": "https://yt3.ggpht.com/wKUE9loVkrO5_K-ejsPCVbx0hvdjg1fh5HPUv4jiFIuOrtCRahq1cFJgJVS26k3ycu5BaK3VGg=s240-c-k-c0x00ffffff-no-rj",
    "seguidores": 8560,
    "vistas_totales": 2094394,
-   "video_count": 138,
+   "video_count": 139,
    "historial_seguidores": [
     {
      "fecha": "2026-08-17",
@@ -643,12 +643,22 @@ window.YOUTUBE_DATA = {
    ],
    "videos": [
     {
+     "id": "oap4XmIZIOU",
+     "titulo": "¿Dolor de espalda? ¿Reposo o movimiento? 🤔",
+     "fecha": "2026-12-25T01:00:30Z",
+     "miniatura": "https://i.ytimg.com/vi/oap4XmIZIOU/mqdefault.jpg",
+     "url": "https://www.youtube.com/watch?v=oap4XmIZIOU",
+     "vistas": 215,
+     "likes": 4,
+     "comentarios": 0
+    },
+    {
      "id": "pjmDpsYiXO0",
      "titulo": "¡Dales fuerza a tus brazos! 💪",
      "fecha": "2026-12-24T04:00:03Z",
      "miniatura": "https://i.ytimg.com/vi/pjmDpsYiXO0/mqdefault.jpg",
      "url": "https://www.youtube.com/watch?v=pjmDpsYiXO0",
-     "vistas": 8,
+     "vistas": 10,
      "likes": 0,
      "comentarios": 0
     },
@@ -658,8 +668,8 @@ window.YOUTUBE_DATA = {
      "fecha": "2026-12-24T01:09:53Z",
      "miniatura": "https://i.ytimg.com/vi/dd0QgO5r4UU/mqdefault.jpg",
      "url": "https://www.youtube.com/watch?v=dd0QgO5r4UU",
-     "vistas": 5714,
-     "likes": 47,
+     "vistas": 6133,
+     "likes": 53,
      "comentarios": 0
     },
     {
@@ -668,8 +678,8 @@ window.YOUTUBE_DATA = {
      "fecha": "2026-12-24T01:09:06Z",
      "miniatura": "https://i.ytimg.com/vi/B2wG-ItkqHw/mqdefault.jpg",
      "url": "https://www.youtube.com/watch?v=B2wG-ItkqHw",
-     "vistas": 9453,
-     "likes": 84,
+     "vistas": 9855,
+     "likes": 89,
      "comentarios": 1
     },
     {
@@ -678,7 +688,7 @@ window.YOUTUBE_DATA = {
      "fecha": "2026-12-23T03:00:23Z",
      "miniatura": "https://i.ytimg.com/vi/KwgiIaDerWk/mqdefault.jpg",
      "url": "https://www.youtube.com/watch?v=KwgiIaDerWk",
-     "vistas": 1015,
+     "vistas": 1016,
      "likes": 7,
      "comentarios": 1
     },
@@ -688,7 +698,7 @@ window.YOUTUBE_DATA = {
      "fecha": "2026-12-22T21:56:15Z",
      "miniatura": "https://i.ytimg.com/vi/DQs7uXSlREs/mqdefault.jpg",
      "url": "https://www.youtube.com/watch?v=DQs7uXSlREs",
-     "vistas": 1270,
+     "vistas": 1269,
      "likes": 27,
      "comentarios": 0
     },
@@ -698,7 +708,7 @@ window.YOUTUBE_DATA = {
      "fecha": "2026-12-22T03:00:33Z",
      "miniatura": "https://i.ytimg.com/vi/A5xIJPXOrq4/mqdefault.jpg",
      "url": "https://www.youtube.com/watch?v=A5xIJPXOrq4",
-     "vistas": 898,
+     "vistas": 899,
      "likes": 10,
      "comentarios": 0
     },
@@ -708,7 +718,7 @@ window.YOUTUBE_DATA = {
      "fecha": "2026-12-19T01:00:18Z",
      "miniatura": "https://i.ytimg.com/vi/FWTUHAeW88Y/mqdefault.jpg",
      "url": "https://www.youtube.com/watch?v=FWTUHAeW88Y",
-     "vistas": 546,
+     "vistas": 550,
      "likes": 1,
      "comentarios": 0
     },
@@ -728,7 +738,7 @@ window.YOUTUBE_DATA = {
      "fecha": "2026-12-17T14:00:02Z",
      "miniatura": "https://i.ytimg.com/vi/5lUH649TJK4/mqdefault.jpg",
      "url": "https://www.youtube.com/watch?v=5lUH649TJK4",
-     "vistas": 1128,
+     "vistas": 1129,
      "likes": 12,
      "comentarios": 0
     },
@@ -738,7 +748,7 @@ window.YOUTUBE_DATA = {
      "fecha": "2026-12-16T14:00:30Z",
      "miniatura": "https://i.ytimg.com/vi/fzSJRBM9tRE/mqdefault.jpg",
      "url": "https://www.youtube.com/watch?v=fzSJRBM9tRE",
-     "vistas": 366,
+     "vistas": 367,
      "likes": 5,
      "comentarios": 0
     },
@@ -748,7 +758,7 @@ window.YOUTUBE_DATA = {
      "fecha": "2026-12-16T03:00:22Z",
      "miniatura": "https://i.ytimg.com/vi/8T3pnd9wo74/mqdefault.jpg",
      "url": "https://www.youtube.com/watch?v=8T3pnd9wo74",
-     "vistas": 1051,
+     "vistas": 1052,
      "likes": 8,
      "comentarios": 0
     },
@@ -758,7 +768,7 @@ window.YOUTUBE_DATA = {
      "fecha": "2026-12-15T14:00:07Z",
      "miniatura": "https://i.ytimg.com/vi/XFPwIca6Sjs/mqdefault.jpg",
      "url": "https://www.youtube.com/watch?v=XFPwIca6Sjs",
-     "vistas": 195,
+     "vistas": 197,
      "likes": 1,
      "comentarios": 0
     },
@@ -768,7 +778,7 @@ window.YOUTUBE_DATA = {
      "fecha": "2026-12-15T04:00:37Z",
      "miniatura": "https://i.ytimg.com/vi/cvcMyE0djng/mqdefault.jpg",
      "url": "https://www.youtube.com/watch?v=cvcMyE0djng",
-     "vistas": 1037,
+     "vistas": 1038,
      "likes": 16,
      "comentarios": 0
     },
@@ -778,7 +788,7 @@ window.YOUTUBE_DATA = {
      "fecha": "2026-12-14T21:32:38Z",
      "miniatura": "https://i.ytimg.com/vi/NiAERPKuvYc/mqdefault.jpg",
      "url": "https://www.youtube.com/watch?v=NiAERPKuvYc",
-     "vistas": 1291,
+     "vistas": 1292,
      "likes": 30,
      "comentarios": 0
     },
@@ -831,16 +841,6 @@ window.YOUTUBE_DATA = {
      "vistas": 74,
      "likes": 2,
      "comentarios": 1
-    },
-    {
-     "id": "dZrFGXID__Y",
-     "titulo": "PIES Y TOBILLOS FUERTES | Ejercicios de movilidad y equilibrio en casa | 15 min | Día 5/10",
-     "fecha": "2026-12-14T17:27:33Z",
-     "miniatura": "https://i.ytimg.com/vi/dZrFGXID__Y/mqdefault.jpg",
-     "url": "https://www.youtube.com/watch?v=dZrFGXID__Y",
-     "vistas": 58,
-     "likes": 0,
-     "comentarios": 0
     }
    ]
   }
