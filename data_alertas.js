@@ -1,5 +1,5 @@
 window.ALERTAS_DATA = {
- "generado": "2026-12-24 20:13",
+ "generado": "2026-12-24 21:13",
  "ventanas": {
   "comentarios_dias": 90,
   "mensajes_dias": 90,
@@ -15,9 +15,9 @@ window.ALERTAS_DATA = {
   {
    "clave": "fb_comentarios",
    "nombre": "Comentarios de Facebook",
-   "revisados": 12206,
+   "revisados": 12171,
    "estado": "parcial",
-   "nota": "Faltó tiempo para 36 publicaciones con comentarios nuevos: se leen en la siguiente actualización"
+   "nota": "Faltó tiempo para 26 publicaciones con comentarios nuevos: se leen en la siguiente actualización"
   },
   {
    "clave": "ig_comentarios",
@@ -1088,7 +1088,7 @@ window.ALERTAS_DATA = {
  "atendidas": {
   "7": {
    "respondidas": 2,
-   "ocultas": 17
+   "ocultas": 16
   },
   "30": {
    "respondidas": 9,
@@ -1135,8 +1135,8 @@ window.ALERTAS_DATA = {
   {
    "pagina_key": "edomex",
    "pagina": "Equilibrio Total Edomex",
-   "no_leidos": 9,
-   "no_leidos_24h": 1,
+   "no_leidos": 10,
+   "no_leidos_24h": 2,
    "mas_antiguo": "2026-12-18T14:08:17+0000",
    "url": "https://business.facebook.com/latest/inbox/all?asset_id=110427318472531"
   },
