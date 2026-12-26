@@ -1,5 +1,5 @@
 window.ALERTAS_DATA = {
- "generado": "2026-12-24 21:13",
+ "generado": "2026-12-26 12:03",
  "ventanas": {
   "comentarios_dias": 90,
   "mensajes_dias": 90,
@@ -15,16 +15,16 @@ window.ALERTAS_DATA = {
   {
    "clave": "fb_comentarios",
    "nombre": "Comentarios de Facebook",
-   "revisados": 12171,
+   "revisados": 11836,
    "estado": "parcial",
-   "nota": "Faltó tiempo para 26 publicaciones con comentarios nuevos: se leen en la siguiente actualización"
+   "nota": "Faltó tiempo para 34 publicaciones con comentarios nuevos: se leen en la siguiente actualización"
   },
   {
    "clave": "ig_comentarios",
    "nombre": "Comentarios de Instagram",
-   "revisados": 395,
+   "revisados": 399,
    "estado": "parcial",
-   "nota": "Faltó tiempo para 15 publicaciones con comentarios nuevos: se leen en la siguiente actualización"
+   "nota": "Faltó tiempo para 17 publicaciones con comentarios nuevos: se leen en la siguiente actualización"
   },
   {
    "clave": "fb_resenas",
@@ -36,7 +36,7 @@ window.ALERTAS_DATA = {
   {
    "clave": "messenger",
    "nombre": "Mensajes de Messenger",
-   "revisados": 290,
+   "revisados": 183,
    "estado": "ok",
    "nota": null
   },
@@ -1051,61 +1051,29 @@ window.ALERTAS_DATA = {
    "url": "https://www.facebook.com/reel/1395212242659304/?comment_id=1755375785733833",
    "respondida": false,
    "oculto": false
-  },
-  {
-   "id": "fbc_122105974647335379_1676987197351620",
-   "tipo": "comentario",
-   "red": "facebook",
-   "pagina_key": "mexico",
-   "pagina": "Equilibrio Total México",
-   "pagina_id": "1090445990823612",
-   "fecha": "2026-09-27T03:09:24+0000",
-   "texto": "Yo pedí informes y no me respondieron sería pork pedí el precio de una consulta?",
-   "categoria": "No contestan / seguimiento",
-   "nivel": "media",
-   "origen": "anuncio",
-   "url": "https://www.facebook.com/122122446681335379/posts/122105974647335379?comment_id=1676987197351620",
-   "respondida": false,
-   "oculto": false
-  },
-  {
-   "id": "fbc_844387018347846_1497911522176755",
-   "tipo": "comentario",
-   "red": "facebook",
-   "pagina_key": "equilibrio_total",
-   "pagina": "Equilibrio Total",
-   "pagina_id": "103426168998997",
-   "fecha": "2026-09-26T18:46:49+0000",
-   "texto": "Pues nosotros tuvimos una muuuy mala experiencia. Justo la fisioterapeuta que aparece en el vídeo atendió a mi mamá y nunca le dio un diagnóstico exacto de qué es lo que tenía y cómo sería su intervención. A mi mami le programaron toda una serie de masajes, insisto sin un diagnóstico preciso. Entonces, no me explico cuál sería el camino para ayudarla, si no tenían claridad de cual era su padecimie",
-   "categoria": "Fraude o engaño",
-   "nivel": "alta",
-   "origen": "anuncio",
-   "url": "https://www.facebook.com/reel/1184452850333942/?comment_id=1497911522176755",
-   "respondida": false,
-   "oculto": false
   }
  ],
  "atendidas": {
   "7": {
    "respondidas": 2,
-   "ocultas": 16
+   "ocultas": 13
   },
   "30": {
-   "respondidas": 9,
-   "ocultas": 149
+   "respondidas": 7,
+   "ocultas": 145
   },
   "60": {
    "respondidas": 17,
-   "ocultas": 324
+   "ocultas": 317
   },
   "90": {
-   "respondidas": 39,
-   "ocultas": 479
+   "respondidas": 38,
+   "ocultas": 474
   }
  },
  "atendidas_30d": {
-  "respondidas": 9,
-  "ocultas": 149
+  "respondidas": 7,
+  "ocultas": 145
  },
  "chats_sin_leer": [
   {
@@ -1119,7 +1087,7 @@ window.ALERTAS_DATA = {
   {
    "pagina_key": "mexico",
    "pagina": "Equilibrio Total México",
-   "no_leidos": 6,
+   "no_leidos": 7,
    "no_leidos_24h": 1,
    "mas_antiguo": "2026-12-11T01:42:46+0000",
    "url": "https://business.facebook.com/latest/inbox/all?asset_id=1090445990823612"
@@ -1127,40 +1095,40 @@ window.ALERTAS_DATA = {
   {
    "pagina_key": "equilibrio_total",
    "pagina": "Equilibrio Total",
-   "no_leidos": 12,
-   "no_leidos_24h": 3,
+   "no_leidos": 19,
+   "no_leidos_24h": 6,
    "mas_antiguo": "2026-12-17T22:25:02+0000",
    "url": "https://business.facebook.com/latest/inbox/all?asset_id=103426168998997"
   },
   {
    "pagina_key": "edomex",
    "pagina": "Equilibrio Total Edomex",
-   "no_leidos": 10,
-   "no_leidos_24h": 2,
+   "no_leidos": 16,
+   "no_leidos_24h": 4,
    "mas_antiguo": "2026-12-18T14:08:17+0000",
    "url": "https://business.facebook.com/latest/inbox/all?asset_id=110427318472531"
   },
   {
    "pagina_key": "cuautla",
    "pagina": "Equilibrio Total Cuautla",
-   "no_leidos": 2,
-   "no_leidos_24h": 0,
+   "no_leidos": 3,
+   "no_leidos_24h": 1,
    "mas_antiguo": "2026-12-23T01:41:42+0000",
    "url": "https://business.facebook.com/latest/inbox/all?asset_id=372206735965326"
   },
   {
    "pagina_key": "autonomia",
    "pagina": "Autonomía con Sentido",
-   "no_leidos": 6,
-   "no_leidos_24h": 3,
+   "no_leidos": 8,
+   "no_leidos_24h": 2,
    "mas_antiguo": "2026-12-23T19:53:05+0000",
    "url": "https://business.facebook.com/latest/inbox/all?asset_id=930200630167541"
   },
   {
    "pagina_key": "pachuca",
    "pagina": "Equilibrio Total Pachuca",
-   "no_leidos": 1,
-   "no_leidos_24h": 1,
+   "no_leidos": 4,
+   "no_leidos_24h": 3,
    "mas_antiguo": "2026-12-24T14:48:30+0000",
    "url": "https://business.facebook.com/latest/inbox/all?asset_id=340314712498666"
   }
