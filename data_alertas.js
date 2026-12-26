@@ -1,5 +1,5 @@
 window.ALERTAS_DATA = {
- "generado": "2026-12-26 12:03",
+ "generado": "2026-12-26 13:14",
  "ventanas": {
   "comentarios_dias": 90,
   "mensajes_dias": 90,
@@ -15,16 +15,16 @@ window.ALERTAS_DATA = {
   {
    "clave": "fb_comentarios",
    "nombre": "Comentarios de Facebook",
-   "revisados": 11836,
+   "revisados": 11846,
    "estado": "parcial",
-   "nota": "Faltó tiempo para 34 publicaciones con comentarios nuevos: se leen en la siguiente actualización"
+   "nota": "Faltó tiempo para 25 publicaciones con comentarios nuevos: se leen en la siguiente actualización"
   },
   {
    "clave": "ig_comentarios",
    "nombre": "Comentarios de Instagram",
-   "revisados": 399,
+   "revisados": 400,
    "estado": "parcial",
-   "nota": "Faltó tiempo para 17 publicaciones con comentarios nuevos: se leen en la siguiente actualización"
+   "nota": "Faltó tiempo para 15 publicaciones con comentarios nuevos: se leen en la siguiente actualización"
   },
   {
    "clave": "fb_resenas",
@@ -36,7 +36,7 @@ window.ALERTAS_DATA = {
   {
    "clave": "messenger",
    "nombre": "Mensajes de Messenger",
-   "revisados": 183,
+   "revisados": 283,
    "estado": "ok",
    "nota": null
   },
@@ -49,6 +49,22 @@ window.ALERTAS_DATA = {
   }
  ],
  "alertas": [
+  {
+   "id": "fbc_122232005384354647_2692640707849176",
+   "tipo": "comentario",
+   "red": "facebook",
+   "pagina_key": "pachuca",
+   "pagina": "Equilibrio Total Pachuca",
+   "pagina_id": "340314712498666",
+   "fecha": "2026-12-25T09:58:05+0000",
+   "texto": "No lo recomiendo solo cobran y no desquita lo que te hacen",
+   "categoria": "Trato / atención",
+   "nivel": "media",
+   "origen": "publicacion",
+   "url": "https://www.facebook.com/reel/1197346542975366/?comment_id=2692640707849176",
+   "respondida": false,
+   "oculto": false
+  },
   {
    "id": "fbc_1098634959590006_1138528159222032",
    "tipo": "comentario",
@@ -1068,7 +1084,7 @@ window.ALERTAS_DATA = {
   },
   "90": {
    "respondidas": 38,
-   "ocultas": 474
+   "ocultas": 472
   }
  },
  "atendidas_30d": {
@@ -1119,15 +1135,15 @@ window.ALERTAS_DATA = {
   {
    "pagina_key": "autonomia",
    "pagina": "Autonomía con Sentido",
-   "no_leidos": 8,
-   "no_leidos_24h": 2,
+   "no_leidos": 10,
+   "no_leidos_24h": 4,
    "mas_antiguo": "2026-12-23T19:53:05+0000",
    "url": "https://business.facebook.com/latest/inbox/all?asset_id=930200630167541"
   },
   {
    "pagina_key": "pachuca",
    "pagina": "Equilibrio Total Pachuca",
-   "no_leidos": 4,
+   "no_leidos": 5,
    "no_leidos_24h": 3,
    "mas_antiguo": "2026-12-24T14:48:30+0000",
    "url": "https://business.facebook.com/latest/inbox/all?asset_id=340314712498666"
