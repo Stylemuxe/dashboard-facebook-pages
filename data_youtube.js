@@ -1,14 +1,14 @@
 window.YOUTUBE_DATA = {
- "generado": "2026-12-24 21:13",
+ "generado": "2026-12-26 12:04",
  "canales": {
   "equilibrio_total": {
    "nombre": "Equilibrio Total MX",
    "handle": "EquilibrioTotalmx",
    "channel_id": "UCn6XCXHFXnr5-UqiH4s9QMA",
    "thumbnail": "https://yt3.ggpht.com/wKUE9loVkrO5_K-ejsPCVbx0hvdjg1fh5HPUv4jiFIuOrtCRahq1cFJgJVS26k3ycu5BaK3VGg=s240-c-k-c0x00ffffff-no-rj",
-   "seguidores": 8560,
-   "vistas_totales": 2105868,
-   "video_count": 139,
+   "seguidores": 8570,
+   "vistas_totales": 2113915,
+   "video_count": 142,
    "historial_seguidores": [
     {
      "fecha": "2026-08-17",
@@ -639,17 +639,52 @@ window.YOUTUBE_DATA = {
      "fecha": "2026-12-24",
      "seguidores": 8560,
      "vistas_totales": 2105868
+    },
+    {
+     "fecha": "2026-12-26",
+     "seguidores": 8570,
+     "vistas_totales": 2113915
     }
    ],
    "videos": [
+    {
+     "id": "lyuLsp4NVhQ",
+     "titulo": "¡Fortalece tus piernas sin salir de casa! 💙🪑",
+     "fecha": "2026-12-26T18:00:26Z",
+     "miniatura": "https://i.ytimg.com/vi/lyuLsp4NVhQ/mqdefault.jpg",
+     "url": "https://www.youtube.com/watch?v=lyuLsp4NVhQ",
+     "vistas": 0,
+     "likes": 0,
+     "comentarios": 0
+    },
+    {
+     "id": "4RznsLZMUP8",
+     "titulo": "¡Piernas más fuertes, paso a paso! 💙",
+     "fecha": "2026-12-26T02:00:23Z",
+     "miniatura": "https://i.ytimg.com/vi/4RznsLZMUP8/mqdefault.jpg",
+     "url": "https://www.youtube.com/watch?v=4RznsLZMUP8",
+     "vistas": 1352,
+     "likes": 16,
+     "comentarios": 0
+    },
+    {
+     "id": "LwPxldTRctk",
+     "titulo": "¿SIENTES DEBILIDAD EN LA CADERA? 🦵",
+     "fecha": "2026-12-25T18:00:27Z",
+     "miniatura": "https://i.ytimg.com/vi/LwPxldTRctk/mqdefault.jpg",
+     "url": "https://www.youtube.com/watch?v=LwPxldTRctk",
+     "vistas": 928,
+     "likes": 17,
+     "comentarios": 0
+    },
     {
      "id": "oap4XmIZIOU",
      "titulo": "¿Dolor de espalda? ¿Reposo o movimiento? 🤔",
      "fecha": "2026-12-25T01:00:30Z",
      "miniatura": "https://i.ytimg.com/vi/oap4XmIZIOU/mqdefault.jpg",
      "url": "https://www.youtube.com/watch?v=oap4XmIZIOU",
-     "vistas": 721,
-     "likes": 12,
+     "vistas": 1179,
+     "likes": 16,
      "comentarios": 0
     },
     {
@@ -658,7 +693,7 @@ window.YOUTUBE_DATA = {
      "fecha": "2026-12-24T04:00:03Z",
      "miniatura": "https://i.ytimg.com/vi/pjmDpsYiXO0/mqdefault.jpg",
      "url": "https://www.youtube.com/watch?v=pjmDpsYiXO0",
-     "vistas": 10,
+     "vistas": 13,
      "likes": 0,
      "comentarios": 0
     },
@@ -668,8 +703,8 @@ window.YOUTUBE_DATA = {
      "fecha": "2026-12-24T01:09:53Z",
      "miniatura": "https://i.ytimg.com/vi/dd0QgO5r4UU/mqdefault.jpg",
      "url": "https://www.youtube.com/watch?v=dd0QgO5r4UU",
-     "vistas": 7042,
-     "likes": 56,
+     "vistas": 7895,
+     "likes": 60,
      "comentarios": 0
     },
     {
@@ -678,8 +713,8 @@ window.YOUTUBE_DATA = {
      "fecha": "2026-12-24T01:09:06Z",
      "miniatura": "https://i.ytimg.com/vi/B2wG-ItkqHw/mqdefault.jpg",
      "url": "https://www.youtube.com/watch?v=B2wG-ItkqHw",
-     "vistas": 10642,
-     "likes": 96,
+     "vistas": 11921,
+     "likes": 100,
      "comentarios": 1
     },
     {
@@ -688,7 +723,7 @@ window.YOUTUBE_DATA = {
      "fecha": "2026-12-23T03:00:23Z",
      "miniatura": "https://i.ytimg.com/vi/KwgiIaDerWk/mqdefault.jpg",
      "url": "https://www.youtube.com/watch?v=KwgiIaDerWk",
-     "vistas": 1016,
+     "vistas": 1019,
      "likes": 7,
      "comentarios": 1
     },
@@ -698,8 +733,8 @@ window.YOUTUBE_DATA = {
      "fecha": "2026-12-22T21:56:15Z",
      "miniatura": "https://i.ytimg.com/vi/DQs7uXSlREs/mqdefault.jpg",
      "url": "https://www.youtube.com/watch?v=DQs7uXSlREs",
-     "vistas": 1269,
-     "likes": 27,
+     "vistas": 1287,
+     "likes": 28,
      "comentarios": 0
     },
     {
@@ -708,7 +743,7 @@ window.YOUTUBE_DATA = {
      "fecha": "2026-12-22T03:00:33Z",
      "miniatura": "https://i.ytimg.com/vi/A5xIJPXOrq4/mqdefault.jpg",
      "url": "https://www.youtube.com/watch?v=A5xIJPXOrq4",
-     "vistas": 901,
+     "vistas": 906,
      "likes": 10,
      "comentarios": 0
     },
@@ -718,7 +753,7 @@ window.YOUTUBE_DATA = {
      "fecha": "2026-12-19T01:00:18Z",
      "miniatura": "https://i.ytimg.com/vi/FWTUHAeW88Y/mqdefault.jpg",
      "url": "https://www.youtube.com/watch?v=FWTUHAeW88Y",
-     "vistas": 550,
+     "vistas": 551,
      "likes": 1,
      "comentarios": 0
     },
@@ -738,7 +773,7 @@ window.YOUTUBE_DATA = {
      "fecha": "2026-12-17T14:00:02Z",
      "miniatura": "https://i.ytimg.com/vi/5lUH649TJK4/mqdefault.jpg",
      "url": "https://www.youtube.com/watch?v=5lUH649TJK4",
-     "vistas": 1129,
+     "vistas": 1130,
      "likes": 12,
      "comentarios": 0
     },
@@ -748,7 +783,7 @@ window.YOUTUBE_DATA = {
      "fecha": "2026-12-16T14:00:30Z",
      "miniatura": "https://i.ytimg.com/vi/fzSJRBM9tRE/mqdefault.jpg",
      "url": "https://www.youtube.com/watch?v=fzSJRBM9tRE",
-     "vistas": 367,
+     "vistas": 368,
      "likes": 5,
      "comentarios": 0
     },
@@ -758,7 +793,7 @@ window.YOUTUBE_DATA = {
      "fecha": "2026-12-16T03:00:22Z",
      "miniatura": "https://i.ytimg.com/vi/8T3pnd9wo74/mqdefault.jpg",
      "url": "https://www.youtube.com/watch?v=8T3pnd9wo74",
-     "vistas": 1052,
+     "vistas": 1057,
      "likes": 8,
      "comentarios": 0
     },
@@ -768,7 +803,7 @@ window.YOUTUBE_DATA = {
      "fecha": "2026-12-15T14:00:07Z",
      "miniatura": "https://i.ytimg.com/vi/XFPwIca6Sjs/mqdefault.jpg",
      "url": "https://www.youtube.com/watch?v=XFPwIca6Sjs",
-     "vistas": 197,
+     "vistas": 200,
      "likes": 1,
      "comentarios": 0
     },
@@ -778,7 +813,7 @@ window.YOUTUBE_DATA = {
      "fecha": "2026-12-15T04:00:37Z",
      "miniatura": "https://i.ytimg.com/vi/cvcMyE0djng/mqdefault.jpg",
      "url": "https://www.youtube.com/watch?v=cvcMyE0djng",
-     "vistas": 1038,
+     "vistas": 1039,
      "likes": 16,
      "comentarios": 0
     },
@@ -788,7 +823,7 @@ window.YOUTUBE_DATA = {
      "fecha": "2026-12-14T21:32:38Z",
      "miniatura": "https://i.ytimg.com/vi/NiAERPKuvYc/mqdefault.jpg",
      "url": "https://www.youtube.com/watch?v=NiAERPKuvYc",
-     "vistas": 1292,
+     "vistas": 1293,
      "likes": 30,
      "comentarios": 0
     },
@@ -798,7 +833,7 @@ window.YOUTUBE_DATA = {
      "fecha": "2026-12-14T17:30:00Z",
      "miniatura": "https://i.ytimg.com/vi/KrabNMRnN0E/mqdefault.jpg",
      "url": "https://www.youtube.com/watch?v=KrabNMRnN0E",
-     "vistas": 109,
+     "vistas": 116,
      "likes": 2,
      "comentarios": 1
     },
@@ -811,36 +846,6 @@ window.YOUTUBE_DATA = {
      "vistas": 42,
      "likes": 1,
      "comentarios": 0
-    },
-    {
-     "id": "NdxZpeIlmxE",
-     "titulo": "BRAZOS Y HOMBROS FUERTES | Rutina de fuerza y movilidad en casa | 18 min | Día 8/10",
-     "fecha": "2026-12-14T17:29:02Z",
-     "miniatura": "https://i.ytimg.com/vi/NdxZpeIlmxE/mqdefault.jpg",
-     "url": "https://www.youtube.com/watch?v=NdxZpeIlmxE",
-     "vistas": 33,
-     "likes": 0,
-     "comentarios": 0
-    },
-    {
-     "id": "mBCbdd9zGco",
-     "titulo": "PIERNAS Y CADERA DE ACERO | Rutina de fortalecimiento en casa | 20 min | Día 7/10",
-     "fecha": "2026-12-14T17:28:23Z",
-     "miniatura": "https://i.ytimg.com/vi/mBCbdd9zGco/mqdefault.jpg",
-     "url": "https://www.youtube.com/watch?v=mBCbdd9zGco",
-     "vistas": 29,
-     "likes": 0,
-     "comentarios": 0
-    },
-    {
-     "id": "s6z_Kw5L7gw",
-     "titulo": "ACTIVA TODO TU CUERPO | Rutina completa para principiantes en casa | 18 min | Día 6/10",
-     "fecha": "2026-12-14T17:27:58Z",
-     "miniatura": "https://i.ytimg.com/vi/s6z_Kw5L7gw/mqdefault.jpg",
-     "url": "https://www.youtube.com/watch?v=s6z_Kw5L7gw",
-     "vistas": 74,
-     "likes": 2,
-     "comentarios": 1
     }
    ]
   }
