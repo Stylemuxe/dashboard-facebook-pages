@@ -1,5 +1,5 @@
 window.ALERTAS_DATA = {
- "generado": "2026-12-26 15:14",
+ "generado": "2026-12-26 16:13",
  "ventanas": {
   "comentarios_dias": 90,
   "mensajes_dias": 90,
@@ -15,9 +15,9 @@ window.ALERTAS_DATA = {
   {
    "clave": "fb_comentarios",
    "nombre": "Comentarios de Facebook",
-   "revisados": 11828,
+   "revisados": 11809,
    "estado": "parcial",
-   "nota": "Faltó tiempo para 23 publicaciones con comentarios nuevos: se leen en la siguiente actualización"
+   "nota": "Faltó tiempo para 35 publicaciones con comentarios nuevos: se leen en la siguiente actualización"
   },
   {
    "clave": "ig_comentarios",
@@ -36,7 +36,7 @@ window.ALERTAS_DATA = {
   {
    "clave": "messenger",
    "nombre": "Mensajes de Messenger",
-   "revisados": 283,
+   "revisados": 284,
    "estado": "ok",
    "nota": null
   },
@@ -1051,45 +1051,29 @@ window.ALERTAS_DATA = {
    "url": "https://www.facebook.com/reel/2532981323880740/?comment_id=1094202123445067",
    "respondida": false,
    "oculto": false
-  },
-  {
-   "id": "fbc_993812133405623_1755375785733833",
-   "tipo": "comentario",
-   "red": "facebook",
-   "pagina_key": "beth",
-   "pagina": "Ser Humano Beth",
-   "pagina_id": "101140822565542",
-   "fecha": "2026-09-27T21:30:49+0000",
-   "texto": "Cuál sonido puro cuento",
-   "categoria": "Fraude o engaño",
-   "nivel": "alta",
-   "origen": "anuncio",
-   "url": "https://www.facebook.com/reel/1395212242659304/?comment_id=1755375785733833",
-   "respondida": false,
-   "oculto": false
   }
  ],
  "atendidas": {
   "7": {
    "respondidas": 2,
-   "ocultas": 14
+   "ocultas": 16
   },
   "30": {
    "respondidas": 7,
-   "ocultas": 145
+   "ocultas": 146
   },
   "60": {
    "respondidas": 17,
-   "ocultas": 318
+   "ocultas": 320
   },
   "90": {
    "respondidas": 38,
-   "ocultas": 473
+   "ocultas": 475
   }
  },
  "atendidas_30d": {
   "respondidas": 7,
-  "ocultas": 145
+  "ocultas": 146
  },
  "chats_sin_leer": [
   {
@@ -1104,7 +1088,7 @@ window.ALERTAS_DATA = {
    "pagina_key": "mexico",
    "pagina": "Equilibrio Total México",
    "no_leidos": 7,
-   "no_leidos_24h": 1,
+   "no_leidos_24h": 0,
    "mas_antiguo": "2026-12-11T01:42:46+0000",
    "url": "https://business.facebook.com/latest/inbox/all?asset_id=1090445990823612"
   },
@@ -1112,7 +1096,7 @@ window.ALERTAS_DATA = {
    "pagina_key": "equilibrio_total",
    "pagina": "Equilibrio Total",
    "no_leidos": 19,
-   "no_leidos_24h": 6,
+   "no_leidos_24h": 5,
    "mas_antiguo": "2026-12-17T22:25:02+0000",
    "url": "https://business.facebook.com/latest/inbox/all?asset_id=103426168998997"
   },
@@ -1128,15 +1112,15 @@ window.ALERTAS_DATA = {
    "pagina_key": "cuautla",
    "pagina": "Equilibrio Total Cuautla",
    "no_leidos": 3,
-   "no_leidos_24h": 1,
+   "no_leidos_24h": 0,
    "mas_antiguo": "2026-12-23T01:41:42+0000",
    "url": "https://business.facebook.com/latest/inbox/all?asset_id=372206735965326"
   },
   {
    "pagina_key": "autonomia",
    "pagina": "Autonomía con Sentido",
-   "no_leidos": 7,
-   "no_leidos_24h": 1,
+   "no_leidos": 9,
+   "no_leidos_24h": 3,
    "mas_antiguo": "2026-12-23T19:53:05+0000",
    "url": "https://business.facebook.com/latest/inbox/all?asset_id=930200630167541"
   },
