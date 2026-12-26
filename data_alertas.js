@@ -1,5 +1,5 @@
 window.ALERTAS_DATA = {
- "generado": "2026-12-26 16:13",
+ "generado": "2026-12-26 17:14",
  "ventanas": {
   "comentarios_dias": 90,
   "mensajes_dias": 90,
@@ -15,7 +15,7 @@ window.ALERTAS_DATA = {
   {
    "clave": "fb_comentarios",
    "nombre": "Comentarios de Facebook",
-   "revisados": 11809,
+   "revisados": 11829,
    "estado": "parcial",
    "nota": "Faltó tiempo para 35 publicaciones con comentarios nuevos: se leen en la siguiente actualización"
   },
@@ -24,7 +24,7 @@ window.ALERTAS_DATA = {
    "nombre": "Comentarios de Instagram",
    "revisados": 399,
    "estado": "parcial",
-   "nota": "Faltó tiempo para 15 publicaciones con comentarios nuevos: se leen en la siguiente actualización"
+   "nota": "Faltó tiempo para 16 publicaciones con comentarios nuevos: se leen en la siguiente actualización"
   },
   {
    "clave": "fb_resenas",
@@ -36,7 +36,7 @@ window.ALERTAS_DATA = {
   {
    "clave": "messenger",
    "nombre": "Mensajes de Messenger",
-   "revisados": 284,
+   "revisados": 285,
    "estado": "ok",
    "nota": null
   },
@@ -49,6 +49,86 @@ window.ALERTAS_DATA = {
   }
  ],
  "alertas": [
+  {
+   "id": "fbc_122228801786373437_4814051275479882",
+   "tipo": "comentario",
+   "red": "facebook",
+   "pagina_key": "tepeyac",
+   "pagina": "Equilibrio Total Tepeyac",
+   "pagina_id": "369505499570832",
+   "fecha": "2026-12-26T22:48:40+0000",
+   "texto": "Lamentablemente, no puedo decir que es recomendable ya que te hacen pagar las secciones por adelantado y si por algún motivo ya no las puedes tomar se niegan a devolver el dinero cada sesión cuesta 630 pesos y a mí me robaron lo de 4 sesiones avisan de la gente enferma que como yo confía en ellos son unos ladrones",
+   "categoria": "Fraude o engaño",
+   "nivel": "alta",
+   "origen": "anuncio",
+   "url": "https://www.facebook.com/reel/1739137840460702/?comment_id=4814051275479882",
+   "respondida": false,
+   "oculto": false
+  },
+  {
+   "id": "fbc_122228801786373437_1067823089535759",
+   "tipo": "comentario",
+   "red": "facebook",
+   "pagina_key": "tepeyac",
+   "pagina": "Equilibrio Total Tepeyac",
+   "pagina_id": "369505499570832",
+   "fecha": "2026-12-26T22:48:25+0000",
+   "texto": "Lamentablemente, no puedo decir que es recomendable ya que te hacen pagar las secciones por adelantado y si por algún motivo ya no las puedes tomar se niegan a devolver el dinero cada sesión cuesta 630 pesos y a mí me robaron lo de 4 sesiones avisan de la gente enferma que como yo confía en ellos son unos ladrones",
+   "categoria": "Fraude o engaño",
+   "nivel": "alta",
+   "origen": "anuncio",
+   "url": "https://www.facebook.com/reel/1739137840460702/?comment_id=1067823089535759",
+   "respondida": false,
+   "oculto": false
+  },
+  {
+   "id": "fbc_122121740769335379_4551310538415635",
+   "tipo": "comentario",
+   "red": "facebook",
+   "pagina_key": "mexico",
+   "pagina": "Equilibrio Total México",
+   "pagina_id": "1090445990823612",
+   "fecha": "2026-12-26T22:43:04+0000",
+   "texto": "Lamentablemente, no puedo decir que es recomendable ya que te hacen pagar las secciones por adelantado y si por algún motivo ya no las puedes tomar se niegan a devolver el dinero cada sesión cuesta 630 pesos y a mí me robaron lo de 4 sesiones avisan de la gente enferma que como yo confía en ellos son unos ladrones",
+   "categoria": "Fraude o engaño",
+   "nivel": "alta",
+   "origen": "anuncio",
+   "url": "https://www.facebook.com/reel/1084817747886485/?comment_id=4551310538415635",
+   "respondida": false,
+   "oculto": false
+  },
+  {
+   "id": "fbc_122120503299335379_1696399545093322",
+   "tipo": "comentario",
+   "red": "facebook",
+   "pagina_key": "mexico",
+   "pagina": "Equilibrio Total México",
+   "pagina_id": "1090445990823612",
+   "fecha": "2026-12-26T22:42:21+0000",
+   "texto": "Lamentablemente, no puedo decir que es recomendable ya que te hacen pagar las secciones por adelantado y si por algún motivo ya no las puedes tomar se niegan a devolver el dinero cada sesión cuesta 630 pesos y a mí me robaron lo de 4 sesiones avisan de la gente enferma que como yo confía en ellos son unos ladrones",
+   "categoria": "Fraude o engaño",
+   "nivel": "alta",
+   "origen": "anuncio",
+   "url": "https://www.facebook.com/reel/1667800944845291/?comment_id=1696399545093322",
+   "respondida": false,
+   "oculto": false
+  },
+  {
+   "id": "fbc_122120503299335379_1187527854181283",
+   "tipo": "comentario",
+   "red": "facebook",
+   "pagina_key": "mexico",
+   "pagina": "Equilibrio Total México",
+   "pagina_id": "1090445990823612",
+   "fecha": "2026-12-26T22:42:09+0000",
+   "texto": "Lamentablemente, no puedo decir que es recomendable ya que te hacen pagar las secciones por adelantado y si por algún motivo ya no las puedes tomar se niegan a devolver el dinero cada sesión cuesta 630 pesos y a mí me robaron lo de 4 sesiones avisan de la gente enferma que como yo confía en ellos son unos ladrones",
+   "categoria": "Fraude o engaño",
+   "nivel": "alta",
+   "origen": "anuncio",
+   "url": "https://www.facebook.com/reel/1667800944845291/?comment_id=1187527854181283",
+   "respondida": false,
+   "oculto": false
+  },
   {
    "id": "fbc_122232005384354647_2692640707849176",
    "tipo": "comentario",
@@ -1055,25 +1135,25 @@ window.ALERTAS_DATA = {
  ],
  "atendidas": {
   "7": {
-   "respondidas": 2,
-   "ocultas": 16
+   "respondidas": 3,
+   "ocultas": 31
   },
   "30": {
-   "respondidas": 7,
-   "ocultas": 146
+   "respondidas": 8,
+   "ocultas": 161
   },
   "60": {
-   "respondidas": 17,
-   "ocultas": 320
+   "respondidas": 18,
+   "ocultas": 335
   },
   "90": {
-   "respondidas": 38,
-   "ocultas": 475
+   "respondidas": 39,
+   "ocultas": 491
   }
  },
  "atendidas_30d": {
-  "respondidas": 7,
-  "ocultas": 146
+  "respondidas": 8,
+  "ocultas": 161
  },
  "chats_sin_leer": [
   {
@@ -1095,7 +1175,7 @@ window.ALERTAS_DATA = {
   {
    "pagina_key": "equilibrio_total",
    "pagina": "Equilibrio Total",
-   "no_leidos": 19,
+   "no_leidos": 20,
    "no_leidos_24h": 5,
    "mas_antiguo": "2026-12-17T22:25:02+0000",
    "url": "https://business.facebook.com/latest/inbox/all?asset_id=103426168998997"
