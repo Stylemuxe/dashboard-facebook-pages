@@ -1,5 +1,5 @@
 window.YOUTUBE_DATA = {
- "generado": "2026-12-26 17:14",
+ "generado": "2026-12-26 18:15",
  "canales": {
   "equilibrio_total": {
    "nombre": "Equilibrio Total MX",
@@ -8,7 +8,7 @@ window.YOUTUBE_DATA = {
    "thumbnail": "https://yt3.ggpht.com/wKUE9loVkrO5_K-ejsPCVbx0hvdjg1fh5HPUv4jiFIuOrtCRahq1cFJgJVS26k3ycu5BaK3VGg=s240-c-k-c0x00ffffff-no-rj",
    "seguidores": 8580,
    "vistas_totales": 2113915,
-   "video_count": 142,
+   "video_count": 143,
    "historial_seguidores": [
     {
      "fecha": "2026-08-17",
@@ -648,6 +648,16 @@ window.YOUTUBE_DATA = {
    ],
    "videos": [
     {
+     "id": "hXrksHT8POw",
+     "titulo": "¿Sabías que tu cabeza puede generar una carga de hasta 27 kilos sobre tu cuello al inclinarla? 😱",
+     "fecha": "2026-12-27T00:00:26Z",
+     "miniatura": "https://i.ytimg.com/vi/hXrksHT8POw/mqdefault.jpg",
+     "url": "https://www.youtube.com/watch?v=hXrksHT8POw",
+     "vistas": 29,
+     "likes": 0,
+     "comentarios": 0
+    },
+    {
      "id": "lyuLsp4NVhQ",
      "titulo": "¡Fortalece tus piernas sin salir de casa! 💙🪑",
      "fecha": "2026-12-26T18:00:26Z",
@@ -673,7 +683,7 @@ window.YOUTUBE_DATA = {
      "fecha": "2026-12-25T18:00:27Z",
      "miniatura": "https://i.ytimg.com/vi/LwPxldTRctk/mqdefault.jpg",
      "url": "https://www.youtube.com/watch?v=LwPxldTRctk",
-     "vistas": 980,
+     "vistas": 981,
      "likes": 17,
      "comentarios": 0
     },
@@ -703,7 +713,7 @@ window.YOUTUBE_DATA = {
      "fecha": "2026-12-24T01:09:53Z",
      "miniatura": "https://i.ytimg.com/vi/dd0QgO5r4UU/mqdefault.jpg",
      "url": "https://www.youtube.com/watch?v=dd0QgO5r4UU",
-     "vistas": 7917,
+     "vistas": 7933,
      "likes": 60,
      "comentarios": 0
     },
@@ -803,7 +813,7 @@ window.YOUTUBE_DATA = {
      "fecha": "2026-12-15T14:00:07Z",
      "miniatura": "https://i.ytimg.com/vi/XFPwIca6Sjs/mqdefault.jpg",
      "url": "https://www.youtube.com/watch?v=XFPwIca6Sjs",
-     "vistas": 204,
+     "vistas": 200,
      "likes": 1,
      "comentarios": 0
     },
@@ -813,7 +823,7 @@ window.YOUTUBE_DATA = {
      "fecha": "2026-12-15T04:00:37Z",
      "miniatura": "https://i.ytimg.com/vi/cvcMyE0djng/mqdefault.jpg",
      "url": "https://www.youtube.com/watch?v=cvcMyE0djng",
-     "vistas": 1049,
+     "vistas": 1039,
      "likes": 16,
      "comentarios": 0
     },
@@ -823,7 +833,7 @@ window.YOUTUBE_DATA = {
      "fecha": "2026-12-14T21:32:38Z",
      "miniatura": "https://i.ytimg.com/vi/NiAERPKuvYc/mqdefault.jpg",
      "url": "https://www.youtube.com/watch?v=NiAERPKuvYc",
-     "vistas": 1295,
+     "vistas": 1293,
      "likes": 30,
      "comentarios": 0
     },
@@ -833,19 +843,9 @@ window.YOUTUBE_DATA = {
      "fecha": "2026-12-14T17:30:00Z",
      "miniatura": "https://i.ytimg.com/vi/KrabNMRnN0E/mqdefault.jpg",
      "url": "https://www.youtube.com/watch?v=KrabNMRnN0E",
-     "vistas": 118,
+     "vistas": 116,
      "likes": 2,
      "comentarios": 1
-    },
-    {
-     "id": "aua8Mz7qJrA",
-     "titulo": "RELAJA TU ESPALDA Y HOMBROS | 15 minutos de movilidad suave en casa | Día 9/10",
-     "fecha": "2026-12-14T17:29:30Z",
-     "miniatura": "https://i.ytimg.com/vi/aua8Mz7qJrA/mqdefault.jpg",
-     "url": "https://www.youtube.com/watch?v=aua8Mz7qJrA",
-     "vistas": 46,
-     "likes": 1,
-     "comentarios": 0
     }
    ]
   }
