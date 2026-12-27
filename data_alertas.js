@@ -1,5 +1,5 @@
 window.ALERTAS_DATA = {
- "generado": "2026-12-27 15:13",
+ "generado": "2026-12-27 16:13",
  "ventanas": {
   "comentarios_dias": 90,
   "mensajes_dias": 90,
@@ -17,7 +17,7 @@ window.ALERTAS_DATA = {
    "nombre": "Comentarios de Facebook",
    "revisados": 11836,
    "estado": "parcial",
-   "nota": "Faltó tiempo para 42 publicaciones con comentarios nuevos: se leen en la siguiente actualización"
+   "nota": "Faltó tiempo para 44 publicaciones con comentarios nuevos: se leen en la siguiente actualización"
   },
   {
    "clave": "ig_comentarios",
@@ -49,22 +49,6 @@ window.ALERTAS_DATA = {
   }
  ],
  "alertas": [
-  {
-   "id": "fbc_122164633161112657_1698617598426339",
-   "tipo": "comentario",
-   "red": "facebook",
-   "pagina_key": "autonomia",
-   "pagina": "Autonomía con Sentido",
-   "pagina_id": "930200630167541",
-   "fecha": "2026-12-27T01:56:27+0000",
-   "texto": "K carisimo...está la casa del adulto mayor kn médicos y diferentes actividades y gratis",
-   "categoria": "Precio",
-   "nivel": "baja",
-   "origen": "anuncio",
-   "url": "https://www.facebook.com/reel/1891019458717827/?comment_id=1698617598426339",
-   "respondida": false,
-   "oculto": false
-  },
   {
    "id": "fbc_122228801786373437_4814051275479882",
    "tipo": "comentario",
@@ -1136,7 +1120,7 @@ window.ALERTAS_DATA = {
  "atendidas": {
   "7": {
    "respondidas": 3,
-   "ocultas": 33
+   "ocultas": 34
   },
   "30": {
    "respondidas": 8,
@@ -1144,11 +1128,11 @@ window.ALERTAS_DATA = {
   },
   "60": {
    "respondidas": 18,
-   "ocultas": 334
+   "ocultas": 335
   },
   "90": {
    "respondidas": 39,
-   "ocultas": 493
+   "ocultas": 494
   }
  },
  "atendidas_30d": {
@@ -1183,8 +1167,8 @@ window.ALERTAS_DATA = {
   {
    "pagina_key": "edomex",
    "pagina": "Equilibrio Total Edomex",
-   "no_leidos": 17,
-   "no_leidos_24h": 1,
+   "no_leidos": 18,
+   "no_leidos_24h": 2,
    "mas_antiguo": "2026-12-18T14:08:17+0000",
    "url": "https://business.facebook.com/latest/inbox/all?asset_id=110427318472531"
   },
@@ -1200,7 +1184,7 @@ window.ALERTAS_DATA = {
    "pagina_key": "autonomia",
    "pagina": "Autonomía con Sentido",
    "no_leidos": 9,
-   "no_leidos_24h": 2,
+   "no_leidos_24h": 1,
    "mas_antiguo": "2026-12-23T19:53:05+0000",
    "url": "https://business.facebook.com/latest/inbox/all?asset_id=930200630167541"
   },
