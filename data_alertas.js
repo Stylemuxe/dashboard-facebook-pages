@@ -1,5 +1,5 @@
 window.ALERTAS_DATA = {
- "generado": "2026-12-26 19:13",
+ "generado": "2026-12-26 20:14",
  "ventanas": {
   "comentarios_dias": 90,
   "mensajes_dias": 90,
@@ -15,14 +15,14 @@ window.ALERTAS_DATA = {
   {
    "clave": "fb_comentarios",
    "nombre": "Comentarios de Facebook",
-   "revisados": 11833,
+   "revisados": 11840,
    "estado": "parcial",
-   "nota": "Faltó tiempo para 26 publicaciones con comentarios nuevos: se leen en la siguiente actualización"
+   "nota": "Faltó tiempo para 40 publicaciones con comentarios nuevos: se leen en la siguiente actualización"
   },
   {
    "clave": "ig_comentarios",
    "nombre": "Comentarios de Instagram",
-   "revisados": 400,
+   "revisados": 401,
    "estado": "parcial",
    "nota": "Faltó tiempo para 16 publicaciones con comentarios nuevos: se leen en la siguiente actualización"
   },
@@ -50,18 +50,18 @@ window.ALERTAS_DATA = {
  ],
  "alertas": [
   {
-   "id": "msg_8d63059eb36f",
-   "tipo": "mensaje",
-   "red": "messenger",
-   "pagina_key": "equilibrio_total",
-   "pagina": "Equilibrio Total",
-   "pagina_id": "103426168998997",
-   "fecha": "2026-12-26T22:50:56+0000",
-   "texto": null,
-   "categoria": "Fraude o engaño",
-   "nivel": "alta",
-   "origen": null,
-   "url": "https://business.facebook.com/latest/inbox/all?asset_id=103426168998997",
+   "id": "fbc_122164633161112657_1698617598426339",
+   "tipo": "comentario",
+   "red": "facebook",
+   "pagina_key": "autonomia",
+   "pagina": "Autonomía con Sentido",
+   "pagina_id": "930200630167541",
+   "fecha": "2026-12-27T01:56:27+0000",
+   "texto": "K carisimo...está la casa del adulto mayor kn médicos y diferentes actividades y gratis",
+   "categoria": "Precio",
+   "nivel": "baja",
+   "origen": "anuncio",
+   "url": "https://www.facebook.com/reel/1891019458717827/?comment_id=1698617598426339",
    "respondida": false,
    "oculto": false
   },
@@ -1151,24 +1151,24 @@ window.ALERTAS_DATA = {
  ],
  "atendidas": {
   "7": {
-   "respondidas": 2,
+   "respondidas": 3,
    "ocultas": 31
   },
   "30": {
-   "respondidas": 7,
+   "respondidas": 8,
    "ocultas": 161
   },
   "60": {
-   "respondidas": 17,
+   "respondidas": 18,
    "ocultas": 333
   },
   "90": {
-   "respondidas": 38,
+   "respondidas": 39,
    "ocultas": 490
   }
  },
  "atendidas_30d": {
-  "respondidas": 7,
+  "respondidas": 8,
   "ocultas": 161
  },
  "chats_sin_leer": [
@@ -1199,8 +1199,8 @@ window.ALERTAS_DATA = {
   {
    "pagina_key": "edomex",
    "pagina": "Equilibrio Total Edomex",
-   "no_leidos": 16,
-   "no_leidos_24h": 4,
+   "no_leidos": 17,
+   "no_leidos_24h": 5,
    "mas_antiguo": "2026-12-18T14:08:17+0000",
    "url": "https://business.facebook.com/latest/inbox/all?asset_id=110427318472531"
   },
