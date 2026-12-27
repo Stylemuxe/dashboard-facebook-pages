@@ -38337,7 +38337,7 @@ window.FB_PAGES_DATA = {
             {
               "label": "Sábado",
               "posts": 7,
-              "engagement_prom": 59.0
+              "engagement_prom": 59.6
             },
             {
               "label": "Domingo",
@@ -38374,7 +38374,7 @@ window.FB_PAGES_DATA = {
             {
               "label": "Mediodía (11-14h)",
               "posts": 3,
-              "engagement_prom": 101.0
+              "engagement_prom": 102.3
             },
             {
               "label": "Tarde (14-18h)",
@@ -38402,7 +38402,7 @@ window.FB_PAGES_DATA = {
           {
             "label": "Otro / sin clasificar",
             "posts": 53,
-            "engagement_prom": 47.0
+            "engagement_prom": 47.1
           },
           {
             "label": "Educativo / Tips",
@@ -38434,7 +38434,7 @@ window.FB_PAGES_DATA = {
             "url": "https://www.instagram.com/reel/DhbDbftyEjW/",
             "reacciones": 237,
             "comentarios": 12,
-            "shares": 28,
+            "shares": 32,
             "clics": 0,
             "video_views": 9849,
             "alcance": 7800,
