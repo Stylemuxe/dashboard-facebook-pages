@@ -1,5 +1,5 @@
 window.ALERTAS_DATA = {
- "generado": "2026-12-27 11:21",
+ "generado": "2026-12-27 12:19",
  "ventanas": {
   "comentarios_dias": 90,
   "mensajes_dias": 90,
@@ -15,14 +15,14 @@ window.ALERTAS_DATA = {
   {
    "clave": "fb_comentarios",
    "nombre": "Comentarios de Facebook",
-   "revisados": 11845,
+   "revisados": 11844,
    "estado": "parcial",
-   "nota": "Faltó tiempo para 37 publicaciones con comentarios nuevos: se leen en la siguiente actualización"
+   "nota": "Faltó tiempo para 45 publicaciones con comentarios nuevos: se leen en la siguiente actualización"
   },
   {
    "clave": "ig_comentarios",
    "nombre": "Comentarios de Instagram",
-   "revisados": 414,
+   "revisados": 415,
    "estado": "parcial",
    "nota": "Faltó tiempo para 16 publicaciones con comentarios nuevos: se leen en la siguiente actualización"
   },
@@ -1131,22 +1131,6 @@ window.ALERTAS_DATA = {
    "url": "https://www.facebook.com/reel/2241215039946920/?comment_id=1663873739084896",
    "respondida": false,
    "oculto": false
-  },
-  {
-   "id": "fbc_1026390860147750_1094202123445067",
-   "tipo": "comentario",
-   "red": "facebook",
-   "pagina_key": "beth",
-   "pagina": "Ser Humano Beth",
-   "pagina_id": "101140822565542",
-   "fecha": "2026-09-28T17:11:28+0000",
-   "texto": "A mí no me gustó no me hicieron nada",
-   "categoria": "Resultado del tratamiento",
-   "nivel": "media",
-   "origen": "anuncio",
-   "url": "https://www.facebook.com/reel/2532981323880740/?comment_id=1094202123445067",
-   "respondida": false,
-   "oculto": false
   }
  ],
  "atendidas": {
@@ -1191,8 +1175,8 @@ window.ALERTAS_DATA = {
   {
    "pagina_key": "equilibrio_total",
    "pagina": "Equilibrio Total",
-   "no_leidos": 25,
-   "no_leidos_24h": 6,
+   "no_leidos": 26,
+   "no_leidos_24h": 7,
    "mas_antiguo": "2026-12-17T22:25:02+0000",
    "url": "https://business.facebook.com/latest/inbox/all?asset_id=103426168998997"
   },
@@ -1200,7 +1184,7 @@ window.ALERTAS_DATA = {
    "pagina_key": "edomex",
    "pagina": "Equilibrio Total Edomex",
    "no_leidos": 17,
-   "no_leidos_24h": 3,
+   "no_leidos_24h": 1,
    "mas_antiguo": "2026-12-18T14:08:17+0000",
    "url": "https://business.facebook.com/latest/inbox/all?asset_id=110427318472531"
   },
@@ -1224,7 +1208,7 @@ window.ALERTAS_DATA = {
    "pagina_key": "pachuca",
    "pagina": "Equilibrio Total Pachuca",
    "no_leidos": 6,
-   "no_leidos_24h": 3,
+   "no_leidos_24h": 2,
    "mas_antiguo": "2026-12-24T14:48:30+0000",
    "url": "https://business.facebook.com/latest/inbox/all?asset_id=340314712498666"
   }
