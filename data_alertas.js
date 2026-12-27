@@ -1,5 +1,5 @@
 window.ALERTAS_DATA = {
- "generado": "2026-12-26 18:15",
+ "generado": "2026-12-26 19:13",
  "ventanas": {
   "comentarios_dias": 90,
   "mensajes_dias": 90,
@@ -15,14 +15,14 @@ window.ALERTAS_DATA = {
   {
    "clave": "fb_comentarios",
    "nombre": "Comentarios de Facebook",
-   "revisados": 11831,
+   "revisados": 11833,
    "estado": "parcial",
-   "nota": "Faltó tiempo para 23 publicaciones con comentarios nuevos: se leen en la siguiente actualización"
+   "nota": "Faltó tiempo para 26 publicaciones con comentarios nuevos: se leen en la siguiente actualización"
   },
   {
    "clave": "ig_comentarios",
    "nombre": "Comentarios de Instagram",
-   "revisados": 399,
+   "revisados": 400,
    "estado": "parcial",
    "nota": "Faltó tiempo para 16 publicaciones con comentarios nuevos: se leen en la siguiente actualización"
   },
@@ -36,7 +36,7 @@ window.ALERTAS_DATA = {
   {
    "clave": "messenger",
    "nombre": "Mensajes de Messenger",
-   "revisados": 285,
+   "revisados": 286,
    "estado": "ok",
    "nota": null
   },
@@ -49,6 +49,22 @@ window.ALERTAS_DATA = {
   }
  ],
  "alertas": [
+  {
+   "id": "msg_8d63059eb36f",
+   "tipo": "mensaje",
+   "red": "messenger",
+   "pagina_key": "equilibrio_total",
+   "pagina": "Equilibrio Total",
+   "pagina_id": "103426168998997",
+   "fecha": "2026-12-26T22:50:56+0000",
+   "texto": null,
+   "categoria": "Fraude o engaño",
+   "nivel": "alta",
+   "origen": null,
+   "url": "https://business.facebook.com/latest/inbox/all?asset_id=103426168998997",
+   "respondida": false,
+   "oculto": false
+  },
   {
    "id": "fbc_122228801786373437_4814051275479882",
    "tipo": "comentario",
@@ -1135,24 +1151,24 @@ window.ALERTAS_DATA = {
  ],
  "atendidas": {
   "7": {
-   "respondidas": 3,
+   "respondidas": 2,
    "ocultas": 31
   },
   "30": {
-   "respondidas": 8,
+   "respondidas": 7,
    "ocultas": 161
   },
   "60": {
-   "respondidas": 18,
-   "ocultas": 334
+   "respondidas": 17,
+   "ocultas": 333
   },
   "90": {
-   "respondidas": 39,
+   "respondidas": 38,
    "ocultas": 490
   }
  },
  "atendidas_30d": {
-  "respondidas": 8,
+  "respondidas": 7,
   "ocultas": 161
  },
  "chats_sin_leer": [
@@ -1191,24 +1207,24 @@ window.ALERTAS_DATA = {
   {
    "pagina_key": "cuautla",
    "pagina": "Equilibrio Total Cuautla",
-   "no_leidos": 3,
-   "no_leidos_24h": 0,
+   "no_leidos": 4,
+   "no_leidos_24h": 1,
    "mas_antiguo": "2026-12-23T01:41:42+0000",
    "url": "https://business.facebook.com/latest/inbox/all?asset_id=372206735965326"
   },
   {
    "pagina_key": "autonomia",
    "pagina": "Autonomía con Sentido",
-   "no_leidos": 9,
-   "no_leidos_24h": 3,
+   "no_leidos": 10,
+   "no_leidos_24h": 4,
    "mas_antiguo": "2026-12-23T19:53:05+0000",
    "url": "https://business.facebook.com/latest/inbox/all?asset_id=930200630167541"
   },
   {
    "pagina_key": "pachuca",
    "pagina": "Equilibrio Total Pachuca",
-   "no_leidos": 5,
-   "no_leidos_24h": 3,
+   "no_leidos": 6,
+   "no_leidos_24h": 4,
    "mas_antiguo": "2026-12-24T14:48:30+0000",
    "url": "https://business.facebook.com/latest/inbox/all?asset_id=340314712498666"
   }
