@@ -1,5 +1,5 @@
 window.YOUTUBE_DATA = {
- "generado": "2026-12-27 13:14",
+ "generado": "2026-12-27 14:13",
  "canales": {
   "equilibrio_total": {
    "nombre": "Equilibrio Total MX",
@@ -8,7 +8,7 @@ window.YOUTUBE_DATA = {
    "thumbnail": "https://yt3.ggpht.com/wKUE9loVkrO5_K-ejsPCVbx0hvdjg1fh5HPUv4jiFIuOrtCRahq1cFJgJVS26k3ycu5BaK3VGg=s240-c-k-c0x00ffffff-no-rj",
    "seguidores": 8580,
    "vistas_totales": 2117147,
-   "video_count": 143,
+   "video_count": 144,
    "historial_seguidores": [
     {
      "fecha": "2026-08-17",
@@ -653,6 +653,16 @@ window.YOUTUBE_DATA = {
    ],
    "videos": [
     {
+     "id": "oRdappnzH2o",
+     "titulo": "Se cancela la cita y se activa el modo recreativo. 😂🎱",
+     "fecha": "2026-12-27T20:00:14Z",
+     "miniatura": "https://i.ytimg.com/vi/oRdappnzH2o/mqdefault.jpg",
+     "url": "https://www.youtube.com/watch?v=oRdappnzH2o",
+     "vistas": 243,
+     "likes": 1,
+     "comentarios": 0
+    },
+    {
      "id": "hXrksHT8POw",
      "titulo": "¿Sabías que tu cabeza puede generar una carga de hasta 27 kilos sobre tu cuello al inclinarla? 😱",
      "fecha": "2026-12-27T00:00:26Z",
@@ -678,7 +688,7 @@ window.YOUTUBE_DATA = {
      "fecha": "2026-12-26T02:00:23Z",
      "miniatura": "https://i.ytimg.com/vi/4RznsLZMUP8/mqdefault.jpg",
      "url": "https://www.youtube.com/watch?v=4RznsLZMUP8",
-     "vistas": 1442,
+     "vistas": 1445,
      "likes": 16,
      "comentarios": 0
     },
@@ -688,7 +698,7 @@ window.YOUTUBE_DATA = {
      "fecha": "2026-12-25T18:00:27Z",
      "miniatura": "https://i.ytimg.com/vi/LwPxldTRctk/mqdefault.jpg",
      "url": "https://www.youtube.com/watch?v=LwPxldTRctk",
-     "vistas": 1022,
+     "vistas": 1024,
      "likes": 18,
      "comentarios": 0
     },
@@ -698,7 +708,7 @@ window.YOUTUBE_DATA = {
      "fecha": "2026-12-25T01:00:30Z",
      "miniatura": "https://i.ytimg.com/vi/oap4XmIZIOU/mqdefault.jpg",
      "url": "https://www.youtube.com/watch?v=oap4XmIZIOU",
-     "vistas": 1187,
+     "vistas": 1188,
      "likes": 16,
      "comentarios": 0
     },
@@ -718,7 +728,7 @@ window.YOUTUBE_DATA = {
      "fecha": "2026-12-24T01:09:53Z",
      "miniatura": "https://i.ytimg.com/vi/dd0QgO5r4UU/mqdefault.jpg",
      "url": "https://www.youtube.com/watch?v=dd0QgO5r4UU",
-     "vistas": 7940,
+     "vistas": 7946,
      "likes": 61,
      "comentarios": 0
     },
@@ -728,8 +738,8 @@ window.YOUTUBE_DATA = {
      "fecha": "2026-12-24T01:09:06Z",
      "miniatura": "https://i.ytimg.com/vi/B2wG-ItkqHw/mqdefault.jpg",
      "url": "https://www.youtube.com/watch?v=B2wG-ItkqHw",
-     "vistas": 12315,
-     "likes": 104,
+     "vistas": 12362,
+     "likes": 105,
      "comentarios": 1
     },
     {
@@ -841,16 +851,6 @@ window.YOUTUBE_DATA = {
      "vistas": 1295,
      "likes": 30,
      "comentarios": 0
-    },
-    {
-     "id": "KrabNMRnN0E",
-     "titulo": "RODILLAS FUERTES | Ejercicios de fuerza y movilidad en casa | Día 10/10",
-     "fecha": "2026-12-14T17:30:00Z",
-     "miniatura": "https://i.ytimg.com/vi/KrabNMRnN0E/mqdefault.jpg",
-     "url": "https://www.youtube.com/watch?v=KrabNMRnN0E",
-     "vistas": 118,
-     "likes": 2,
-     "comentarios": 1
     }
    ]
   }
