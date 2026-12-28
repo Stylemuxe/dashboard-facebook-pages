@@ -1,5 +1,5 @@
 window.ALERTAS_DATA = {
- "generado": "2026-12-27 23:13",
+ "generado": "2026-12-28 00:13",
  "ventanas": {
   "comentarios_dias": 90,
   "mensajes_dias": 90,
@@ -15,9 +15,9 @@ window.ALERTAS_DATA = {
   {
    "clave": "fb_comentarios",
    "nombre": "Comentarios de Facebook",
-   "revisados": 11796,
+   "revisados": 11794,
    "estado": "parcial",
-   "nota": "Faltó tiempo para 48 publicaciones con comentarios nuevos: se leen en la siguiente actualización"
+   "nota": "Faltó tiempo para 32 publicaciones con comentarios nuevos: se leen en la siguiente actualización"
   },
   {
    "clave": "ig_comentarios",
@@ -36,7 +36,7 @@ window.ALERTAS_DATA = {
   {
    "clave": "messenger",
    "nombre": "Mensajes de Messenger",
-   "revisados": 292,
+   "revisados": 293,
    "estado": "ok",
    "nota": null
   },
@@ -1195,6 +1195,14 @@ window.ALERTAS_DATA = {
    "no_leidos_24h": 0,
    "mas_antiguo": "2026-12-24T14:48:30+0000",
    "url": "https://business.facebook.com/latest/inbox/all?asset_id=340314712498666"
+  },
+  {
+   "pagina_key": "pachuca_2",
+   "pagina": "Equilibrio Total Pachuca (2)",
+   "no_leidos": 1,
+   "no_leidos_24h": 1,
+   "mas_antiguo": "2026-12-28T05:32:44+0000",
+   "url": "https://business.facebook.com/latest/inbox/all?asset_id=369766772880190"
   }
  ]
 };
