@@ -1,5 +1,5 @@
 window.ALERTAS_DATA = {
- "generado": "2026-12-28 06:13",
+ "generado": "2026-12-28 07:15",
  "ventanas": {
   "comentarios_dias": 90,
   "mensajes_dias": 90,
@@ -15,9 +15,9 @@ window.ALERTAS_DATA = {
   {
    "clave": "fb_comentarios",
    "nombre": "Comentarios de Facebook",
-   "revisados": 11767,
+   "revisados": 11768,
    "estado": "parcial",
-   "nota": "Faltó tiempo para 44 publicaciones con comentarios nuevos: se leen en la siguiente actualización"
+   "nota": "Faltó tiempo para 48 publicaciones con comentarios nuevos: se leen en la siguiente actualización"
   },
   {
    "clave": "ig_comentarios",
@@ -1099,28 +1099,12 @@ window.ALERTAS_DATA = {
    "url": "https://www.facebook.com/reel/2077380936506525/?comment_id=1805097207289369",
    "respondida": false,
    "oculto": false
-  },
-  {
-   "id": "fbc_122149396077112657_1663873739084896",
-   "tipo": "comentario",
-   "red": "facebook",
-   "pagina_key": "autonomia",
-   "pagina": "Autonomía con Sentido",
-   "pagina_id": "930200630167541",
-   "fecha": "2026-09-29T12:24:41+0000",
-   "texto": "Muy caro para ser para personas de la tercera edad",
-   "categoria": "Precio",
-   "nivel": "baja",
-   "origen": "anuncio",
-   "url": "https://www.facebook.com/reel/2241215039946920/?comment_id=1663873739084896",
-   "respondida": false,
-   "oculto": false
   }
  ],
  "atendidas": {
   "7": {
    "respondidas": 2,
-   "ocultas": 34
+   "ocultas": 33
   },
   "30": {
    "respondidas": 8,
