@@ -1,5 +1,5 @@
 window.YOUTUBE_DATA = {
- "generado": "2026-12-27 20:13",
+ "generado": "2026-12-27 21:13",
  "canales": {
   "equilibrio_total": {
    "nombre": "Equilibrio Total MX",
@@ -8,7 +8,7 @@ window.YOUTUBE_DATA = {
    "thumbnail": "https://yt3.ggpht.com/wKUE9loVkrO5_K-ejsPCVbx0hvdjg1fh5HPUv4jiFIuOrtCRahq1cFJgJVS26k3ycu5BaK3VGg=s240-c-k-c0x00ffffff-no-rj",
    "seguidores": 8590,
    "vistas_totales": 2117147,
-   "video_count": 144,
+   "video_count": 145,
    "historial_seguidores": [
     {
      "fecha": "2026-08-17",
@@ -653,6 +653,16 @@ window.YOUTUBE_DATA = {
    ],
    "videos": [
     {
+     "id": "Yq4N8R-hj4U",
+     "titulo": "¡Dale movimiento a tus articulaciones! 💙",
+     "fecha": "2026-12-28T03:00:18Z",
+     "miniatura": "https://i.ytimg.com/vi/Yq4N8R-hj4U/mqdefault.jpg",
+     "url": "https://www.youtube.com/watch?v=Yq4N8R-hj4U",
+     "vistas": 146,
+     "likes": 0,
+     "comentarios": 0
+    },
+    {
      "id": "oRdappnzH2o",
      "titulo": "Se cancela la cita y se activa el modo recreativo. 😂🎱",
      "fecha": "2026-12-27T20:00:14Z",
@@ -678,7 +688,7 @@ window.YOUTUBE_DATA = {
      "fecha": "2026-12-26T18:00:26Z",
      "miniatura": "https://i.ytimg.com/vi/lyuLsp4NVhQ/mqdefault.jpg",
      "url": "https://www.youtube.com/watch?v=lyuLsp4NVhQ",
-     "vistas": 21,
+     "vistas": 23,
      "likes": 0,
      "comentarios": 0
     },
@@ -688,8 +698,8 @@ window.YOUTUBE_DATA = {
      "fecha": "2026-12-26T02:00:23Z",
      "miniatura": "https://i.ytimg.com/vi/4RznsLZMUP8/mqdefault.jpg",
      "url": "https://www.youtube.com/watch?v=4RznsLZMUP8",
-     "vistas": 1453,
-     "likes": 16,
+     "vistas": 1460,
+     "likes": 17,
      "comentarios": 0
     },
     {
@@ -738,7 +748,7 @@ window.YOUTUBE_DATA = {
      "fecha": "2026-12-24T01:09:06Z",
      "miniatura": "https://i.ytimg.com/vi/B2wG-ItkqHw/mqdefault.jpg",
      "url": "https://www.youtube.com/watch?v=B2wG-ItkqHw",
-     "vistas": 12489,
+     "vistas": 12505,
      "likes": 105,
      "comentarios": 1
     },
@@ -840,16 +850,6 @@ window.YOUTUBE_DATA = {
      "url": "https://www.youtube.com/watch?v=cvcMyE0djng",
      "vistas": 1049,
      "likes": 16,
-     "comentarios": 0
-    },
-    {
-     "id": "NiAERPKuvYc",
-     "titulo": "A veces, dejar de salir a caminar significa mucho más que dejar de hacer ejercicio.",
-     "fecha": "2026-12-14T21:32:38Z",
-     "miniatura": "https://i.ytimg.com/vi/NiAERPKuvYc/mqdefault.jpg",
-     "url": "https://www.youtube.com/watch?v=NiAERPKuvYc",
-     "vistas": 1295,
-     "likes": 30,
      "comentarios": 0
     }
    ]
