@@ -1,5 +1,5 @@
 window.ALERTAS_DATA = {
- "generado": "2026-12-28 09:20",
+ "generado": "2026-12-28 09:38",
  "ventanas": {
   "comentarios_dias": 90,
   "mensajes_dias": 90,
@@ -15,9 +15,9 @@ window.ALERTAS_DATA = {
   {
    "clave": "fb_comentarios",
    "nombre": "Comentarios de Facebook",
-   "revisados": 11730,
+   "revisados": 11731,
    "estado": "parcial",
-   "nota": "Faltó tiempo para 40 publicaciones con comentarios nuevos: se leen en la siguiente actualización"
+   "nota": "Faltó tiempo para 42 publicaciones con comentarios nuevos: se leen en la siguiente actualización"
   },
   {
    "clave": "ig_comentarios",
@@ -36,7 +36,7 @@ window.ALERTAS_DATA = {
   {
    "clave": "messenger",
    "nombre": "Mensajes de Messenger",
-   "revisados": 290,
+   "revisados": 288,
    "estado": "ok",
    "nota": null
   },
@@ -1112,7 +1112,7 @@ window.ALERTAS_DATA = {
   },
   "60": {
    "respondidas": 18,
-   "ocultas": 334
+   "ocultas": 333
   },
   "90": {
    "respondidas": 39,
@@ -1167,7 +1167,7 @@ window.ALERTAS_DATA = {
   {
    "pagina_key": "autonomia",
    "pagina": "Autonomía con Sentido",
-   "no_leidos": 7,
+   "no_leidos": 5,
    "no_leidos_24h": 1,
    "mas_antiguo": "2026-12-23T19:53:05+0000",
    "url": "https://business.facebook.com/latest/inbox/all?asset_id=930200630167541"
