@@ -1,5 +1,5 @@
 window.ALERTAS_DATA = {
- "generado": "2026-12-29 10:15",
+ "generado": "2026-12-29 11:13",
  "ventanas": {
   "comentarios_dias": 90,
   "mensajes_dias": 90,
@@ -15,14 +15,14 @@ window.ALERTAS_DATA = {
   {
    "clave": "fb_comentarios",
    "nombre": "Comentarios de Facebook",
-   "revisados": 11557,
+   "revisados": 11535,
    "estado": "parcial",
-   "nota": "Faltó tiempo para 27 publicaciones con comentarios nuevos: se leen en la siguiente actualización"
+   "nota": "Faltó tiempo para 46 publicaciones con comentarios nuevos: se leen en la siguiente actualización"
   },
   {
    "clave": "ig_comentarios",
    "nombre": "Comentarios de Instagram",
-   "revisados": 431,
+   "revisados": 434,
    "estado": "parcial",
    "nota": "Faltó tiempo para 15 publicaciones con comentarios nuevos: se leen en la siguiente actualización"
   },
@@ -78,38 +78,6 @@ window.ALERTAS_DATA = {
    "nivel": "media",
    "origen": "anuncio",
    "url": "https://www.facebook.com/reel/1424686453076075/?comment_id=1670079854329594",
-   "respondida": false,
-   "oculto": false
-  },
-  {
-   "id": "fbc_122228801786373437_4814051275479882",
-   "tipo": "comentario",
-   "red": "facebook",
-   "pagina_key": "tepeyac",
-   "pagina": "Equilibrio Total Tepeyac",
-   "pagina_id": "369505499570832",
-   "fecha": "2026-12-26T22:48:40+0000",
-   "texto": "Lamentablemente, no puedo decir que es recomendable ya que te hacen pagar las secciones por adelantado y si por algún motivo ya no las puedes tomar se niegan a devolver el dinero cada sesión cuesta 630 pesos y a mí me robaron lo de 4 sesiones avisan de la gente enferma que como yo confía en ellos son unos ladrones",
-   "categoria": "Fraude o engaño",
-   "nivel": "alta",
-   "origen": "anuncio",
-   "url": "https://www.facebook.com/reel/1739137840460702/?comment_id=4814051275479882",
-   "respondida": false,
-   "oculto": false
-  },
-  {
-   "id": "fbc_122228801786373437_1067823089535759",
-   "tipo": "comentario",
-   "red": "facebook",
-   "pagina_key": "tepeyac",
-   "pagina": "Equilibrio Total Tepeyac",
-   "pagina_id": "369505499570832",
-   "fecha": "2026-12-26T22:48:25+0000",
-   "texto": "Lamentablemente, no puedo decir que es recomendable ya que te hacen pagar las secciones por adelantado y si por algún motivo ya no las puedes tomar se niegan a devolver el dinero cada sesión cuesta 630 pesos y a mí me robaron lo de 4 sesiones avisan de la gente enferma que como yo confía en ellos son unos ladrones",
-   "categoria": "Fraude o engaño",
-   "nivel": "alta",
-   "origen": "anuncio",
-   "url": "https://www.facebook.com/reel/1739137840460702/?comment_id=1067823089535759",
    "respondida": false,
    "oculto": false
   },
@@ -1199,8 +1167,8 @@ window.ALERTAS_DATA = {
   {
    "pagina_key": "autonomia",
    "pagina": "Autonomía con Sentido",
-   "no_leidos": 5,
-   "no_leidos_24h": 1,
+   "no_leidos": 6,
+   "no_leidos_24h": 2,
    "mas_antiguo": "2026-12-23T19:53:05+0000",
    "url": "https://business.facebook.com/latest/inbox/all?asset_id=930200630167541"
   },
