@@ -1,5 +1,5 @@
 window.ALERTAS_DATA = {
- "generado": "2026-12-29 09:38",
+ "generado": "2026-12-29 10:15",
  "ventanas": {
   "comentarios_dias": 90,
   "mensajes_dias": 90,
@@ -17,7 +17,7 @@ window.ALERTAS_DATA = {
    "nombre": "Comentarios de Facebook",
    "revisados": 11557,
    "estado": "parcial",
-   "nota": "Faltó tiempo para 47 publicaciones con comentarios nuevos: se leen en la siguiente actualización"
+   "nota": "Faltó tiempo para 27 publicaciones con comentarios nuevos: se leen en la siguiente actualización"
   },
   {
    "clave": "ig_comentarios",
@@ -29,14 +29,14 @@ window.ALERTAS_DATA = {
   {
    "clave": "fb_resenas",
    "nombre": "Reseñas de Facebook",
-   "revisados": 1,
+   "revisados": 2,
    "estado": "ok",
    "nota": null
   },
   {
    "clave": "messenger",
    "nombre": "Mensajes de Messenger",
-   "revisados": 231,
+   "revisados": 230,
    "estado": "ok",
    "nota": null
   },
@@ -49,6 +49,22 @@ window.ALERTAS_DATA = {
   }
  ],
  "alertas": [
+  {
+   "id": "fbr_4237295609734866",
+   "tipo": "resena",
+   "red": "facebook",
+   "pagina_key": "tepeyac",
+   "pagina": "Equilibrio Total Tepeyac",
+   "pagina_id": "369505499570832",
+   "fecha": "2026-12-29T15:59:17+0000",
+   "texto": "no dan la atención q mencionan",
+   "categoria": "Reseña negativa",
+   "nivel": "media",
+   "origen": null,
+   "url": "https://www.facebook.com/369505499570832/reviews",
+   "respondida": false,
+   "oculto": false
+  },
   {
    "id": "fbc_1169329969187171_1670079854329594",
    "tipo": "comentario",
@@ -1183,8 +1199,8 @@ window.ALERTAS_DATA = {
   {
    "pagina_key": "autonomia",
    "pagina": "Autonomía con Sentido",
-   "no_leidos": 7,
-   "no_leidos_24h": 4,
+   "no_leidos": 5,
+   "no_leidos_24h": 1,
    "mas_antiguo": "2026-12-23T19:53:05+0000",
    "url": "https://business.facebook.com/latest/inbox/all?asset_id=930200630167541"
   },
