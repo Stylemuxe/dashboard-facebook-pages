@@ -1,5 +1,5 @@
 window.ALERTAS_DATA = {
- "generado": "2026-12-29 13:16",
+ "generado": "2026-12-29 14:13",
  "ventanas": {
   "comentarios_dias": 90,
   "mensajes_dias": 90,
@@ -15,14 +15,14 @@ window.ALERTAS_DATA = {
   {
    "clave": "fb_comentarios",
    "nombre": "Comentarios de Facebook",
-   "revisados": 11512,
+   "revisados": 11482,
    "estado": "parcial",
-   "nota": "Faltó tiempo para 27 publicaciones con comentarios nuevos: se leen en la siguiente actualización"
+   "nota": "Faltó tiempo para 49 publicaciones con comentarios nuevos: se leen en la siguiente actualización"
   },
   {
    "clave": "ig_comentarios",
    "nombre": "Comentarios de Instagram",
-   "revisados": 438,
+   "revisados": 439,
    "estado": "parcial",
    "nota": "Faltó tiempo para 15 publicaciones con comentarios nuevos: se leen en la siguiente actualización"
   },
@@ -36,7 +36,7 @@ window.ALERTAS_DATA = {
   {
    "clave": "messenger",
    "nombre": "Mensajes de Messenger",
-   "revisados": 224,
+   "revisados": 221,
    "estado": "ok",
    "nota": null
   },
@@ -1104,7 +1104,7 @@ window.ALERTAS_DATA = {
  "atendidas": {
   "7": {
    "respondidas": 2,
-   "ocultas": 33
+   "ocultas": 32
   },
   "30": {
    "respondidas": 8,
@@ -1115,7 +1115,7 @@ window.ALERTAS_DATA = {
    "ocultas": 333
   },
   "90": {
-   "respondidas": 39,
+   "respondidas": 38,
    "ocultas": 495
   }
  },
@@ -1144,7 +1144,7 @@ window.ALERTAS_DATA = {
    "pagina_key": "equilibrio_total",
    "pagina": "Equilibrio Total",
    "no_leidos": 37,
-   "no_leidos_24h": 7,
+   "no_leidos_24h": 5,
    "mas_antiguo": "2026-12-17T22:25:02+0000",
    "url": "https://business.facebook.com/latest/inbox/all?asset_id=103426168998997"
   },
