@@ -1,5 +1,5 @@
 window.ALERTAS_DATA = {
- "generado": "2026-12-29 11:13",
+ "generado": "2026-12-29 12:14",
  "ventanas": {
   "comentarios_dias": 90,
   "mensajes_dias": 90,
@@ -15,14 +15,14 @@ window.ALERTAS_DATA = {
   {
    "clave": "fb_comentarios",
    "nombre": "Comentarios de Facebook",
-   "revisados": 11535,
+   "revisados": 11541,
    "estado": "parcial",
-   "nota": "Faltó tiempo para 46 publicaciones con comentarios nuevos: se leen en la siguiente actualización"
+   "nota": "Faltó tiempo para 48 publicaciones con comentarios nuevos: se leen en la siguiente actualización"
   },
   {
    "clave": "ig_comentarios",
    "nombre": "Comentarios de Instagram",
-   "revisados": 434,
+   "revisados": 437,
    "estado": "parcial",
    "nota": "Faltó tiempo para 15 publicaciones con comentarios nuevos: se leen en la siguiente actualización"
   },
@@ -36,7 +36,7 @@ window.ALERTAS_DATA = {
   {
    "clave": "messenger",
    "nombre": "Mensajes de Messenger",
-   "revisados": 230,
+   "revisados": 227,
    "estado": "ok",
    "nota": null
   },
@@ -1152,7 +1152,7 @@ window.ALERTAS_DATA = {
    "pagina_key": "edomex",
    "pagina": "Equilibrio Total Edomex",
    "no_leidos": 23,
-   "no_leidos_24h": 3,
+   "no_leidos_24h": 2,
    "mas_antiguo": "2026-12-18T14:08:17+0000",
    "url": "https://business.facebook.com/latest/inbox/all?asset_id=110427318472531"
   },
@@ -1167,8 +1167,8 @@ window.ALERTAS_DATA = {
   {
    "pagina_key": "autonomia",
    "pagina": "Autonomía con Sentido",
-   "no_leidos": 6,
-   "no_leidos_24h": 2,
+   "no_leidos": 7,
+   "no_leidos_24h": 3,
    "mas_antiguo": "2026-12-23T19:53:05+0000",
    "url": "https://business.facebook.com/latest/inbox/all?asset_id=930200630167541"
   },
@@ -1187,6 +1187,14 @@ window.ALERTAS_DATA = {
    "no_leidos_24h": 0,
    "mas_antiguo": "2026-12-28T05:32:44+0000",
    "url": "https://business.facebook.com/latest/inbox/all?asset_id=369766772880190"
+  },
+  {
+   "pagina_key": "reclutamiento",
+   "pagina": "Reclutamiento Equilibrio Total",
+   "no_leidos": 1,
+   "no_leidos_24h": 1,
+   "mas_antiguo": "2026-12-29T17:37:46+0000",
+   "url": "https://business.facebook.com/latest/inbox/all?asset_id=180328660730418"
   }
  ]
 };
