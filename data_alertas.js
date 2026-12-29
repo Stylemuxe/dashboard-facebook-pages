@@ -1,5 +1,5 @@
 window.ALERTAS_DATA = {
- "generado": "2026-12-28 16:14",
+ "generado": "2026-12-28 23:57",
  "ventanas": {
   "comentarios_dias": 90,
   "mensajes_dias": 90,
@@ -15,14 +15,14 @@ window.ALERTAS_DATA = {
   {
    "clave": "fb_comentarios",
    "nombre": "Comentarios de Facebook",
-   "revisados": 11644,
+   "revisados": 11613,
    "estado": "parcial",
-   "nota": "Faltó tiempo para 30 publicaciones con comentarios nuevos: se leen en la siguiente actualización"
+   "nota": "Faltó tiempo para 27 publicaciones con comentarios nuevos: se leen en la siguiente actualización"
   },
   {
    "clave": "ig_comentarios",
    "nombre": "Comentarios de Instagram",
-   "revisados": 428,
+   "revisados": 432,
    "estado": "parcial",
    "nota": "Faltó tiempo para 15 publicaciones con comentarios nuevos: se leen en la siguiente actualización"
   },
@@ -36,7 +36,7 @@ window.ALERTAS_DATA = {
   {
    "clave": "messenger",
    "nombre": "Mensajes de Messenger",
-   "revisados": 247,
+   "revisados": 244,
    "estado": "ok",
    "nota": null
   },
@@ -1120,19 +1120,19 @@ window.ALERTAS_DATA = {
  "atendidas": {
   "7": {
    "respondidas": 2,
-   "ocultas": 31
+   "ocultas": 32
   },
   "30": {
    "respondidas": 8,
    "ocultas": 158
   },
   "60": {
-   "respondidas": 18,
+   "respondidas": 17,
    "ocultas": 332
   },
   "90": {
    "respondidas": 39,
-   "ocultas": 491
+   "ocultas": 494
   }
  },
  "atendidas_30d": {
@@ -1159,8 +1159,8 @@ window.ALERTAS_DATA = {
   {
    "pagina_key": "equilibrio_total",
    "pagina": "Equilibrio Total",
-   "no_leidos": 33,
-   "no_leidos_24h": 8,
+   "no_leidos": 36,
+   "no_leidos_24h": 7,
    "mas_antiguo": "2026-12-17T22:25:02+0000",
    "url": "https://business.facebook.com/latest/inbox/all?asset_id=103426168998997"
   },
@@ -1168,7 +1168,7 @@ window.ALERTAS_DATA = {
    "pagina_key": "edomex",
    "pagina": "Equilibrio Total Edomex",
    "no_leidos": 22,
-   "no_leidos_24h": 4,
+   "no_leidos_24h": 2,
    "mas_antiguo": "2026-12-18T14:08:17+0000",
    "url": "https://business.facebook.com/latest/inbox/all?asset_id=110427318472531"
   },
@@ -1183,8 +1183,8 @@ window.ALERTAS_DATA = {
   {
    "pagina_key": "autonomia",
    "pagina": "Autonomía con Sentido",
-   "no_leidos": 7,
-   "no_leidos_24h": 4,
+   "no_leidos": 8,
+   "no_leidos_24h": 5,
    "mas_antiguo": "2026-12-23T19:53:05+0000",
    "url": "https://business.facebook.com/latest/inbox/all?asset_id=930200630167541"
   },
@@ -1200,7 +1200,7 @@ window.ALERTAS_DATA = {
    "pagina_key": "pachuca_2",
    "pagina": "Equilibrio Total Pachuca (2)",
    "no_leidos": 1,
-   "no_leidos_24h": 1,
+   "no_leidos_24h": 0,
    "mas_antiguo": "2026-12-28T05:32:44+0000",
    "url": "https://business.facebook.com/latest/inbox/all?asset_id=369766772880190"
   }
