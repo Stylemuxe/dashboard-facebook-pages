@@ -1,5 +1,5 @@
 window.ALERTAS_DATA = {
- "generado": "2026-12-29 15:14",
+ "generado": "2026-12-29 20:03",
  "ventanas": {
   "comentarios_dias": 90,
   "mensajes_dias": 90,
@@ -15,16 +15,16 @@ window.ALERTAS_DATA = {
   {
    "clave": "fb_comentarios",
    "nombre": "Comentarios de Facebook",
-   "revisados": 11464,
+   "revisados": 11438,
    "estado": "parcial",
-   "nota": "Faltó tiempo para 29 publicaciones con comentarios nuevos: se leen en la siguiente actualización"
+   "nota": "Faltó tiempo para 30 publicaciones con comentarios nuevos: se leen en la siguiente actualización"
   },
   {
    "clave": "ig_comentarios",
    "nombre": "Comentarios de Instagram",
-   "revisados": 439,
+   "revisados": 440,
    "estado": "parcial",
-   "nota": "Faltó tiempo para 15 publicaciones con comentarios nuevos: se leen en la siguiente actualización"
+   "nota": "Faltó tiempo para 16 publicaciones con comentarios nuevos: se leen en la siguiente actualización"
   },
   {
    "clave": "fb_resenas",
@@ -36,7 +36,7 @@ window.ALERTAS_DATA = {
   {
    "clave": "messenger",
    "nombre": "Mensajes de Messenger",
-   "revisados": 220,
+   "revisados": 215,
    "estado": "ok",
    "nota": null
   },
@@ -1116,7 +1116,7 @@ window.ALERTAS_DATA = {
   },
   "90": {
    "respondidas": 38,
-   "ocultas": 494
+   "ocultas": 493
   }
  },
  "atendidas_30d": {
@@ -1143,16 +1143,16 @@ window.ALERTAS_DATA = {
   {
    "pagina_key": "equilibrio_total",
    "pagina": "Equilibrio Total",
-   "no_leidos": 37,
-   "no_leidos_24h": 5,
+   "no_leidos": 38,
+   "no_leidos_24h": 3,
    "mas_antiguo": "2026-12-17T22:25:02+0000",
    "url": "https://business.facebook.com/latest/inbox/all?asset_id=103426168998997"
   },
   {
    "pagina_key": "edomex",
    "pagina": "Equilibrio Total Edomex",
-   "no_leidos": 23,
-   "no_leidos_24h": 1,
+   "no_leidos": 24,
+   "no_leidos_24h": 2,
    "mas_antiguo": "2026-12-18T14:08:17+0000",
    "url": "https://business.facebook.com/latest/inbox/all?asset_id=110427318472531"
   },
@@ -1175,8 +1175,8 @@ window.ALERTAS_DATA = {
   {
    "pagina_key": "pachuca",
    "pagina": "Equilibrio Total Pachuca",
-   "no_leidos": 6,
-   "no_leidos_24h": 0,
+   "no_leidos": 7,
+   "no_leidos_24h": 1,
    "mas_antiguo": "2026-12-24T14:48:30+0000",
    "url": "https://business.facebook.com/latest/inbox/all?asset_id=340314712498666"
   },
