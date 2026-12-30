@@ -1,5 +1,5 @@
 window.ALERTAS_DATA = {
- "generado": "2026-12-29 20:03",
+ "generado": "2026-12-29 21:14",
  "ventanas": {
   "comentarios_dias": 90,
   "mensajes_dias": 90,
@@ -15,9 +15,9 @@ window.ALERTAS_DATA = {
   {
    "clave": "fb_comentarios",
    "nombre": "Comentarios de Facebook",
-   "revisados": 11438,
+   "revisados": 11447,
    "estado": "parcial",
-   "nota": "Faltó tiempo para 30 publicaciones con comentarios nuevos: se leen en la siguiente actualización"
+   "nota": "Faltó tiempo para 49 publicaciones con comentarios nuevos: se leen en la siguiente actualización"
   },
   {
    "clave": "ig_comentarios",
@@ -36,7 +36,7 @@ window.ALERTAS_DATA = {
   {
    "clave": "messenger",
    "nombre": "Mensajes de Messenger",
-   "revisados": 215,
+   "revisados": 216,
    "estado": "ok",
    "nota": null
   },
@@ -1104,7 +1104,7 @@ window.ALERTAS_DATA = {
  "atendidas": {
   "7": {
    "respondidas": 2,
-   "ocultas": 32
+   "ocultas": 31
   },
   "30": {
    "respondidas": 8,
@@ -1144,15 +1144,15 @@ window.ALERTAS_DATA = {
    "pagina_key": "equilibrio_total",
    "pagina": "Equilibrio Total",
    "no_leidos": 38,
-   "no_leidos_24h": 3,
+   "no_leidos_24h": 2,
    "mas_antiguo": "2026-12-17T22:25:02+0000",
    "url": "https://business.facebook.com/latest/inbox/all?asset_id=103426168998997"
   },
   {
    "pagina_key": "edomex",
    "pagina": "Equilibrio Total Edomex",
-   "no_leidos": 24,
-   "no_leidos_24h": 2,
+   "no_leidos": 25,
+   "no_leidos_24h": 3,
    "mas_antiguo": "2026-12-18T14:08:17+0000",
    "url": "https://business.facebook.com/latest/inbox/all?asset_id=110427318472531"
   },
@@ -1167,8 +1167,8 @@ window.ALERTAS_DATA = {
   {
    "pagina_key": "autonomia",
    "pagina": "Autonomía con Sentido",
-   "no_leidos": 7,
-   "no_leidos_24h": 3,
+   "no_leidos": 8,
+   "no_leidos_24h": 4,
    "mas_antiguo": "2026-12-23T19:53:05+0000",
    "url": "https://business.facebook.com/latest/inbox/all?asset_id=930200630167541"
   },
