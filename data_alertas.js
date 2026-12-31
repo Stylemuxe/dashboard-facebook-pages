@@ -1,5 +1,5 @@
 window.ALERTAS_DATA = {
- "generado": "2026-12-29 22:15",
+ "generado": "2026-12-31 13:48",
  "ventanas": {
   "comentarios_dias": 90,
   "mensajes_dias": 90,
@@ -15,16 +15,16 @@ window.ALERTAS_DATA = {
   {
    "clave": "fb_comentarios",
    "nombre": "Comentarios de Facebook",
-   "revisados": 11452,
+   "revisados": 11245,
    "estado": "parcial",
-   "nota": "Faltó tiempo para 39 publicaciones con comentarios nuevos: se leen en la siguiente actualización"
+   "nota": "Faltó tiempo para 41 publicaciones con comentarios nuevos: se leen en la siguiente actualización"
   },
   {
    "clave": "ig_comentarios",
    "nombre": "Comentarios de Instagram",
-   "revisados": 440,
+   "revisados": 448,
    "estado": "parcial",
-   "nota": "Faltó tiempo para 16 publicaciones con comentarios nuevos: se leen en la siguiente actualización"
+   "nota": "Faltó tiempo para 17 publicaciones con comentarios nuevos: se leen en la siguiente actualización"
   },
   {
    "clave": "fb_resenas",
@@ -36,7 +36,7 @@ window.ALERTAS_DATA = {
   {
    "clave": "messenger",
    "nombre": "Mensajes de Messenger",
-   "revisados": 215,
+   "revisados": 161,
    "estado": "ok",
    "nota": null
   },
@@ -1083,45 +1083,29 @@ window.ALERTAS_DATA = {
    "url": "https://www.facebook.com/reel/2077380936506525/?comment_id=1634504701597133",
    "respondida": false,
    "oculto": false
-  },
-  {
-   "id": "fbc_1062118273241675_1805097207289369",
-   "tipo": "comentario",
-   "red": "facebook",
-   "pagina_key": "beth",
-   "pagina": "Ser Humano Beth",
-   "pagina_id": "101140822565542",
-   "fecha": "2026-10-02T18:35:50+0000",
-   "texto": "Se me hace una fundación no sería. No contestan los mensajes.",
-   "categoria": "No contestan / seguimiento",
-   "nivel": "media",
-   "origen": "publicacion",
-   "url": "https://www.facebook.com/reel/2077380936506525/?comment_id=1805097207289369",
-   "respondida": false,
-   "oculto": false
   }
  ],
  "atendidas": {
   "7": {
-   "respondidas": 2,
-   "ocultas": 30
+   "respondidas": 1,
+   "ocultas": 31
   },
   "30": {
    "respondidas": 8,
-   "ocultas": 157
+   "ocultas": 151
   },
   "60": {
    "respondidas": 17,
-   "ocultas": 330
+   "ocultas": 318
   },
   "90": {
-   "respondidas": 38,
-   "ocultas": 493
+   "respondidas": 36,
+   "ocultas": 485
   }
  },
  "atendidas_30d": {
   "respondidas": 8,
-  "ocultas": 157
+  "ocultas": 151
  },
  "chats_sin_leer": [
   {
