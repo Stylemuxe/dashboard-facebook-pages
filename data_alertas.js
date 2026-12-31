@@ -1,5 +1,5 @@
 window.ALERTAS_DATA = {
- "generado": "2026-12-31 13:48",
+ "generado": "2026-12-31 15:14",
  "ventanas": {
   "comentarios_dias": 90,
   "mensajes_dias": 90,
@@ -15,14 +15,14 @@ window.ALERTAS_DATA = {
   {
    "clave": "fb_comentarios",
    "nombre": "Comentarios de Facebook",
-   "revisados": 11245,
-   "estado": "parcial",
-   "nota": "Faltó tiempo para 41 publicaciones con comentarios nuevos: se leen en la siguiente actualización"
+   "revisados": 11410,
+   "estado": "ok",
+   "nota": null
   },
   {
    "clave": "ig_comentarios",
    "nombre": "Comentarios de Instagram",
-   "revisados": 448,
+   "revisados": 449,
    "estado": "parcial",
    "nota": "Faltó tiempo para 17 publicaciones con comentarios nuevos: se leen en la siguiente actualización"
   },
@@ -36,7 +36,7 @@ window.ALERTAS_DATA = {
   {
    "clave": "messenger",
    "nombre": "Mensajes de Messenger",
-   "revisados": 161,
+   "revisados": 159,
    "estado": "ok",
    "nota": null
   },
@@ -1088,31 +1088,31 @@ window.ALERTAS_DATA = {
  "atendidas": {
   "7": {
    "respondidas": 1,
-   "ocultas": 31
+   "ocultas": 48
   },
   "30": {
-   "respondidas": 8,
-   "ocultas": 151
+   "respondidas": 7,
+   "ocultas": 177
   },
   "60": {
    "respondidas": 17,
-   "ocultas": 318
+   "ocultas": 345
   },
   "90": {
    "respondidas": 36,
-   "ocultas": 485
+   "ocultas": 511
   }
  },
  "atendidas_30d": {
-  "respondidas": 8,
-  "ocultas": 151
+  "respondidas": 7,
+  "ocultas": 177
  },
  "chats_sin_leer": [
   {
    "pagina_key": "beth",
    "pagina": "Ser Humano Beth",
-   "no_leidos": 16,
-   "no_leidos_24h": 0,
+   "no_leidos": 17,
+   "no_leidos_24h": 1,
    "mas_antiguo": "2026-12-05T01:33:53+0000",
    "url": "https://business.facebook.com/latest/inbox/all?asset_id=101140822565542"
   },
@@ -1127,7 +1127,7 @@ window.ALERTAS_DATA = {
   {
    "pagina_key": "equilibrio_total",
    "pagina": "Equilibrio Total",
-   "no_leidos": 38,
+   "no_leidos": 40,
    "no_leidos_24h": 2,
    "mas_antiguo": "2026-12-17T22:25:02+0000",
    "url": "https://business.facebook.com/latest/inbox/all?asset_id=103426168998997"
@@ -1135,8 +1135,8 @@ window.ALERTAS_DATA = {
   {
    "pagina_key": "edomex",
    "pagina": "Equilibrio Total Edomex",
-   "no_leidos": 25,
-   "no_leidos_24h": 3,
+   "no_leidos": 34,
+   "no_leidos_24h": 4,
    "mas_antiguo": "2026-12-18T14:08:17+0000",
    "url": "https://business.facebook.com/latest/inbox/all?asset_id=110427318472531"
   },
@@ -1151,8 +1151,8 @@ window.ALERTAS_DATA = {
   {
    "pagina_key": "autonomia",
    "pagina": "Autonomía con Sentido",
-   "no_leidos": 8,
-   "no_leidos_24h": 4,
+   "no_leidos": 9,
+   "no_leidos_24h": 1,
    "mas_antiguo": "2026-12-23T19:53:05+0000",
    "url": "https://business.facebook.com/latest/inbox/all?asset_id=930200630167541"
   },
@@ -1176,8 +1176,8 @@ window.ALERTAS_DATA = {
    "pagina_key": "reclutamiento",
    "pagina": "Reclutamiento Equilibrio Total",
    "no_leidos": 1,
-   "no_leidos_24h": 1,
-   "mas_antiguo": "2026-12-29T17:37:46+0000",
+   "no_leidos_24h": 0,
+   "mas_antiguo": "2026-12-30T17:54:33+0000",
    "url": "https://business.facebook.com/latest/inbox/all?asset_id=180328660730418"
   }
  ]
