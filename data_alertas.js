@@ -1,5 +1,5 @@
 window.ALERTAS_DATA = {
- "generado": "2027-01-01 02:14",
+ "generado": "2027-01-01 03:12",
  "ventanas": {
   "comentarios_dias": 90,
   "mensajes_dias": 90,
@@ -15,9 +15,9 @@ window.ALERTAS_DATA = {
   {
    "clave": "fb_comentarios",
    "nombre": "Comentarios de Facebook",
-   "revisados": 11387,
-   "estado": "parcial",
-   "nota": "Faltó tiempo para 1 publicaciones con comentarios nuevos: se leen en la siguiente actualización"
+   "revisados": 11389,
+   "estado": "ok",
+   "nota": null
   },
   {
    "clave": "ig_comentarios",
@@ -36,7 +36,7 @@ window.ALERTAS_DATA = {
   {
    "clave": "messenger",
    "nombre": "Mensajes de Messenger",
-   "revisados": 162,
+   "revisados": 461,
    "estado": "ok",
    "nota": null
   },
@@ -1100,7 +1100,7 @@ window.ALERTAS_DATA = {
   },
   "90": {
    "respondidas": 36,
-   "ocultas": 508
+   "ocultas": 507
   }
  },
  "atendidas_30d": {
