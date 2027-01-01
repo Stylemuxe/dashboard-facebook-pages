@@ -1,5 +1,5 @@
 window.YOUTUBE_DATA = {
- "generado": "2026-12-31 19:14",
+ "generado": "2026-12-31 20:13",
  "canales": {
   "equilibrio_total": {
    "nombre": "Equilibrio Total MX",
