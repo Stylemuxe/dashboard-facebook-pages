@@ -1,5 +1,5 @@
 window.ALERTAS_DATA = {
- "generado": "2027-01-01 13:14",
+ "generado": "2027-01-01 14:13",
  "ventanas": {
   "comentarios_dias": 90,
   "mensajes_dias": 90,
@@ -15,16 +15,16 @@ window.ALERTAS_DATA = {
   {
    "clave": "fb_comentarios",
    "nombre": "Comentarios de Facebook",
-   "revisados": 11382,
-   "estado": "ok",
-   "nota": null
+   "revisados": 11388,
+   "estado": "parcial",
+   "nota": "Faltó tiempo para 5 publicaciones con comentarios nuevos: se leen en la siguiente actualización"
   },
   {
    "clave": "ig_comentarios",
    "nombre": "Comentarios de Instagram",
    "revisados": 478,
    "estado": "parcial",
-   "nota": "Faltó tiempo para 3 publicaciones con comentarios nuevos: se leen en la siguiente actualización"
+   "nota": "Faltó tiempo para 4 publicaciones con comentarios nuevos: se leen en la siguiente actualización"
   },
   {
    "clave": "fb_resenas",
@@ -36,7 +36,7 @@ window.ALERTAS_DATA = {
   {
    "clave": "messenger",
    "nombre": "Mensajes de Messenger",
-   "revisados": 152,
+   "revisados": 154,
    "estado": "ok",
    "nota": null
   },
@@ -49,6 +49,22 @@ window.ALERTAS_DATA = {
   }
  ],
  "alertas": [
+  {
+   "id": "fbc_122232271568369965_1239779132332737",
+   "tipo": "comentario",
+   "red": "facebook",
+   "pagina_key": "queretaro",
+   "pagina": "Equilibrio Total Querétaro",
+   "pagina_id": "327573150445283",
+   "fecha": "2027-01-01T19:29:06+0000",
+   "texto": "Yo fui y no me sirvio de nada  sigo' igual con mi dolor de espalda",
+   "categoria": "Resultado del tratamiento",
+   "nivel": "media",
+   "origen": "anuncio",
+   "url": "https://www.facebook.com/reel/2218296438726550/?comment_id=1239779132332737",
+   "respondida": false,
+   "oculto": false
+  },
   {
    "id": "fbr_4237295609734866",
    "tipo": "resena",
@@ -1072,7 +1088,7 @@ window.ALERTAS_DATA = {
  "atendidas": {
   "7": {
    "respondidas": 1,
-   "ocultas": 51
+   "ocultas": 50
   },
   "30": {
    "respondidas": 7,
@@ -1096,7 +1112,7 @@ window.ALERTAS_DATA = {
    "pagina_key": "beth",
    "pagina": "Ser Humano Beth",
    "no_leidos": 17,
-   "no_leidos_24h": 1,
+   "no_leidos_24h": 0,
    "mas_antiguo": "2026-12-05T01:33:53+0000",
    "url": "https://business.facebook.com/latest/inbox/all?asset_id=101140822565542"
   },
@@ -1119,8 +1135,8 @@ window.ALERTAS_DATA = {
   {
    "pagina_key": "edomex",
    "pagina": "Equilibrio Total Edomex",
-   "no_leidos": 34,
-   "no_leidos_24h": 0,
+   "no_leidos": 35,
+   "no_leidos_24h": 1,
    "mas_antiguo": "2026-12-18T14:08:17+0000",
    "url": "https://business.facebook.com/latest/inbox/all?asset_id=110427318472531"
   },
