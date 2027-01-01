@@ -1,5 +1,5 @@
 window.ALERTAS_DATA = {
- "generado": "2026-12-31 22:14",
+ "generado": "2026-12-31 23:13",
  "ventanas": {
   "comentarios_dias": 90,
   "mensajes_dias": 90,
@@ -1096,7 +1096,7 @@ window.ALERTAS_DATA = {
   },
   "60": {
    "respondidas": 15,
-   "ocultas": 345
+   "ocultas": 343
   },
   "90": {
    "respondidas": 36,
@@ -1128,7 +1128,7 @@ window.ALERTAS_DATA = {
    "pagina_key": "equilibrio_total",
    "pagina": "Equilibrio Total",
    "no_leidos": 42,
-   "no_leidos_24h": 4,
+   "no_leidos_24h": 3,
    "mas_antiguo": "2026-12-17T22:25:02+0000",
    "url": "https://business.facebook.com/latest/inbox/all?asset_id=103426168998997"
   },
@@ -1151,8 +1151,8 @@ window.ALERTAS_DATA = {
   {
    "pagina_key": "autonomia",
    "pagina": "Autonomía con Sentido",
-   "no_leidos": 9,
-   "no_leidos_24h": 1,
+   "no_leidos": 10,
+   "no_leidos_24h": 2,
    "mas_antiguo": "2026-12-23T19:53:05+0000",
    "url": "https://business.facebook.com/latest/inbox/all?asset_id=930200630167541"
   },
