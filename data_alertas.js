@@ -1,5 +1,5 @@
 window.ALERTAS_DATA = {
- "generado": "2027-01-01 12:14",
+ "generado": "2027-01-01 13:14",
  "ventanas": {
   "comentarios_dias": 90,
   "mensajes_dias": 90,
@@ -15,14 +15,14 @@ window.ALERTAS_DATA = {
   {
    "clave": "fb_comentarios",
    "nombre": "Comentarios de Facebook",
-   "revisados": 11380,
+   "revisados": 11382,
    "estado": "ok",
    "nota": null
   },
   {
    "clave": "ig_comentarios",
    "nombre": "Comentarios de Instagram",
-   "revisados": 477,
+   "revisados": 478,
    "estado": "parcial",
    "nota": "Faltó tiempo para 3 publicaciones con comentarios nuevos: se leen en la siguiente actualización"
   },
@@ -36,7 +36,7 @@ window.ALERTAS_DATA = {
   {
    "clave": "messenger",
    "nombre": "Mensajes de Messenger",
-   "revisados": 153,
+   "revisados": 152,
    "estado": "ok",
    "nota": null
   },
@@ -1067,22 +1067,6 @@ window.ALERTAS_DATA = {
    "url": "https://business.facebook.com/latest/inbox/all?asset_id=101140822565542",
    "respondida": false,
    "oculto": false
-  },
-  {
-   "id": "fbc_1062118273241675_1634504701597133",
-   "tipo": "comentario",
-   "red": "facebook",
-   "pagina_key": "beth",
-   "pagina": "Ser Humano Beth",
-   "pagina_id": "101140822565542",
-   "fecha": "2026-10-03T18:04:33+0000",
-   "texto": "Noooo no es cierto  es un robo total",
-   "categoria": "Fraude o engaño",
-   "nivel": "alta",
-   "origen": "publicacion",
-   "url": "https://www.facebook.com/reel/2077380936506525/?comment_id=1634504701597133",
-   "respondida": false,
-   "oculto": false
   }
  ],
  "atendidas": {
@@ -1096,7 +1080,7 @@ window.ALERTAS_DATA = {
   },
   "60": {
    "respondidas": 15,
-   "ocultas": 344
+   "ocultas": 343
   },
   "90": {
    "respondidas": 36,
