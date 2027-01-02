@@ -1,5 +1,5 @@
 window.ALERTAS_DATA = {
- "generado": "2027-01-02 08:37",
+ "generado": "2027-01-02 09:14",
  "ventanas": {
   "comentarios_dias": 90,
   "mensajes_dias": 90,
@@ -15,9 +15,9 @@ window.ALERTAS_DATA = {
   {
    "clave": "fb_comentarios",
    "nombre": "Comentarios de Facebook",
-   "revisados": 11380,
-   "estado": "ok",
-   "nota": null
+   "revisados": 11381,
+   "estado": "parcial",
+   "nota": "Faltó tiempo para 1 publicaciones con comentarios nuevos: se leen en la siguiente actualización"
   },
   {
    "clave": "ig_comentarios",
@@ -36,7 +36,7 @@ window.ALERTAS_DATA = {
   {
    "clave": "messenger",
    "nombre": "Mensajes de Messenger",
-   "revisados": 152,
+   "revisados": 153,
    "estado": "ok",
    "nota": null
   },
@@ -1088,11 +1088,11 @@ window.ALERTAS_DATA = {
  "atendidas": {
   "7": {
    "respondidas": 1,
-   "ocultas": 48
+   "ocultas": 49
   },
   "30": {
    "respondidas": 7,
-   "ocultas": 166
+   "ocultas": 167
   },
   "60": {
    "respondidas": 15,
@@ -1100,12 +1100,12 @@ window.ALERTAS_DATA = {
   },
   "90": {
    "respondidas": 35,
-   "ocultas": 505
+   "ocultas": 506
   }
  },
  "atendidas_30d": {
   "respondidas": 7,
-  "ocultas": 166
+  "ocultas": 167
  },
  "chats_sin_leer": [
   {
@@ -1151,8 +1151,8 @@ window.ALERTAS_DATA = {
   {
    "pagina_key": "autonomia",
    "pagina": "Autonomía con Sentido",
-   "no_leidos": 11,
-   "no_leidos_24h": 1,
+   "no_leidos": 12,
+   "no_leidos_24h": 2,
    "mas_antiguo": "2026-12-23T19:53:05+0000",
    "url": "https://business.facebook.com/latest/inbox/all?asset_id=930200630167541"
   },
