@@ -1,5 +1,5 @@
 window.YOUTUBE_DATA = {
- "generado": "2027-01-02 10:14",
+ "generado": "2027-01-02 11:15",
  "canales": {
   "equilibrio_total": {
    "nombre": "Equilibrio Total MX",
@@ -7,7 +7,7 @@ window.YOUTUBE_DATA = {
    "channel_id": "UCn6XCXHFXnr5-UqiH4s9QMA",
    "thumbnail": "https://yt3.ggpht.com/wKUE9loVkrO5_K-ejsPCVbx0hvdjg1fh5HPUv4jiFIuOrtCRahq1cFJgJVS26k3ycu5BaK3VGg=s240-c-k-c0x00ffffff-no-rj",
    "seguidores": 8600,
-   "vistas_totales": 2126990,
+   "vistas_totales": 2127725,
    "video_count": 145,
    "historial_seguidores": [
     {
@@ -673,7 +673,7 @@ window.YOUTUBE_DATA = {
     {
      "fecha": "2027-01-02",
      "seguidores": 8600,
-     "vistas_totales": 2126990
+     "vistas_totales": 2127725
     }
    ],
    "videos": [
