@@ -1,5 +1,5 @@
 window.ALERTAS_DATA = {
- "generado": "2027-01-02 02:14",
+ "generado": "2027-01-02 03:14",
  "ventanas": {
   "comentarios_dias": 90,
   "mensajes_dias": 90,
@@ -1092,7 +1092,7 @@ window.ALERTAS_DATA = {
   },
   "30": {
    "respondidas": 7,
-   "ocultas": 168
+   "ocultas": 167
   },
   "60": {
    "respondidas": 15,
@@ -1105,7 +1105,7 @@ window.ALERTAS_DATA = {
  },
  "atendidas_30d": {
   "respondidas": 7,
-  "ocultas": 168
+  "ocultas": 167
  },
  "chats_sin_leer": [
   {
