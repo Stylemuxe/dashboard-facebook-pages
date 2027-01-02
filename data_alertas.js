@@ -1,5 +1,5 @@
 window.ALERTAS_DATA = {
- "generado": "2027-01-02 11:15",
+ "generado": "2027-01-02 12:13",
  "ventanas": {
   "comentarios_dias": 90,
   "mensajes_dias": 90,
@@ -15,7 +15,7 @@ window.ALERTAS_DATA = {
   {
    "clave": "fb_comentarios",
    "nombre": "Comentarios de Facebook",
-   "revisados": 11358,
+   "revisados": 11352,
    "estado": "ok",
    "nota": null
   },
@@ -23,8 +23,8 @@ window.ALERTAS_DATA = {
    "clave": "ig_comentarios",
    "nombre": "Comentarios de Instagram",
    "revisados": 483,
-   "estado": "ok",
-   "nota": null
+   "estado": "parcial",
+   "nota": "Faltó tiempo para 1 publicaciones con comentarios nuevos: se leen en la siguiente actualización"
   },
   {
    "clave": "fb_resenas",
@@ -36,7 +36,7 @@ window.ALERTAS_DATA = {
   {
    "clave": "messenger",
    "nombre": "Mensajes de Messenger",
-   "revisados": 237,
+   "revisados": 129,
    "estado": "ok",
    "nota": null
   },
@@ -1067,22 +1067,6 @@ window.ALERTAS_DATA = {
    "url": "https://www.facebook.com/reel/914291621334583/?comment_id=1554214976426408",
    "respondida": false,
    "oculto": false
-  },
-  {
-   "id": "msg_bd101af280d4",
-   "tipo": "mensaje",
-   "red": "messenger",
-   "pagina_key": "beth",
-   "pagina": "Ser Humano Beth",
-   "pagina_id": "101140822565542",
-   "fecha": "2026-10-04T17:06:05+0000",
-   "texto": null,
-   "categoria": "Fraude o engaño",
-   "nivel": "alta",
-   "origen": null,
-   "url": "https://business.facebook.com/latest/inbox/all?asset_id=101140822565542",
-   "respondida": false,
-   "oculto": false
   }
  ],
  "atendidas": {
@@ -1127,16 +1111,16 @@ window.ALERTAS_DATA = {
   {
    "pagina_key": "equilibrio_total",
    "pagina": "Equilibrio Total",
-   "no_leidos": 48,
-   "no_leidos_24h": 6,
+   "no_leidos": 50,
+   "no_leidos_24h": 7,
    "mas_antiguo": "2026-12-17T22:25:02+0000",
    "url": "https://business.facebook.com/latest/inbox/all?asset_id=103426168998997"
   },
   {
    "pagina_key": "edomex",
    "pagina": "Equilibrio Total Edomex",
-   "no_leidos": 36,
-   "no_leidos_24h": 2,
+   "no_leidos": 37,
+   "no_leidos_24h": 3,
    "mas_antiguo": "2026-12-18T14:08:17+0000",
    "url": "https://business.facebook.com/latest/inbox/all?asset_id=110427318472531"
   },
@@ -1159,8 +1143,8 @@ window.ALERTAS_DATA = {
   {
    "pagina_key": "pachuca",
    "pagina": "Equilibrio Total Pachuca",
-   "no_leidos": 8,
-   "no_leidos_24h": 1,
+   "no_leidos": 9,
+   "no_leidos_24h": 2,
    "mas_antiguo": "2026-12-24T14:48:30+0000",
    "url": "https://business.facebook.com/latest/inbox/all?asset_id=340314712498666"
   },
