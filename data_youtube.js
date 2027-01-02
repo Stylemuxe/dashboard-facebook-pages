@@ -1,5 +1,5 @@
 window.YOUTUBE_DATA = {
- "generado": "2027-01-01 23:14",
+ "generado": "2027-01-02 00:13",
  "canales": {
   "equilibrio_total": {
    "nombre": "Equilibrio Total MX",
@@ -667,6 +667,11 @@ window.YOUTUBE_DATA = {
     },
     {
      "fecha": "2027-01-01",
+     "seguidores": 8600,
+     "vistas_totales": 2126498
+    },
+    {
+     "fecha": "2027-01-02",
      "seguidores": 8600,
      "vistas_totales": 2126498
     }
